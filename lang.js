@@ -1,0 +1,773 @@
+// Μία γραμμή ανά κλειδί, με τη σειρά του KEYS. Τα ελληνικά διαβάζονται από το index.html.
+const KEYS='title notes n1 n2 n3 h1 lead as gp price listen stop fh f1 f1p f2 f2p f3 f3p f4 f4p f5 f5p f6 f6p f7 f7p f8 f8p f9 f9p a1 a1p a2 a2p ih c1 c2 c3 mk mkp st stp ct qh q1 r1 q2 r2 q3 r3 q4 r4 q5 r5 q6 r6 q7 r7 bh bp sep q8 r8'.split(' ');
+const NAMES={el:'Ελληνικά',en:'English',fr:'Français',de:'Deutsch',es:'Español',it:'Italiano',pt:'Português',ro:'Română',ru:'Русский',uk:'Українська',bg:'Български',sr:'Српски',ar:'العربية'};
+const TEXT={
+en:`IsoFAn ison app
+Ni Di Ga Pa
+The app
+The maker
+Questions
+A Byzantine ison with real human voices
+IsoFAn holds the ison with the voice of Giorgos Fanaras, teacher of Byzantine music. For when you chant with no one beside you to hold the ison, and for when you practise.
+Open in the App Store
+Find on Google Play
+€54.99, paid once, no subscription. Works offline. Price and availability may vary by country.
+Listen
+Stop
+The ison, fitted to your voice
+Choose the voices
+Three or six voices of Giorgos Fanaras, or three women's voices. All recorded in the studio.
+Pitch by semitones and moria
+Raise or lower the base by semitones, then fine-tune it with moria (microtones).
+Byzantine and European scale
+Switch scale with one button.
+Your own intervals
+Adjust the scale with numbers, just as you want it. The values are indicative, not the actual moria.
+Recording
+Press REC to record whatever your device's microphone hears.
+PDF viewer
+Open your scores inside the app.
+Equalizer
+Seven frequency bands, to suit the sound to your space and your speaker.
+Buttons your way
+Change their layout and colour them, to tell them apart at a glance.
+Themes and languages
+Dark, light or a colour of your own. Greek and English.
+At the chant stand
+When there is no one to hold the ison, IsoFAn holds it, and you change note with one touch where the melody asks for it.
+In practice
+Students and teachers get a steady base for parallagi and melody, at the pitch that suits each voice.
+Inside the app
+Held sideways, all the notes in two rows
+The equalizer
+Choosing the voices
+Giorgos Fanaras
+Teacher of Byzantine music, singer and songwriter. He made IsoFAn, and the male voices you hear are his own.
+Online lessons and Studio Fan
+He gives private Byzantine music lessons online and runs his own studio, Studio Fan.
+Contact:
+Common questions
+Which devices does it work on?
+iPhone and iPad from the App Store, and Android from Google Play.
+Is there a subscription?
+No. You pay once and it is yours for good, as long as you use the same account (email) you bought it with.
+Does it need internet?
+No. It works even where there is no signal.
+Is the sound electronic?
+No. These are human voices recorded in the studio: Giorgos Fanaras or, if you prefer, women.
+Can I set it to my pitch?
+Yes. The pitch changes by semitones and by moria.
+Is it suitable for beginners?
+Yes. It is also made as an aid for learning to chant.
+Which languages is the app in?
+Greek and English.
+Put the ison on your phone
+One purchase of €54.99, yours for good
+Android and iOS are bought separately.
+If I move from Android to iPhone, do I have to buy it again?
+Yes, and the same goes for moving from iPhone to Android. Google Play and the App Store are different stores, and a purchase in one does not carry over to the other. The sale and payment are handled by the store, not by the maker of the app.`,
+fr:`IsoFAn, ison byzantin
+Ni Di Ga Pa
+L'application
+Le créateur
+Questions
+L'ison byzantin avec de vraies voix humaines
+IsoFAn tient l'ison avec la voix de Giorgos Fanaras, professeur de musique byzantine. Pour chanter quand personne ne tient l'ison à vos côtés, et pour travailler chez vous.
+Ouvrir dans l'App Store
+Trouver sur Google Play
+54,99 €, un seul paiement, sans abonnement. Fonctionne hors ligne. Le prix et la disponibilité peuvent varier selon le pays.
+Écouter
+Arrêter
+L'ison à la mesure de votre voix
+Choisissez les voix
+Trois ou six voix de Giorgos Fanaras, ou trois voix de femmes. Toutes enregistrées en studio.
+Hauteur par demi-tons et moria
+Montez ou baissez la base par demi-tons, puis affinez avec les moria (micro-intervalles).
+Échelle byzantine et européenne
+Changez d'échelle avec un seul bouton.
+Vos propres intervalles
+Ajustez l'échelle avec des nombres, comme vous le souhaitez. Les valeurs sont indicatives, ce ne sont pas les moria réels.
+Enregistrement
+Avec REC, vous enregistrez tout ce que capte le micro de votre appareil.
+Lecture de PDF
+Ouvrez vos partitions dans l'application.
+Égaliseur
+Sept bandes de fréquences, pour adapter le son au lieu et à votre enceinte.
+Des boutons à votre goût
+Changez leur disposition et colorez-les pour les distinguer d'un coup d'œil.
+Thèmes et langues
+Sombre, clair ou une couleur de votre choix. Grec et anglais.
+Au pupitre
+Quand il manque quelqu'un pour l'ison, IsoFAn le tient, et vous changez de note d'un seul geste là où la mélodie le demande.
+À l'étude
+Élèves et professeurs ont une base stable pour la parallagi et la mélodie, à la hauteur qui convient à chaque voix.
+Dans l'application
+À l'horizontale, toutes les notes sur deux rangées
+L'égaliseur
+Le choix des voix
+Giorgos Fanaras
+Professeur de musique byzantine, chanteur et auteur-compositeur. Il a créé IsoFAn, et les voix d'hommes que vous entendez sont les siennes.
+Cours en ligne et Studio Fan
+Il donne des cours particuliers de musique byzantine en ligne et possède son propre studio, Studio Fan.
+Contact :
+Questions fréquentes
+Sur quels appareils fonctionne-t-il ?
+Sur iPhone et iPad depuis l'App Store, et sur Android depuis Google Play.
+Y a-t-il un abonnement ?
+Non. Vous payez une fois et l'application est à vous pour toujours, à condition d'utiliser le même compte (e-mail) que lors de l'achat.
+Faut-il internet ?
+Non. Elle fonctionne même là où il n'y a pas de réseau.
+Le son est-il électronique ?
+Non. Ce sont des voix humaines enregistrées en studio : celle de Giorgos Fanaras ou, si vous préférez, des voix de femmes.
+Puis-je l'adapter à ma tonalité ?
+Oui. La hauteur change par demi-tons et par moria.
+Convient-elle aux débutants ?
+Oui. Elle est aussi conçue comme une aide à l'apprentissage du chant byzantin.
+En quelles langues est l'application ?
+En grec et en anglais. Seule cette page est traduite en français.
+L'ison dans votre téléphone
+Un seul achat de 54,99 €, à vous pour toujours
+Android et iOS s'achètent séparément.
+Si je passe d'Android à l'iPhone, dois-je la racheter ?
+Oui, et de même de l'iPhone vers Android. Google Play et l'App Store sont deux boutiques différentes, et un achat dans l'une n'est pas valable dans l'autre. La vente et le paiement sont gérés par la boutique, pas par le créateur de l'application.`,
+de:`IsoFAn, byzantinisches Ison
+Ni Di Ga Pa
+Die App
+Der Entwickler
+Fragen
+Das byzantinische Ison mit echten Stimmen
+IsoFAn hält das Ison mit der Stimme von Giorgos Fanaras, Lehrer für byzantinische Musik. Für alle, die ohne Isonhalter singen, und zum Üben.
+Im App Store öffnen
+Bei Google Play finden
+54,99 €, einmalig, ohne Abo. Funktioniert offline. Preis und Verfügbarkeit können je nach Land abweichen.
+Anhören
+Stoppen
+Das Ison, passend zu deiner Stimme
+Stimmen auswählen
+Drei oder sechs Stimmen von Giorgos Fanaras oder drei Frauenstimmen. Alle im Studio aufgenommen.
+Tonhöhe in Halbtönen und Moria
+Hebe oder senke den Grundton in Halbtönen und stimme ihn mit Moria (Mikrotönen) feiner ab.
+Byzantinische und europäische Skala
+Mit einem Knopf wechselst du die Skala.
+Eigene Intervalle
+Passe die Skala mit Zahlen so an, wie du sie möchtest. Die Werte sind Richtwerte, nicht die tatsächlichen Moria.
+Aufnahme
+Mit REC nimmst du auf, was das Mikrofon deines Geräts hört.
+PDF-Ansicht
+Öffne deine Noten direkt in der App.
+Equalizer
+Sieben Frequenzbänder, um den Klang an Raum und Lautsprecher anzupassen.
+Tasten nach Wunsch
+Ändere ihre Anordnung und färbe sie ein, um sie auf einen Blick zu erkennen.
+Designs und Sprachen
+Dunkel, hell oder deine eigene Farbe. Griechisch und Englisch.
+Am Sängerpult
+Fehlt der Isonhalter, hält IsoFAn das Ison, und du wechselst den Ton mit einer Berührung, wo die Melodie es verlangt.
+Beim Üben
+Schüler und Lehrer haben einen festen Grundton für Parallagi und Melodie, in der passenden Höhe für jede Stimme.
+Ein Blick in die App
+Im Querformat, alle Töne in zwei Reihen
+Der Equalizer
+Die Auswahl der Stimmen
+Giorgos Fanaras
+Lehrer für byzantinische Musik, Sänger und Songwriter. Er hat IsoFAn entwickelt, und die Männerstimmen, die du hörst, sind seine eigenen.
+Online-Unterricht und Studio Fan
+Er gibt online Privatunterricht in byzantinischer Musik und hat sein eigenes Studio, das Studio Fan.
+Kontakt:
+Häufige Fragen
+Auf welchen Geräten läuft die App?
+Auf iPhone und iPad über den App Store und auf Android über Google Play.
+Gibt es ein Abo?
+Nein. Du zahlst einmal und die App gehört dir dauerhaft, solange du dasselbe Konto (E-Mail) wie beim Kauf verwendest.
+Brauche ich Internet?
+Nein. Sie funktioniert auch dort, wo es kein Netz gibt.
+Ist der Klang elektronisch?
+Nein. Es sind menschliche Stimmen, im Studio aufgenommen: Giorgos Fanaras oder, wenn du möchtest, Frauenstimmen.
+Kann ich sie auf meine Tonhöhe einstellen?
+Ja. Die Tonhöhe ändert sich in Halbtönen und in Moria.
+Ist sie für Anfänger geeignet?
+Ja. Sie ist auch als Hilfe beim Erlernen des byzantinischen Gesangs gedacht.
+In welchen Sprachen gibt es die App?
+Auf Griechisch und Englisch. Nur diese Seite ist ins Deutsche übersetzt.
+Hol dir das Ison aufs Handy
+Einmal 54,99 €, dauerhaft deins
+Android und iOS werden getrennt gekauft.
+Muss ich die App neu kaufen, wenn ich von Android zum iPhone wechsle?
+Ja, und ebenso beim Wechsel vom iPhone zu Android. Google Play und der App Store sind verschiedene Stores, und ein Kauf in einem gilt nicht im anderen. Verkauf und Zahlung laufen über den Store, nicht über den Entwickler der App.`,
+es:`IsoFAn, ison bizantino
+Ni Di Ga Pa
+La aplicación
+El creador
+Preguntas
+El ison bizantino con voces humanas reales
+IsoFAn sostiene el ison con la voz de Giorgos Fanaras, profesor de música bizantina. Para cuando cantas sin nadie que sostenga el ison a tu lado y para cuando estudias.
+Abrir en App Store
+Buscar en Google Play
+54,99 €, un solo pago, sin suscripción. Funciona sin internet. El precio y la disponibilidad pueden variar según el país.
+Escuchar
+Parar
+El ison a la medida de tu voz
+Elige las voces
+Tres o seis voces de Giorgos Fanaras, o tres voces femeninas. Todas grabadas en el estudio.
+Tono por semitonos y moria
+Sube o baja la base por semitonos y afínala con los moria (microtonos).
+Escala bizantina y europea
+Cambia de escala con un botón.
+Tus propios intervalos
+Ajusta la escala con números, como tú quieras. Los valores son orientativos, no son los moria reales.
+Grabación
+Con REC grabas todo lo que oye el micrófono de tu dispositivo.
+Visor de PDF
+Abre tus partituras dentro de la aplicación.
+Ecualizador
+Siete bandas de frecuencia, para adaptar el sonido al espacio y a tu altavoz.
+Botones a tu gusto
+Cambia su disposición y dales color, para distinguirlos de un vistazo.
+Temas e idiomas
+Oscuro, claro o un color propio. Griego e inglés.
+En el atril
+Cuando falta quien sostenga el ison, lo sostiene IsoFAn, y tú cambias de nota con un toque donde lo pide la melodía.
+En el estudio
+Alumnos y profesores tienen una base estable para la parallagi y la melodía, a la altura que conviene a cada voz.
+Dentro de la aplicación
+En horizontal, todas las notas en dos filas
+El ecualizador
+La elección de voces
+Giorgos Fanaras
+Profesor de música bizantina, cantante y compositor de canciones. Creó IsoFAn, y las voces masculinas que oyes son suyas.
+Clases en línea y Studio Fan
+Da clases particulares de música bizantina por internet y tiene su propio estudio, Studio Fan.
+Contacto:
+Preguntas frecuentes
+¿En qué dispositivos funciona?
+En iPhone y iPad desde App Store, y en Android desde Google Play.
+¿Tiene suscripción?
+No. Pagas una vez y es tuya para siempre, siempre que uses la misma cuenta (correo) con la que la compraste.
+¿Necesita internet?
+No. Funciona incluso donde no hay cobertura.
+¿El sonido es electrónico?
+No. Son voces humanas grabadas en el estudio: la de Giorgos Fanaras o, si lo prefieres, voces femeninas.
+¿Puedo ajustarla a mi tono?
+Sí. El tono cambia por semitonos y por moria.
+¿Sirve para principiantes?
+Sí. También está pensada como ayuda para aprender canto bizantino.
+¿En qué idiomas está la aplicación?
+En griego y en inglés. Solo esta página está traducida al español.
+Lleva el ison en tu móvil
+Una sola compra de 54,99 €, tuya para siempre
+Android e iOS se compran por separado.
+Si paso de Android a iPhone, ¿tengo que comprarla otra vez?
+Sí, y lo mismo al pasar de iPhone a Android. Google Play y App Store son tiendas distintas, y la compra en una no sirve en la otra. La venta y el pago los gestiona la tienda, no el creador de la aplicación.`,
+it:`IsoFAn, ison bizantino
+Ni Di Ga Pa
+L'app
+L'autore
+Domande
+L'ison bizantino con vere voci umane
+IsoFAn tiene l'ison con la voce di Giorgos Fanaras, insegnante di musica bizantina. Per quando canti senza nessuno accanto che tenga l'ison e per quando studi.
+Apri nell'App Store
+Trova su Google Play
+54,99 €, un solo pagamento, senza abbonamento. Funziona senza internet. Prezzo e disponibilità possono variare da Paese a Paese.
+Ascolta
+Ferma
+L'ison su misura per la tua voce
+Scegli le voci
+Tre o sei voci di Giorgos Fanaras, oppure tre voci femminili. Tutte registrate in studio.
+Altezza per semitoni e moria
+Alzi o abbassi la base per semitoni e la regoli più finemente con i moria (microtoni).
+Scala bizantina ed europea
+Cambi scala con un solo pulsante.
+I tuoi intervalli
+Regoli la scala con i numeri, come preferisci. I valori sono indicativi, non sono i moria reali.
+Registrazione
+Con REC registri tutto ciò che sente il microfono del tuo dispositivo.
+Lettura PDF
+Apri i tuoi spartiti dentro l'app.
+Equalizzatore
+Sette bande di frequenza, per adattare il suono all'ambiente e alla tua cassa.
+Pulsanti come vuoi tu
+Cambi la disposizione e li colori, per distinguerli a colpo d'occhio.
+Temi e lingue
+Scuro, chiaro o un colore a tua scelta. Greco e inglese.
+Al leggio
+Quando manca chi tiene l'ison, lo tiene IsoFAn, e tu cambi nota con un tocco dove lo chiede la melodia.
+Nello studio
+Allievi e insegnanti hanno una base stabile per la parallaghì e la melodia, all'altezza adatta a ogni voce.
+Dentro l'app
+In orizzontale, tutte le note su due file
+L'equalizzatore
+La scelta delle voci
+Giorgos Fanaras
+Insegnante di musica bizantina, cantante e autore di canzoni. Ha creato IsoFAn, e le voci maschili che senti sono le sue.
+Lezioni online e Studio Fan
+Dà lezioni private di musica bizantina online e ha un proprio studio, lo Studio Fan.
+Contatto:
+Domande frequenti
+Su quali dispositivi funziona?
+Su iPhone e iPad dall'App Store, e su Android da Google Play.
+C'è un abbonamento?
+No. Paghi una volta ed è tua per sempre, purché usi lo stesso account (email) con cui l'hai acquistata.
+Serve internet?
+No. Funziona anche dove non c'è campo.
+Il suono è elettronico?
+No. Sono voci umane registrate in studio: quella di Giorgos Fanaras o, se preferisci, voci femminili.
+Posso adattarla alla mia tonalità?
+Sì. L'altezza cambia per semitoni e per moria.
+Va bene per chi inizia?
+Sì. È pensata anche come aiuto per imparare il canto bizantino.
+In quali lingue è l'app?
+In greco e in inglese. Solo questa pagina è tradotta in italiano.
+Porta l'ison sul tuo telefono
+Un solo acquisto di 54,99 €, tua per sempre
+Android e iOS si acquistano separatamente.
+Se passo da Android a iPhone, devo ricomprarla?
+Sì, e lo stesso vale passando da iPhone ad Android. Google Play e App Store sono negozi diversi, e l'acquisto in uno non vale nell'altro. Vendita e pagamento sono gestiti dallo store, non dall'autore dell'app.`,
+pt:`IsoFAn, ison bizantino
+Ni Di Ga Pa
+A aplicação
+O criador
+Perguntas
+O ison bizantino com vozes humanas reais
+O IsoFAn sustenta o ison com a voz de Giorgos Fanaras, professor de música bizantina. Para quando canta sem ninguém a segurar o ison ao seu lado e para quando estuda.
+Abrir na App Store
+Procurar no Google Play
+54,99 €, um único pagamento, sem assinatura. Funciona sem internet. O preço e a disponibilidade podem variar conforme o país.
+Ouvir
+Parar
+O ison à medida da sua voz
+Escolha as vozes
+Três ou seis vozes de Giorgos Fanaras, ou três vozes femininas. Todas gravadas em estúdio.
+Altura por meios-tons e moria
+Suba ou desça a base por meios-tons e afine-a com os moria (microtons).
+Escala bizantina e europeia
+Mude de escala com um só botão.
+Os seus próprios intervalos
+Ajuste a escala com números, como quiser. Os valores são indicativos, não são os moria reais.
+Gravação
+Com REC grava tudo o que o microfone do seu dispositivo ouve.
+Leitor de PDF
+Abra as suas partituras dentro da aplicação.
+Equalizador
+Sete bandas de frequência, para adaptar o som ao espaço e à sua coluna.
+Botões ao seu gosto
+Mude a disposição e dê-lhes cor, para os distinguir num relance.
+Temas e línguas
+Escuro, claro ou uma cor à sua escolha. Grego e inglês.
+Na estante
+Quando falta quem segure o ison, o IsoFAn segura-o, e você muda de nota com um toque onde a melodia o pede.
+No estudo
+Alunos e professores têm uma base estável para a parallagi e a melodia, na altura certa para cada voz.
+Dentro da aplicação
+Na horizontal, todas as notas em duas filas
+O equalizador
+A escolha das vozes
+Giorgos Fanaras
+Professor de música bizantina, cantor e compositor de canções. Criou o IsoFAn, e as vozes masculinas que ouve são dele.
+Aulas online e Studio Fan
+Dá aulas particulares de música bizantina online e tem o seu próprio estúdio, o Studio Fan.
+Contacto:
+Perguntas frequentes
+Em que dispositivos funciona?
+Em iPhone e iPad pela App Store, e em Android pelo Google Play.
+Tem assinatura?
+Não. Paga uma vez e é sua para sempre, desde que use a mesma conta (email) com que a comprou.
+Precisa de internet?
+Não. Funciona mesmo onde não há rede.
+O som é eletrónico?
+Não. São vozes humanas gravadas em estúdio: a de Giorgos Fanaras ou, se preferir, vozes femininas.
+Posso ajustá-la ao meu tom?
+Sim. A altura muda por meios-tons e por moria.
+Serve para principiantes?
+Sim. Foi também pensada como ajuda para aprender canto bizantino.
+Em que línguas está a aplicação?
+Em grego e inglês. Só esta página está traduzida para português.
+Leve o ison no seu telemóvel
+Uma única compra de 54,99 €, sua para sempre
+Android e iOS compram-se separadamente.
+Se mudar de Android para iPhone, tenho de a comprar de novo?
+Sim, e o mesmo ao mudar de iPhone para Android. O Google Play e a App Store são lojas diferentes, e a compra numa não é válida na outra. A venda e o pagamento são tratados pela loja, não pelo criador da aplicação.`,
+ro:`IsoFAn, ison bizantin
+Ni Di Ga Pa
+Aplicația
+Autorul
+Întrebări
+Ison bizantin cu voci omenești reale
+IsoFAn ține isonul cu vocea lui Giorgos Fanaras, profesor de muzică bizantină. Pentru când cânți fără cineva care să țină isonul lângă tine și pentru când studiezi.
+Deschide în App Store
+Caută în Google Play
+54,99 €, o singură plată, fără abonament. Funcționează fără internet. Prețul și disponibilitatea pot varia în funcție de țară.
+Ascultă
+Oprește
+Isonul pe măsura vocii tale
+Alegi vocile
+Trei sau șase voci ale lui Giorgos Fanaras ori trei voci de femei. Toate înregistrate în studio.
+Înălțime pe semitonuri și morii
+Urci sau cobori baza pe semitonuri și o reglezi mai fin cu ajutorul moriilor.
+Scară bizantină și europeană
+Schimbi scara cu un singur buton.
+Intervalele tale
+Ajustezi scara cu numere, așa cum dorești. Valorile sunt orientative, nu sunt moriile reale.
+Înregistrare
+Cu REC înregistrezi tot ce aude microfonul dispozitivului tău.
+Vizualizare PDF
+Deschizi partiturile direct în aplicație.
+Egalizator
+Șapte benzi de frecvență, ca să potrivești sunetul cu spațiul și cu boxa ta.
+Butoane după placul tău
+Le schimbi așezarea și le colorezi, ca să le deosebești dintr-o privire.
+Teme și limbi
+Întunecată, luminoasă sau o culoare aleasă de tine. Greacă și engleză.
+La strană
+Când lipsește isonarul, IsoFAn ține isonul, iar tu schimbi nota cu o atingere acolo unde o cere melodia.
+La studiu
+Elevii și profesorii au o bază stabilă pentru paralaghie și melodie, la înălțimea potrivită fiecărei voci.
+În interiorul aplicației
+Pe orizontală, toate notele pe două rânduri
+Egalizatorul
+Alegerea vocilor
+Giorgos Fanaras
+Profesor de muzică bizantină, cântăreț și autor de cântece. El a creat IsoFAn, iar vocile bărbătești pe care le auzi sunt ale lui.
+Lecții online și Studio Fan
+Oferă lecții particulare de muzică bizantină online și are propriul studio, Studio Fan.
+Contact:
+Întrebări frecvente
+Pe ce dispozitive funcționează?
+Pe iPhone și iPad din App Store și pe Android din Google Play.
+Are abonament?
+Nu. Plătești o singură dată și este a ta pentru totdeauna, cu condiția să folosești același cont (e-mail) cu care ai cumpărat-o.
+Are nevoie de internet?
+Nu. Funcționează și acolo unde nu este semnal.
+Sunetul este electronic?
+Nu. Sunt voci omenești înregistrate în studio: a lui Giorgos Fanaras sau, dacă preferi, voci de femei.
+O pot potrivi pe tonul meu?
+Da. Înălțimea se schimbă pe semitonuri și pe morii.
+Este potrivită pentru începători?
+Da. Este gândită și ca ajutor în învățarea cântării psaltice.
+În ce limbi este aplicația?
+În greacă și engleză. Doar această pagină este tradusă în română.
+Ia isonul pe telefonul tău
+O singură plată de 54,99 €, a ta pentru totdeauna
+Pentru Android și iOS se cumpără separat.
+Dacă trec de la Android la iPhone, trebuie să o cumpăr din nou?
+Da, la fel și de la iPhone la Android. Google Play și App Store sunt magazine diferite, iar cumpărarea dintr-unul nu este valabilă în celălalt. Vânzarea și plata sunt gestionate de magazin, nu de autorul aplicației.`,
+ru:`IsoFAn, византийский исон
+Ни Ди Га Па
+Приложение
+Автор
+Вопросы
+Византийский исон с живыми голосами
+IsoFAn держит исон голосом Йоргоса Фанараса, преподавателя византийской музыки. Когда вы поёте и рядом некому держать исон, и когда вы занимаетесь.
+Открыть в App Store
+Найти в Google Play
+54,99 €, один платёж, без подписки. Работает без интернета. Цена и доступность могут отличаться в разных странах.
+Послушать
+Остановить
+Исон под ваш голос
+Выбор голосов
+Три или шесть голосов Йоргоса Фанараса либо три женских голоса. Все записаны в студии.
+Высота по полутонам и мориям
+Поднимайте и опускайте основу по полутонам и подстраивайте её тоньше с помощью морий (микротонов).
+Византийский и европейский звукоряд
+Звукоряд меняется одной кнопкой.
+Свои интервалы
+Настраивайте звукоряд числами так, как вам нужно. Значения условные, это не настоящие мории.
+Запись
+Кнопка REC записывает всё, что слышит микрофон устройства.
+Просмотр PDF
+Открывайте ноты прямо в приложении.
+Эквалайзер
+Семь полос частот, чтобы подстроить звук под помещение и колонку.
+Кнопки, как вам удобно
+Меняйте их расположение и цвет, чтобы различать с первого взгляда.
+Темы и языки
+Тёмная, светлая или ваш собственный цвет. Греческий и английский.
+На клиросе
+Когда некому держать исон, его держит IsoFAn, а вы меняете ноту одним касанием там, где этого требует мелодия.
+На занятиях
+У учеников и преподавателей есть устойчивая основа для параллаги и мелодии на удобной для каждого голоса высоте.
+Внутри приложения
+В горизонтальном положении все ноты в два ряда
+Эквалайзер
+Выбор голосов
+Йоргос Фанарас
+Преподаватель византийской музыки, певец и автор песен. Он создал IsoFAn, и мужские голоса, которые вы слышите, принадлежат ему.
+Онлайн-уроки и Studio Fan
+Он даёт частные онлайн-уроки византийской музыки и имеет собственную студию Studio Fan.
+Связаться:
+Частые вопросы
+На каких устройствах работает?
+На iPhone и iPad из App Store и на Android из Google Play.
+Есть ли подписка?
+Нет. Вы платите один раз, и приложение остаётся вашим навсегда, если вы пользуетесь той же учётной записью (email), с которой его купили.
+Нужен ли интернет?
+Нет. Работает и там, где нет связи.
+Звук электронный?
+Нет. Это человеческие голоса, записанные в студии: Йоргоса Фанараса или, по желанию, женские.
+Можно ли настроить под мою высоту?
+Да. Высота меняется по полутонам и по мориям.
+Подходит ли начинающим?
+Да. Приложение задумано и как помощь в обучении византийскому пению.
+На каких языках приложение?
+На греческом и английском. На русский переведена только эта страница.
+Исон в вашем телефоне
+Одна покупка за 54,99 €, ваше навсегда
+Для Android и iOS приложение покупается отдельно.
+Если я перейду с Android на iPhone, нужно ли покупать снова?
+Да, и при переходе с iPhone на Android тоже. Google Play и App Store — разные магазины, и покупка в одном не действует в другом. Продажей и оплатой занимается магазин, а не автор приложения.`,
+uk:`IsoFAn, візантійський ісон
+Ні Ді Га Па
+Застосунок
+Автор
+Запитання
+Візантійський ісон зі справжніми голосами
+IsoFAn тримає ісон голосом Йоргоса Фанараса, викладача візантійської музики. Коли ви співаєте й поруч нікому тримати ісон, і коли ви займаєтеся.
+Відкрити в App Store
+Знайти в Google Play
+54,99 €, один платіж, без підписки. Працює без інтернету. Ціна й доступність можуть відрізнятися залежно від країни.
+Послухати
+Зупинити
+Ісон під ваш голос
+Вибір голосів
+Три або шість голосів Йоргоса Фанараса чи три жіночі голоси. Усі записані в студії.
+Висота за півтонами й моріями
+Піднімайте чи опускайте основу за півтонами й точніше підлаштовуйте її моріями (мікротонами).
+Візантійський та європейський звукоряд
+Звукоряд змінюється однією кнопкою.
+Власні інтервали
+Налаштовуйте звукоряд числами так, як вам потрібно. Значення умовні, це не справжні морії.
+Запис
+Кнопка REC записує все, що чує мікрофон пристрою.
+Перегляд PDF
+Відкривайте ноти просто в застосунку.
+Еквалайзер
+Сім смуг частот, щоб підлаштувати звук під приміщення й колонку.
+Кнопки, як вам зручно
+Змінюйте їхнє розташування й колір, щоб розрізняти з першого погляду.
+Теми й мови
+Темна, світла або ваш власний колір. Грецька й англійська.
+На клиросі
+Коли нікому тримати ісон, його тримає IsoFAn, а ви змінюєте ноту одним дотиком там, де цього потребує мелодія.
+На заняттях
+Учні й викладачі мають сталу основу для паралагі та мелодії на зручній для кожного голосу висоті.
+Усередині застосунку
+У горизонтальному положенні всі ноти у два ряди
+Еквалайзер
+Вибір голосів
+Йоргос Фанарас
+Викладач візантійської музики, співак і автор пісень. Він створив IsoFAn, і чоловічі голоси, які ви чуєте, належать йому.
+Онлайн-уроки та Studio Fan
+Він дає приватні онлайн-уроки візантійської музики й має власну студію Studio Fan.
+Зв'язатися:
+Часті запитання
+На яких пристроях працює?
+На iPhone та iPad з App Store і на Android з Google Play.
+Чи є підписка?
+Ні. Ви платите один раз, і застосунок ваш назавжди, якщо користуєтеся тим самим обліковим записом (email), з якого його купили.
+Чи потрібен інтернет?
+Ні. Працює й там, де немає зв'язку.
+Звук електронний?
+Ні. Це людські голоси, записані в студії: Йоргоса Фанараса або, за бажанням, жіночі.
+Чи можна налаштувати під мою висоту?
+Так. Висота змінюється за півтонами й за моріями.
+Чи підходить початківцям?
+Так. Застосунок задуманий і як допомога в навчанні візантійського співу.
+Якими мовами доступний застосунок?
+Грецькою та англійською. Українською перекладено лише цю сторінку.
+Ісон у вашому телефоні
+Одна покупка за 54,99 €, ваше назавжди
+Для Android та iOS застосунок купується окремо.
+Якщо я перейду з Android на iPhone, чи треба купувати знову?
+Так, і при переході з iPhone на Android теж. Google Play та App Store — різні магазини, і покупка в одному не діє в іншому. Продажем і оплатою займається магазин, а не автор застосунку.`,
+bg:`IsoFAn, византийски исон
+Ни Ди Га Па
+Приложението
+Авторът
+Въпроси
+Византийски исон с истински човешки гласове
+IsoFAn държи исона с гласа на Йоргос Фанарас, преподавател по византийска музика. За когато пеете и няма кой да държи исона до вас, и за когато се упражнявате.
+Отвори в App Store
+Намери в Google Play
+54,99 €, еднократно плащане, без абонамент. Работи без интернет. Цената и наличността може да се различават според държавата.
+Чуйте
+Спрете
+Исонът по мярката на вашия глас
+Избирате гласовете
+Три или шест гласа на Йоргос Фанарас или три женски гласа. Всички записани в студио.
+Височина по полутонове и мории
+Повишавате или понижавате основата по полутонове и я настройвате по-фино с мориите (микротонове).
+Византийска и европейска стълбица
+Сменяте стълбицата с един бутон.
+Ваши собствени интервали
+Настройвате стълбицата с числа, както желаете. Стойностите са ориентировъчни, не са действителните мории.
+Запис
+С REC записвате всичко, което чува микрофонът на устройството ви.
+Преглед на PDF
+Отваряте нотите си направо в приложението.
+Еквалайзер
+Седем честотни ленти, за да нагодите звука към помещението и колонката.
+Бутони, както ви е удобно
+Променяте подредбата им и ги оцветявате, за да ги различавате с един поглед.
+Теми и езици
+Тъмна, светла или ваш собствен цвят. Гръцки и английски.
+На певницата
+Когато няма исократ, IsoFAn държи исона, а вие сменяте тона с едно докосване там, където го иска мелодията.
+При упражнение
+Ученици и учители имат стабилна основа за паралаги и мелодия, на подходящата за всеки глас височина.
+Вътре в приложението
+В хоризонтално положение всички тонове са на два реда
+Еквалайзерът
+Изборът на гласове
+Йоргос Фанарас
+Преподавател по византийска музика, певец и автор на песни. Той създаде IsoFAn и мъжките гласове, които чувате, са негови.
+Онлайн уроци и Studio Fan
+Дава частни онлайн уроци по византийска музика и има собствено студио, Studio Fan.
+Контакт:
+Чести въпроси
+На какви устройства работи?
+На iPhone и iPad от App Store и на Android от Google Play.
+Има ли абонамент?
+Не. Плащате веднъж и е ваше завинаги, стига да използвате същия профил (имейл), с който сте го купили.
+Нужен ли е интернет?
+Не. Работи и там, където няма обхват.
+Звукът електронен ли е?
+Не. Това са човешки гласове, записани в студио: на Йоргос Фанарас или, ако предпочитате, женски.
+Мога ли да го настроя на моята височина?
+Да. Височината се променя по полутонове и по мории.
+Подходящо ли е за начинаещи?
+Да. Създадено е и като помощ при изучаването на псалтово пеене.
+На какви езици е приложението?
+На гръцки и английски. На български е преведена само тази страница.
+Исонът във вашия телефон
+Една покупка за 54,99 €, ваше завинаги
+За Android и iOS се купува поотделно.
+Ако премина от Android на iPhone, трябва ли да го купя отново?
+Да, същото важи и от iPhone към Android. Google Play и App Store са различни магазини и покупката в единия не важи в другия. Продажбата и плащането се извършват от магазина, а не от автора на приложението.`,
+sr:`IsoFAn, византијски исон
+Ни Ди Га Па
+Апликација
+Аутор
+Питања
+Византијски исон са правим људским гласовима
+IsoFAn држи исон гласом Јоргоса Фанараса, наставника византијске музике. За када појете, а нема ко да држи исон поред вас, и за када вежбате.
+Отвори у App Store
+Пронађи на Google Play
+54,99 €, једно плаћање, без претплате. Ради без интернета. Цена и доступност могу да се разликују од земље до земље.
+Послушај
+Заустави
+Исон по мери вашег гласа
+Бирате гласове
+Три или шест гласова Јоргоса Фанараса, или три женска гласа. Сви су снимљени у студију.
+Висина по полутоновима и моријама
+Подижете или спуштате основу по полутоновима и финије је подешавате моријама (микротоновима).
+Византијска и европска лествица
+Лествицу мењате једним дугметом.
+Ваши интервали
+Подешавате лествицу бројевима, како желите. Вредности су оријентационе, нису стварне морије.
+Снимање
+Дугметом REC снимате све што чује микрофон вашег уређаја.
+Преглед PDF-а
+Отварате ноте у самој апликацији.
+Еквилајзер
+Седам фреквенцијских опсега, да прилагодите звук простору и звучнику.
+Дугмад по вашој мери
+Мењате им распоред и бојите их, да их разликујете на први поглед.
+Теме и језици
+Тамна, светла или боја по вашем избору. Грчки и енглески.
+За певницом
+Када нема ко да држи исон, држи га IsoFAn, а ви мењате тон једним додиром тамо где то мелодија тражи.
+На вежбању
+Ученици и наставници имају стабилну основу за паралагију и мелодију, на висини која одговара сваком гласу.
+Унутар апликације
+У водоравном положају, сви тонови у два реда
+Еквилајзер
+Избор гласова
+Јоргос Фанарас
+Наставник византијске музике, певач и аутор песама. Направио је IsoFAn, а мушки гласови које чујете су његови.
+Онлајн часови и Studio Fan
+Држи приватне часове византијске музике преко интернета и има сопствени студио, Studio Fan.
+Контакт:
+Честа питања
+На којим уређајима ради?
+На iPhone и iPad уређајима из App Store и на Android уређајима са Google Play.
+Да ли има претплату?
+Не. Платите једном и ваша је заувек, под условом да користите исти налог (имејл) којим сте је купили.
+Да ли је потребан интернет?
+Не. Ради и тамо где нема сигнала.
+Да ли је звук електронски?
+Не. То су људски гласови снимљени у студију: Јоргоса Фанараса или, ако желите, женски.
+Могу ли да је подесим на своју висину?
+Да. Висина се мења по полутоновима и по моријама.
+Да ли је погодна за почетнике?
+Да. Замишљена је и као помоћ у учењу појања.
+На којим језицима је апликација?
+На грчком и енглеском. На српски је преведена само ова страница.
+Исон у вашем телефону
+Једна куповина од 54,99 €, ваша заувек
+За Android и iOS купује се одвојено.
+Ако пређем са Android-а на iPhone, морам ли поново да је купим?
+Да, а исто важи и за прелазак са iPhone-а на Android. Google Play и App Store су различите продавнице и куповина у једној не важи у другој. Продају и плаћање обавља продавница, а не аутор апликације.`,
+ar:`IsoFAn، الإيسون البيزنطي
+ني دي غا با
+التطبيق
+صاحب التطبيق
+أسئلة
+إيسون بيزنطي بأصوات بشرية حقيقية
+يمسك IsoFAn الإيسون بصوت يورغوس فاناراس، مدرّس الموسيقى البيزنطية. لمن يرتّل دون أن يكون إلى جانبه من يمسك الإيسون، وللتدريب والدراسة.
+افتح في App Store
+ابحث في Google Play
+54.99 يورو، دفعة واحدة، بلا اشتراك. يعمل دون إنترنت. قد يختلف السعر والتوفّر من بلد إلى آخر.
+استمع
+إيقاف
+الإيسون على مقاس صوتك
+اختر الأصوات
+ثلاثة أو ستة أصوات ليورغوس فاناراس، أو ثلاثة أصوات نسائية. جميعها مسجّلة في الاستوديو.
+الطبقة بأنصاف النغمات والموريا
+ارفع الأساس أو اخفضه بأنصاف النغمات، ثم اضبطه بدقة أكبر بالموريا (الأجزاء الصغيرة).
+السلّم البيزنطي والأوروبي
+بدّل السلّم بزر واحد.
+مسافاتك الخاصة
+اضبط السلّم بالأرقام كما تريد. القيم إرشادية وليست الموريا الحقيقية.
+التسجيل
+بزر REC تسجّل كل ما يسمعه ميكروفون جهازك.
+عرض PDF
+افتح نوتاتك داخل التطبيق.
+معادل الصوت
+سبعة نطاقات تردد، لتلائم الصوت مع المكان ومكبّر الصوت.
+أزرار كما يناسبك
+غيّر ترتيبها ولوّنها لتميّزها بنظرة واحدة.
+المظاهر واللغات
+داكن أو فاتح أو لون تختاره. اليونانية والإنجليزية.
+أثناء الترتيل
+حين يغيب من يمسك الإيسون، يمسكه IsoFAn، وأنت تبدّل النغمة بلمسة واحدة حيث يطلبها اللحن.
+أثناء الدراسة
+للطلاب والمعلّمين أساس ثابت للبارالاغي واللحن، على الطبقة المناسبة لكل صوت.
+داخل التطبيق
+في الوضع الأفقي، كل النغمات في صفّين
+معادل الصوت
+اختيار الأصوات
+يورغوس فاناراس
+مدرّس موسيقى بيزنطية ومغنٍّ ومؤلف أغانٍ. هو من صنع IsoFAn، والأصوات الرجالية التي تسمعها هي صوته.
+دروس عبر الإنترنت وStudio Fan
+يعطي دروسًا خصوصية في الموسيقى البيزنطية عبر الإنترنت، وله استوديو خاص به هو Studio Fan.
+للتواصل:
+أسئلة شائعة
+على أي أجهزة يعمل؟
+على iPhone وiPad من App Store، وعلى أجهزة Android من Google Play.
+هل يتطلّب اشتراكًا؟
+لا. تدفع مرة واحدة ويبقى لك دائمًا، شرط أن تستخدم الحساب نفسه (البريد الإلكتروني) الذي اشتريته به.
+هل يحتاج إلى إنترنت؟
+لا. يعمل حتى حيث لا توجد شبكة.
+هل الصوت إلكتروني؟
+لا. هي أصوات بشرية مسجّلة في الاستوديو: صوت يورغوس فاناراس أو أصوات نسائية إن فضّلت.
+هل يمكنني ضبطه على طبقتي؟
+نعم. تتغيّر الطبقة بأنصاف النغمات وبالموريا.
+هل يناسب المبتدئين؟
+نعم. صُمّم أيضًا للمساعدة في تعلّم الترتيل.
+بأي لغات يتوفّر التطبيق؟
+باليونانية والإنجليزية. هذه الصفحة وحدها مترجمة إلى العربية.
+الإيسون في هاتفك
+شراء واحد بسعر 54.99 يورو، لك دائمًا
+يُشترى التطبيق لأجهزة Android وiOS كلٌّ على حدة.
+إذا انتقلت من Android إلى iPhone، هل عليّ شراؤه من جديد؟
+نعم، وكذلك عند الانتقال من iPhone إلى Android. فمتجر Google Play ومتجر App Store مختلفان، والشراء من أحدهما لا يسري في الآخر. البيع والدفع يتمّان عبر المتجر، لا عبر صاحب التطبيق.`
+};

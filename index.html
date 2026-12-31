@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="el"><head><meta charset="utf-8">
+<title>Ισοκράτης IsoFAn</title>
+<link rel="artifact-thumbnail" href="thumb.jpg">
+<meta name="description" content="Ισοκράτης με τη φωνή του Γιώργου Φανάρα, για iPhone, iPad και Android. Δες και άκουσέ τον.">
+<link rel="icon" href="icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="IsoFAn">
+<meta property="og:title" content="IsoFAn, βυζαντινός ισοκράτης με ανθρώπινη φωνή">
+<meta property="og:description" content="Ισοκράτης με τη φωνή του Γιώργου Φανάρα, για iPhone, iPad και Android. Δες και άκουσέ τον.">
+<meta property="og:url" content="https://isofan-ai.github.io/isofan/">
+<meta property="og:image" content="https://isofan-ai.github.io/isofan/thumb.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="claude:search" content="Σελίδα παρουσίασης της εφαρμογής IsoFAn, ενός βυζαντινού ισοκράτη για κινητό και tablet με ανθρώπινη φωνή. Ο επισκέπτης βλέπει την οθόνη με τα κουμπιά να πατιούνται αυτόματα, ακούει δείγμα του ήχου, διαβάζει τι κάνει η εφαρμογή και πηγαίνει στα καταστήματα. Μπλε φόντο με τιρκουάζ. Διαθέσιμη σε 13 γλώσσες. App landing page, Byzantine chant drone, ison.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;600&family=GFS+Neohellenic:wght@700&family=Alegreya:wght@700&family=Noto+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#3b4a93;--deep:#263168;--char:#262729;--mint:#6df2dc;--w:#fff;--hd:"GFS Neohellenic",Commissioner,serif}
+:root:not(:lang(el)){--hd:Alegreya,Georgia,serif}
+:root:lang(ar){--hd:"Noto Sans Arabic",sans-serif}:root:lang(ar) body{font-family:Commissioner,"Noto Sans Arabic",sans-serif}:root:lang(ar) :is(h1,h2,h3){line-height:1.35}
+select{min-height:44px;padding:0 12px;font:16px Commissioner,"Noto Sans Arabic",sans-serif;color:#fff;background:var(--deep);border:1px solid #ffffff88;border-radius:10px;cursor:pointer}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:20px}
+body{margin:0;color-scheme:dark;background:var(--blue);color:var(--w);font:17px/1.6 Commissioner,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.key,.logo{font-family:var(--hd);font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,5.4vw,60px)}h2{font-size:clamp(32px,4vw,44px)}h3{font-size:25px}
+p{margin:0;max-width:62ch}a{color:inherit}
+.band{padding:clamp(40px,6vw,80px) max(5vw,18px)}.in{max-width:1120px;margin:auto}
+header{padding:18px max(5vw,18px)}header nav{margin-inline-start:auto}header .in{display:flex;align-items:center;justify-content:space-between;gap:8px 24px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:12px;font-size:26px;text-decoration:none}.logo{direction:ltr}.logo img{width:46px;border-radius:11px}.logo .word,footer .word{width:auto;height:34px;border-radius:0}
+footer .word{display:block;margin-bottom:12px}
+nav{display:flex;gap:4px 20px;flex-wrap:wrap}nav a{min-height:44px;display:flex;align-items:center;text-decoration:none}nav a:hover{text-decoration:underline}
+.hero{padding-top:clamp(16px,3vw,40px)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);align-items:center}
+.txt{display:grid;gap:22px}.txt p{font-size:19px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 24px;border-radius:12px;background:var(--mint);color:#10231f;font-weight:600;text-decoration:none}
+.btn.alt{background:none;color:#fff;box-shadow:inset 0 0 0 2px #fff}
+.btn:hover{filter:brightness(1.08)}:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.txt .sep{font-size:16px;font-weight:600;color:#fff;margin-top:-12px}
+.txt small:not(.sep),.note{font-size:14px;color:#dfe4fb}
+.phone{direction:ltr;position:relative;width:100%;max-width:330px;margin:auto;border:9px solid #0f1011;border-radius:44px;overflow:hidden;background:#303030}
+.phone img{display:block;width:100%;height:auto}
+.hit{position:absolute;width:31.2%;height:13.2%;opacity:0;border:4px solid #ffd91c;box-shadow:0 0 18px 2px #ffd91c;transition:opacity .1s}
+.hit.on{opacity:1}
+.play{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:20px}
+.play output{font:700 24px var(--hd);min-width:44px}
+.play button{min-height:52px;padding:0 26px;font:600 17px Commissioner,sans-serif;color:#10231f;background:var(--mint);border:0;border-radius:12px;cursor:pointer}
+@media(prefers-reduced-motion:reduce){.hit{transition:none}}
+.shot{display:block;width:100%;border-radius:16px;border:5px solid #0f1011}
+figure{margin:0}figcaption{margin-top:12px}
+.shots{display:grid;grid-template-columns:minmax(0,1.22fr) minmax(0,1fr);gap:28px;margin-top:36px;align-items:start}
+.dark{background:var(--char)}.deep{background:var(--deep)}.mint{background:var(--mint);color:#10231f}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:36px 48px;margin-top:36px}.feat p{margin-top:8px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 56px}.two>div{display:grid;gap:16px;align-content:start}
+details{border-top:1px solid #ffffff55;padding:6px 0}details:last-child{border-bottom:1px solid #ffffff55}
+summary{cursor:pointer;font-weight:600;font-size:19px;padding:12px 0}details p{padding-bottom:14px}.faq{margin-top:28px}
+.buy .in{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px}
+.buy .btn{background:#10231f;color:#fff}.buy .alt{background:none;color:#10231f;box-shadow:inset 0 0 0 2px #10231f}
+.buy p{margin-top:8px}
+footer{padding:28px max(5vw,18px);background:var(--char);font-size:15px}
+@media(max-width:760px){header nav{order:3;width:100%}.hero .in,.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.logo{gap:9px}.logo img{width:42px}.logo .word{height:26px}nav{gap:0 14px;font-size:15px}.feat,.shots{grid-template-columns:minmax(0,1fr)}}
+</style></head><body>
+<header><div class="in"><a class="logo" href="#top"><img src="icon.png" alt=""><img class="word" src="logo.png" alt="IsoFAn"></a>
+<nav><a data-t="n1" href="#app">Η εφαρμογή</a><a data-t="n2" href="#maker">Ο δημιουργός</a><a data-t="n3" href="#faq">Ερωτήσεις</a></nav><select id="lang" aria-label="Γλώσσα, Language"></select></div></header>
+<main id="top">
+<section class="band hero"><div class="in">
+<div class="txt"><h1 data-t="h1">Βυζαντινός ισοκράτης με ανθρώπινη φωνή</h1>
+<p data-t="lead">Το IsoFAn κρατάει το ίσο με τη φωνή του Γιώργου Φανάρα, καθηγητή βυζαντινής μουσικής. Για όταν ψάλλεις χωρίς ισοκράτη δίπλα σου και για όταν μελετάς.</p>
+<div class="cta"><a data-t="as" class="btn" href="https://apps.apple.com/app/id6443764042">Άνοιγμα στο App Store</a><a data-t="gp" class="btn alt" href="https://play.google.com/store/search?q=isofan&amp;c=apps">Εύρεση στο Google Play</a></div>
+<small data-t="price">54,99 €, μία φορά, χωρίς συνδρομή. Λειτουργεί χωρίς ίντερνετ. Η τιμή και η διαθεσιμότητα μπορεί να διαφέρουν ανά χώρα.</small>
+<small data-t="sep" class="sep">Για Android και iOS αγοράζεται χωριστά.</small></div>
+<div><div class="phone"><img id="main" src="main.webp" width="780" height="1688" alt="Η κεντρική οθόνη του IsoFAn με τα χρωματιστά κουμπιά των φθόγγων">
+<i class="hit" style="left:2.2%;top:33.1%"></i><i class="hit" style="left:34.4%;top:46.8%"></i><i class="hit" style="left:2.2%;top:46.8%"></i><i class="hit" style="left:34.4%;top:33.1%"></i></div>
+<div class="play"><output id="now" aria-live="off">Νη</output><button id="pp">Άκουσέ το</button></div><audio id="au" src="demo.mp3" preload="auto"></audio></div>
+</div></div></section>
+<section class="band dark" id="app"><div class="in"><h2 data-t="fh">Το ίσο στα μέτρα της φωνής σου</h2>
+<div class="feat">
+<div><h3 data-t="f1">Διαλέγεις φωνές</h3><p data-t="f1p">Τρεις ή έξι φωνές του Γιώργου Φανάρα, ή τρεις γυναικείες. Όλες ηχογραφημένες στο στούντιο.</p></div>
+<div><h3 data-t="f2">Τόνος ανά μόριο και ημιτόνιο</h3><p data-t="f2p">Ανεβάζεις ή κατεβάζεις τη βάση με ημιτόνια και κάνεις πιο λεπτή ρύθμιση με τα μόρια.</p></div>
+<div><h3 data-t="f3">Βυζαντινή και ευρωπαϊκή κλίμακα</h3><p data-t="f3p">Αλλάζεις κλίμακα με ένα κουμπί.</p></div>
+<div><h3 data-t="f4">Δικά σου διαστήματα</h3><p data-t="f4p">Προσαρμόζεις με αριθμούς την κλίμακα όπως τη θέλεις. Οι τιμές είναι ενδεικτικές, δεν είναι τα πραγματικά μόρια.</p></div>
+<div><h3 data-t="f5">Ηχογράφηση</h3><p data-t="f5p">Με το REC γράφεις ό,τι ακούει το μικρόφωνο της συσκευής σου.</p></div>
+<div><h3 data-t="f6">Προβολή PDF</h3><p data-t="f6p">Ανοίγεις τα μουσικά σου κείμενα μέσα από την εφαρμογή.</p></div>
+<div><h3 data-t="f7">Ισοσταθμιστής</h3><p data-t="f7p">Επτά περιοχές συχνοτήτων, για να φέρεις τον ήχο στα μέτρα του χώρου και του ηχείου σου.</p></div>
+<div><h3 data-t="f8">Κουμπιά όπως σε βολεύουν</h3><p data-t="f8p">Αλλάζεις τη διάταξή τους και τα κάνεις χρωματιστά, για να τα ξεχωρίζεις με μια ματιά.</p></div>
+<div><h3 data-t="f9">Θέματα και γλώσσες</h3><p data-t="f9p">Σκοτεινό, φωτεινό ή δικό σου χρώμα. Ελληνικά και αγγλικά.</p></div>
+</div>
+</div></section>
+<section class="band"><div class="in two">
+<div><h2 data-t="a1">Στο αναλόγιο</h2><p data-t="a1p">Όταν λείπει ο ισοκράτης, το IsoFAn κρατάει το ίσο και εσύ αλλάζεις φθόγγο με ένα άγγιγμα, εκεί που το ζητάει το μέλος.</p></div>
+<div><h2 data-t="a2">Στη μελέτη</h2><p data-t="a2p">Μαθητές και δάσκαλοι έχουν σταθερή βάση για την παραλλαγή και το μέλος, στο ύψος που ταιριάζει σε κάθε φωνή.</p></div>
+</div></section>
+<section class="band dark"><div class="in"><h2 data-t="ih">Μέσα στην εφαρμογή</h2>
+<figure style="margin-top:36px"><img class="shot" src="wide.webp" alt="Το IsoFAn σε οριζόντια θέση, με όλα τα κουμπιά σε δύο σειρές"><figcaption data-t="c1">Σε οριζόντια θέση, όλοι οι φθόγγοι σε δύο σειρές</figcaption></figure>
+<div class="shots"><figure><img class="shot" src="eq.webp" alt="Ο ισοσταθμιστής με επτά ρυθμιστικά"><figcaption data-t="c2">Ο ισοσταθμιστής</figcaption></figure>
+<figure><img class="shot" src="voices.webp" alt="Το μενού επιλογής φωνών"><figcaption data-t="c3">Η επιλογή φωνών</figcaption></figure></div></div></section>
+<section class="band deep" id="maker"><div class="in two">
+<div><h2 data-t="mk">Γιώργος Φανάρας</h2><p data-t="mkp">Καθηγητής βυζαντινής μουσικής, τραγουδιστής και δημιουργός τραγουδιών. Έφτιαξε το IsoFAn και οι ανδρικές φωνές που ακούς είναι δικές του.</p></div>
+<div><h3 data-t="st">Διαδικτυακά μαθήματα και Studio Fan</h3><p data-t="stp">Παραδίδει ιδιαίτερα μαθήματα βυζαντινής μουσικής μέσω διαδικτύου και έχει το δικό του στούντιο, το Studio Fan.</p><p><span data-t="ct">Επικοινωνία:</span> <a href="mailto:studiofan.fanaras@gmail.com">studiofan.fanaras@gmail.com</a></p></div>
+</div></section>
+<section class="band dark" id="faq"><div class="in"><h2 data-t="qh">Συχνές ερωτήσεις</h2><div class="faq">
+<details open><summary data-t="q1">Σε ποιες συσκευές λειτουργεί;</summary><p data-t="r1">Σε iPhone και iPad από το App Store, και σε Android από το Google Play.</p></details>
+<details open><summary data-t="q2">Έχει συνδρομή;</summary><p data-t="r2">Όχι. Πληρώνεις μία φορά και το έχεις για πάντα, αρκεί να χρησιμοποιείς τον ίδιο λογαριασμό (email) με τον οποίο το αγόρασες.</p></details>
+<details open><summary data-t="q8">Αν αλλάξω από Android σε iPhone, πρέπει να το αγοράσω ξανά;</summary><p data-t="r8">Ναι, το ίδιο και από iPhone σε Android. Το Google Play και το App Store είναι διαφορετικά καταστήματα και η αγορά στο ένα δεν ισχύει στο άλλο. Την πώληση και την πληρωμή τις κάνει το κατάστημα, όχι ο δημιουργός της εφαρμογής.</p></details>
+<details><summary data-t="q3">Χρειάζεται ίντερνετ;</summary><p data-t="r3">Όχι. Λειτουργεί και εκεί που δεν έχει σήμα.</p></details>
+<details><summary data-t="q4">Ο ήχος είναι ηλεκτρονικός;</summary><p data-t="r4">Όχι. Είναι ανθρώπινες φωνές: του Γιώργου Φανάρα ή, αν προτιμάς, γυναικείες, ηχογραφημένες στο στούντιο.</p></details>
+<details><summary data-t="q5">Μπορώ να το φέρω στον τόνο μου;</summary><p data-t="r5">Ναι. Ο τόνος αλλάζει ανά ημιτόνιο και ανά μόριο.</p></details>
+<details><summary data-t="q6">Κάνει για αρχάριους;</summary><p data-t="r6">Ναι. Είναι φτιαγμένο και ως βοήθημα στην ψαλτική εκπαίδευση.</p></details>
+<details><summary data-t="q7">Σε ποιες γλώσσες είναι η εφαρμογή;</summary><p data-t="r7">Στα ελληνικά και στα αγγλικά.</p></details>
+</div></div></section>
+<section class="band mint buy"><div class="in"><div><h2 data-t="bh">Βάλε το ίσο στο κινητό σου</h2><p data-t="bp">Μία αγορά 54,99 €, για πάντα δικό σου</p><p data-t="sep">Για Android και iOS αγοράζεται χωριστά.</p></div>
+<div class="cta"><a class="btn" href="https://apps.apple.com/app/id6443764042">App Store</a><a class="btn alt" href="https://play.google.com/store/search?q=isofan&amp;c=apps">Google Play</a></div></div></section>
+</main>
+<footer><div class="in"><img class="word" src="logo.png" alt="IsoFAn">Γιώργος Φανάρας, Studio Fan, <a href="mailto:studiofan.fanaras@gmail.com">studiofan.fanaras@gmail.com</a></div></footer>
+<script src="lang.js"></script>
+<script>{
+// Γλώσσα: πρώτα το #xx του link, μετά η τελευταία επιλογή, μετά η γλώσσα της συσκευής, αλλιώς αγγλικά
+const root=document.documentElement,sel=document.getElementById('lang'),els=[...document.querySelectorAll('[data-t]')];
+const el={title:document.title,notes:'Νη Δι Γα Πα',listen:'Άκουσέ το',stop:'Σταμάτα'};
+for(const e of els)el[e.dataset.t]=e.textContent;
+const all={el};for(const l in TEXT){const v=TEXT[l].split('\n');all[l]=Object.fromEntries(KEYS.map((k,i)=>[k,v[i]]))}
+sel.innerHTML=Object.keys(NAMES).map(l=>`<option value="${l}" lang="${l}">${NAMES[l]}</option>`).join('');
+const use=l=>{const t=all[l];window.L=t;root.lang=l;root.dir=l==='ar'?'rtl':'ltr';sel.value=l;document.title=t.title;
+  for(const e of els)e.textContent=t[e.dataset.t];
+  document.getElementById('main').src=l==='el'?'main.webp':'main-en.webp';dispatchEvent(new Event('lang'))};
+let saved;try{saved=localStorage.getItem('lang')}catch{}
+const near={be:'ru',mo:'ro',sh:'sr'};
+const want=[location.hash.slice(1),saved,...(navigator.languages||[navigator.language])].map(x=>(x||'').toLowerCase().split('-')[0]).map(x=>near[x]||x);
+use(want.find(x=>Object.hasOwn(NAMES,x))||'en');
+sel.onchange=()=>{use(sel.value);try{localStorage.setItem('lang',sel.value)}catch{}};
+addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(Object.hasOwn(NAMES,h))use(h)});
+}
+{
+// Πότε αρχίζει κάθε φθόγγος στο demo.mp3, σε δευτερόλεπτα
+const notes=[0,2.63,4.93,7.23],off=9.9,len=10.6;
+const $=i=>document.getElementById(i),au=$('au'),pp=$('pp'),now=$('now'),hits=[...document.querySelectorAll('.hit')];
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let t0=performance.now(),last=-2;
+const label=()=>pp.textContent=au.paused?L.listen:L.stop;
+const tick=()=>{
+  const t=au.paused?(still?0:(performance.now()-t0)/1000%len):au.currentTime;
+  const k=t>off?-1:notes.findLastIndex(n=>n<=t);
+  if(k!==last){last=k;hits.forEach((h,j)=>h.classList.toggle('on',j===k));now.textContent=k<0?'':L.notes.split(' ')[k]}
+  requestAnimationFrame(tick)};
+pp.onclick=()=>{if(au.paused){au.currentTime=0;au.play().catch(label)}else au.pause()};
+au.onplay=label;au.onpause=()=>{t0=performance.now();label()};
+addEventListener('lang',()=>{last=-2;label()});label();tick();
+}</script></body></html>
