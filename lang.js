@@ -1,5 +1,5 @@
 // Μία γραμμή ανά κλειδί, με τη σειρά του KEYS. Τα ελληνικά διαβάζονται από το index.html.
-const KEYS='title notes n1 n2 n3 h1 lead as gp price listen stop fh f1 f1p f2 f2p f3 f3p f4 f4p f5 f5p f6 f6p f7 f7p f8 f8p f9 f9p a1 a1p a2 a2p ih c1 c2 c3 mk mkp st stp qh q1 r1 q2 r2 q3 r3 q4 r4 q5 r5 q6 r6 q7 r7 bh bp sep q8 r8 fbp sh s1 s1p s2 s2p s3 s3p s4 s4p i1 i2 sc loc rate q9 r9 q10 r10 q11 r11'.split(' ');
+const KEYS='title notes n1 n2 n3 h1 lead as gp price listen stop fh f1 f1p f2 f2p f3 f3p f4 f4p f5 f5p f6 f6p f7 f7p f8 f8p f9 f9p a1 a1p a2 a2p ih c1 c2 c3 mk mkp st stp qh q1 r1 q2 r2 q3 r3 q4 r4 q5 r5 q6 r6 q7 r7 bh bp sep q8 r8 fbp sh s1 s1p s2 s2p s3 s3p s4 s4p i1 i2 sc loc rate q9 r9 q10 r10 q11 r11 q12 r12'.split(' ');
 const NAMES={el:'Ελληνικά',en:'English',fr:'Français',de:'Deutsch',es:'Español',it:'Italiano',pt:'Português',ro:'Română',ru:'Русский',uk:'Українська',bg:'Български',sr:'Српски',ar:'العربية'};
 const TEXT={
 en:`IsoFAn ison app
@@ -85,7 +85,9 @@ No. The app is yours forever. On your new phone, sign in to Google Play or the A
 I installed the app with a code. If I delete it or change phones, will I need the code again?
 No. The code works once and expires as soon as you use it. To put the app back, open Google Play if you have an Android phone, or the App Store if you have an iPhone or iPad. Search for “IsoFAn” and tap to download. Just make sure the phone uses the same email as before.
 Why can't I hear the low Di, the black key?
-The low Di (−Δι) is in the set with 3 voices of Fanaras, not in the one with 6 voices. Open the settings with the gear at the top left, choose the 3 voices of Fanaras, and you will hear it.`,
+The low Di (−Δι) is in the set with 3 voices of Fanaras, not in the one with 6 voices. Open the settings with the gear at the top left, choose the 3 voices of Fanaras, and you will hear it.
+Does it work on a computer?
+No, neither on Windows nor on a Mac. It only works on Android phones and tablets, and on iPhone and iPad.`,
 fr:`IsoFAn, ison byzantin
 Ni Di Ga Pa
 L'application
@@ -169,7 +171,9 @@ Non. L'application est à vous pour toujours. Sur le nouveau téléphone, connec
 J'ai installé l'application avec un code. Si je la supprime ou si je change de téléphone, en aurai-je encore besoin ?
 Non. Le code est à usage unique et expire dès que vous l'utilisez. Pour remettre l'application, ouvrez Google Play si vous avez un téléphone Android, ou l'App Store si vous avez un iPhone ou un iPad. Cherchez « IsoFAn » et appuyez pour télécharger. Il suffit que le téléphone utilise la même adresse e-mail qu'avant.
 Pourquoi n'entend-on pas le Di grave, la touche noire ?
-Le Di grave (−Δι) se trouve dans l'ensemble de 3 voix de Fanaras, pas dans celui de 6 voix. Ouvrez les réglages avec la roue dentée en haut à gauche, choisissez les 3 voix de Fanaras et vous l'entendrez.`,
+Le Di grave (−Δι) se trouve dans l'ensemble de 3 voix de Fanaras, pas dans celui de 6 voix. Ouvrez les réglages avec la roue dentée en haut à gauche, choisissez les 3 voix de Fanaras et vous l'entendrez.
+Fonctionne-t-elle sur ordinateur ?
+Non, ni sur Windows ni sur Mac. Elle fonctionne uniquement sur les téléphones et tablettes Android, ainsi que sur iPhone et iPad.`,
 de:`IsoFAn, byzantinisches Ison
 Ni Di Ga Pa
 Die App
@@ -253,7 +257,9 @@ Nein. Die App gehört dir für immer. Melde dich auf dem neuen Handy bei Google 
 Ich habe die App mit einem Code installiert. Brauche ich ihn wieder, wenn ich sie lösche oder das Handy wechsle?
 Nein. Der Code gilt nur einmal und verfällt, sobald du ihn einlöst. Um die App wieder zu installieren, öffne Google Play, wenn du ein Android-Handy hast, oder den App Store, wenn du ein iPhone oder iPad hast. Suche nach „IsoFAn“ und tippe auf Herunterladen. Wichtig ist nur, dass das Handy dieselbe E-Mail-Adresse nutzt wie vorher.
 Warum höre ich das tiefe Di, die schwarze Taste, nicht?
-Das tiefe Di (−Δι) ist im Set mit 3 Stimmen von Fanaras enthalten, nicht in dem mit 6 Stimmen. Öffne die Einstellungen über das Zahnrad oben links, wähle die 3 Stimmen von Fanaras, und du hörst es.`,
+Das tiefe Di (−Δι) ist im Set mit 3 Stimmen von Fanaras enthalten, nicht in dem mit 6 Stimmen. Öffne die Einstellungen über das Zahnrad oben links, wähle die 3 Stimmen von Fanaras, und du hörst es.
+Läuft die App auf dem Computer?
+Nein, weder unter Windows noch auf dem Mac. Sie läuft nur auf Android-Handys und -Tablets sowie auf iPhone und iPad.`,
 es:`IsoFAn, ison bizantino
 Ni Di Ga Pa
 La aplicación
@@ -337,7 +343,9 @@ No. La aplicación es tuya para siempre. En el móvil nuevo, inicia sesión en G
 Instalé la aplicación con un código. Si la borro o cambio de móvil, ¿lo necesitaré otra vez?
 No. El código es de un solo uso y caduca en cuanto lo canjeas. Para volver a instalar la aplicación, abre Google Play si tienes Android, o App Store si tienes iPhone o iPad. Busca «IsoFAn» y pulsa para descargarla. Solo hace falta que el móvil use el mismo correo que antes.
 ¿Por qué no se oye el Di grave, la tecla negra?
-El Di grave (−Δι) está en el conjunto de 3 voces de Fanaras, no en el de 6 voces. Abre los ajustes con el engranaje de arriba a la izquierda, elige las 3 voces de Fanaras y lo oirás.`,
+El Di grave (−Δι) está en el conjunto de 3 voces de Fanaras, no en el de 6 voces. Abre los ajustes con el engranaje de arriba a la izquierda, elige las 3 voces de Fanaras y lo oirás.
+¿Funciona en el ordenador?
+No, ni en Windows ni en Mac. Solo funciona en móviles y tabletas Android, y en iPhone y iPad.`,
 it:`IsoFAn, ison bizantino
 Ni Di Ga Pa
 L'app
@@ -421,7 +429,9 @@ No. L'app è tua per sempre. Sul nuovo telefono accedi a Google Play o all'App S
 Ho installato l'app con un codice. Se la cancello o cambio telefono, mi servirà di nuovo?
 No. Il codice è monouso e scade appena lo usi. Per rimettere l'app, apri Google Play se hai un telefono Android, oppure l'App Store se hai un iPhone o un iPad. Cerca «IsoFAn» e tocca per scaricarla. Basta che il telefono usi la stessa email di prima.
 Perché non sento il Di basso, il tasto nero?
-Il Di basso (−Δι) è nel set con 3 voci di Fanaras, non in quello con 6 voci. Apri le impostazioni con l'ingranaggio in alto a sinistra, scegli le 3 voci di Fanaras e lo sentirai.`,
+Il Di basso (−Δι) è nel set con 3 voci di Fanaras, non in quello con 6 voci. Apri le impostazioni con l'ingranaggio in alto a sinistra, scegli le 3 voci di Fanaras e lo sentirai.
+Funziona sul computer?
+No, né su Windows né su Mac. Funziona solo su telefoni e tablet Android e su iPhone e iPad.`,
 pt:`IsoFAn, ison bizantino
 Ni Di Ga Pa
 A aplicação
@@ -505,7 +515,9 @@ Não. A aplicação é sua para sempre. No novo telemóvel, inicie sessão no Go
 Instalei a aplicação com um código. Se a apagar ou mudar de telemóvel, vou precisar dele outra vez?
 Não. O código é de utilização única e expira assim que o utiliza. Para voltar a instalar a aplicação, abra o Google Play se tiver Android, ou a App Store se tiver iPhone ou iPad. Procure «IsoFAn» e toque para descarregar. Basta que o telemóvel use o mesmo email de antes.
 Porque não se ouve o Di grave, a tecla preta?
-O Di grave (−Δι) está no conjunto de 3 vozes de Fanaras, não no de 6 vozes. Abra as definições na roda dentada, em cima à esquerda, escolha as 3 vozes de Fanaras e vai ouvi-lo.`,
+O Di grave (−Δι) está no conjunto de 3 vozes de Fanaras, não no de 6 vozes. Abra as definições na roda dentada, em cima à esquerda, escolha as 3 vozes de Fanaras e vai ouvi-lo.
+Funciona no computador?
+Não, nem em Windows nem em Mac. Só funciona em telemóveis e tablets Android, e em iPhone e iPad.`,
 ro:`IsoFAn, ison bizantin
 Ni Di Ga Pa
 Aplicația
@@ -589,7 +601,9 @@ Nu. Aplicația este a ta pentru totdeauna. Pe telefonul nou, conectează-te la G
 Am instalat aplicația cu un cod. Dacă o șterg sau îmi schimb telefonul, voi avea din nou nevoie de el?
 Nu. Codul este de unică folosință și expiră imediat ce îl folosești. Ca să pui din nou aplicația, deschide Google Play dacă ai telefon Android sau App Store dacă ai iPhone ori iPad. Caută „IsoFAn” și apasă pentru descărcare. Trebuie doar ca telefonul să folosească același e-mail ca înainte.
 De ce nu se aude Di de jos, tasta neagră?
-Di de jos (−Δι) este în setul cu 3 voci Fanaras, nu în cel cu 6 voci. Deschide setările din rotița din stânga sus, alege cele 3 voci Fanaras și îl vei auzi.`,
+Di de jos (−Δι) este în setul cu 3 voci Fanaras, nu în cel cu 6 voci. Deschide setările din rotița din stânga sus, alege cele 3 voci Fanaras și îl vei auzi.
+Funcționează pe calculator?
+Nu, nici pe Windows, nici pe Mac. Funcționează doar pe telefoane și tablete Android și pe iPhone și iPad.`,
 ru:`IsoFAn, византийский исон
 Ни Ди Га Па
 Приложение
@@ -673,7 +687,9 @@ StudioFAn, где ваш голос находит своё место
 Я установил приложение по коду. Если я удалю его или сменю телефон, код понадобится снова?
 Нет. Код одноразовый и перестаёт действовать сразу после использования. Чтобы снова установить приложение, откройте Google Play, если у вас Android, или App Store, если у вас iPhone или iPad. Найдите в поиске «IsoFAn» и нажмите, чтобы скачать. Нужно лишь, чтобы на телефоне был тот же email, что и раньше.
 Почему не слышно нижнее Ди, чёрную кнопку?
-Нижнее Ди (−Δι) есть в наборе из 3 голосов Фанараса, а не из 6. Откройте настройки (шестерёнка слева вверху), выберите 3 голоса Фанараса, и вы его услышите.`,
+Нижнее Ди (−Δι) есть в наборе из 3 голосов Фанараса, а не из 6. Откройте настройки (шестерёнка слева вверху), выберите 3 голоса Фанараса, и вы его услышите.
+Работает ли приложение на компьютере?
+Нет, ни на Windows, ни на Mac. Оно работает только на телефонах и планшетах Android, а также на iPhone и iPad.`,
 uk:`IsoFAn, візантійський ісон
 Ні Ді Га Па
 Застосунок
@@ -757,7 +773,9 @@ StudioFAn, де ваш голос знаходить своє місце
 Я встановив застосунок за кодом. Якщо я видалю його або зміню телефон, код знадобиться знову?
 Ні. Код одноразовий і перестає діяти одразу після використання. Щоб знову встановити застосунок, відкрийте Google Play, якщо у вас Android, або App Store, якщо у вас iPhone чи iPad. Знайдіть у пошуку «IsoFAn» і натисніть, щоб завантажити. Потрібно лише, щоб на телефоні був той самий email, що й раніше.
 Чому не чути нижнє Ді, чорну кнопку?
-Нижнє Ді (−Δι) є в наборі з 3 голосів Фанараса, а не з 6. Відкрийте налаштування (шестерня вгорі ліворуч), виберіть 3 голоси Фанараса, і ви його почуєте.`,
+Нижнє Ді (−Δι) є в наборі з 3 голосів Фанараса, а не з 6. Відкрийте налаштування (шестерня вгорі ліворуч), виберіть 3 голоси Фанараса, і ви його почуєте.
+Чи працює застосунок на комп’ютері?
+Ні, ні на Windows, ні на Mac. Він працює лише на телефонах і планшетах Android, а також на iPhone та iPad.`,
 bg:`IsoFAn, византийски исон
 Ни Ди Га Па
 Приложението
@@ -841,7 +859,9 @@ StudioFAn, където гласът ви намира своето място
 Инсталирах приложението с код. Ако го изтрия или сменя телефона си, ще ми трябва ли отново?
 Не. Кодът е за еднократна употреба и става невалиден веднага щом го използвате. За да инсталирате приложението отново, отворете Google Play, ако телефонът ви е с Android, или App Store, ако имате iPhone или iPad. Потърсете „IsoFAn“ и натиснете, за да го изтеглите. Достатъчно е телефонът да използва същия имейл както преди.
 Защо не се чува долното Ди, черният бутон?
-Долното Ди (−Δι) е в набора с 3 гласа на Фанарас, а не в този с 6 гласа. Отворете настройките от зъбното колело горе вляво, изберете 3-те гласа на Фанарас и ще го чуете.`,
+Долното Ди (−Δι) е в набора с 3 гласа на Фанарас, а не в този с 6 гласа. Отворете настройките от зъбното колело горе вляво, изберете 3-те гласа на Фанарас и ще го чуете.
+Работи ли на компютър?
+Не, нито на Windows, нито на Mac. Работи само на телефони и таблети с Android и на iPhone и iPad.`,
 sr:`IsoFAn, византијски исон
 Ни Ди Га Па
 Апликација
@@ -925,7 +945,9 @@ StudioFAn, где ваш глас налази своје место
 Инсталирао сам апликацију помоћу кода. Ако је обришем или променим телефон, да ли ће ми поново требати?
 Не. Код је за једнократну употребу и престаје да важи чим га искористите. Да бисте поново инсталирали апликацију, отворите Google Play ако имате Android телефон, или App Store ако имате iPhone или iPad. Потражите „IsoFAn“ и додирните да је преузмете. Потребно је само да телефон користи исту имејл адресу као и раније.
 Зашто се не чује доње Ди, црно дугме?
-Доње Ди (−Δι) налази се у сету са 3 гласа Фанараса, а не у оном са 6 гласова. Отворите подешавања преко зупчаника горе лево, изаберите 3 гласа Фанараса и чућете га.`,
+Доње Ди (−Δι) налази се у сету са 3 гласа Фанараса, а не у оном са 6 гласова. Отворите подешавања преко зупчаника горе лево, изаберите 3 гласа Фанараса и чућете га.
+Да ли ради на рачунару?
+Не, ни на Windows-у ни на Mac-у. Ради само на Android телефонима и таблетима и на iPhone-у и iPad-у.`,
 ar:`IsoFAn، الإيسون البيزنطي
 ني دي غا با
 التطبيق
@@ -1009,5 +1031,7 @@ StudioFAn، حيث يجد صوتك مكانه
 ثبّتُّ التطبيق برمز. إذا حذفته أو غيّرت هاتفي، هل سأحتاج إلى الرمز مرة أخرى؟
 لا. الرمز يُستخدم مرة واحدة وتنتهي صلاحيته فور استخدامه. لإعادة تثبيت التطبيق، افتح Google Play إذا كان هاتفك Android، أو App Store إذا كان لديك iPhone أو iPad. ابحث عن «IsoFAn» واضغط لتنزيله. يكفي أن يكون على الهاتف البريد الإلكتروني نفسه الذي كان من قبل.
 لماذا لا أسمع «دي» المنخفضة، أي الزر الأسود؟
-نغمة «دي» المنخفضة (−Δι) موجودة في مجموعة أصوات فاناراس الثلاثة، لا في مجموعة الأصوات الستة. افتح الإعدادات من رمز الترس في أعلى اليسار، واختر أصوات فاناراس الثلاثة، وستسمعها.`
+نغمة «دي» المنخفضة (−Δι) موجودة في مجموعة أصوات فاناراس الثلاثة، لا في مجموعة الأصوات الستة. افتح الإعدادات من رمز الترس في أعلى اليسار، واختر أصوات فاناراس الثلاثة، وستسمعها.
+هل يعمل على الحاسوب؟
+لا، لا على Windows ولا على Mac. يعمل فقط على هواتف Android وأجهزته اللوحية، وعلى iPhone وiPad.`
 };
