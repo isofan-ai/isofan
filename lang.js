@@ -10,7 +10,7 @@ Questions
 A Byzantine ison with real human voices
 IsoFAn holds the ison with the voice of Giorgos Fanaras, teacher of Byzantine music. For when you chant with no one beside you to hold the ison, and for when you practise.
 Open in the App Store
-Find on Google Play
+Open in Google Play
 €54.99, paid once, no subscription. Works offline. Price and availability may vary by country.
 Listen
 Stop
@@ -77,7 +77,7 @@ Live streaming
 Live broadcast of your music or event over the internet.
 The door closes and the quiet stays. Warm light, wood all around you, a microphone at your height. On the other side of the glass, someone is listening who has stood in your place countless times.
 Giorgos Fanaras knows music from the inside: song, tradition, chant. He hears where you hold back and where you have more to give, and tells you simply and kindly. He advises you as a musician and records you as an engineer.
-Bring your song, an idea you are still only humming.
+Bring your song or an idea you are still only humming.
 Ampelokipoi, Thessaloniki, Greece. By appointment.`,
 fr:`IsoFAn, ison byzantin
 Ni Di Ga Pa
@@ -87,7 +87,7 @@ Questions
 L'ison byzantin avec de vraies voix humaines
 IsoFAn tient l'ison avec la voix de Giorgos Fanaras, professeur de musique byzantine. Pour chanter quand personne ne tient l'ison à vos côtés, et pour travailler chez vous.
 Ouvrir dans l'App Store
-Trouver sur Google Play
+Ouvrir dans Google Play
 54,99 €, un seul paiement, sans abonnement. Fonctionne hors ligne. Le prix et la disponibilité peuvent varier selon le pays.
 Écouter
 Arrêter
@@ -154,7 +154,7 @@ Diffusion en direct
 Diffusion en direct de votre musique ou de votre événement sur internet.
 La porte se ferme et le silence reste. Une lumière chaude, du bois autour de vous, un micro à votre hauteur. De l'autre côté de la vitre, quelqu'un vous écoute, qui s'est tenu d'innombrables fois à votre place.
 Giorgos Fanaras connaît la musique de l'intérieur : la chanson, la tradition, le chant byzantin. Il entend où vous vous retenez et où vous pouvez donner davantage, et vous le dit simplement, avec bienveillance. Il vous conseille en musicien et vous enregistre en ingénieur du son.
-Apportez votre chanson, une idée que vous fredonnez encore tout bas.
+Apportez votre chanson ou une idée que vous fredonnez encore tout bas.
 Ampelokipi, Thessalonique, Grèce. Sur rendez-vous.`,
 de:`IsoFAn, byzantinisches Ison
 Ni Di Ga Pa
@@ -164,7 +164,7 @@ Fragen
 Das byzantinische Ison mit echten Stimmen
 IsoFAn hält das Ison mit der Stimme von Giorgos Fanaras, Lehrer für byzantinische Musik. Für alle, die ohne Isonhalter singen, und zum Üben.
 Im App Store öffnen
-Bei Google Play finden
+In Google Play öffnen
 54,99 €, einmalig, ohne Abo. Funktioniert offline. Preis und Verfügbarkeit können je nach Land abweichen.
 Anhören
 Stoppen
@@ -231,7 +231,7 @@ Livestreaming
 Liveübertragung deiner Musik oder Veranstaltung im Internet.
 Die Tür schließt sich und die Stille bleibt. Warmes Licht, Holz um dich herum, ein Mikrofon auf deiner Höhe. Hinter der Scheibe hört dir jemand zu, der unzählige Male an deiner Stelle stand.
 Giorgos Fanaras kennt die Musik von innen: das Lied, die Tradition, den byzantinischen Gesang. Er hört, wo du dich zurückhältst und wo du mehr geben kannst, und sagt es dir einfach und freundlich. Er berät dich als Musiker und nimmt dich als Toningenieur auf.
-Bring dein Lied mit, eine Idee, die du noch leise vor dich hin summst.
+Bring dein Lied mit oder eine Idee, die du noch leise vor dich hin summst.
 Ampelokipi, Thessaloniki, Griechenland. Nach Vereinbarung.`,
 es:`IsoFAn, ison bizantino
 Ni Di Ga Pa
@@ -241,7 +241,7 @@ Preguntas
 El ison bizantino con voces humanas reales
 IsoFAn sostiene el ison con la voz de Giorgos Fanaras, profesor de música bizantina. Para cuando cantas sin nadie que sostenga el ison a tu lado y para cuando estudias.
 Abrir en App Store
-Buscar en Google Play
+Abrir en Google Play
 54,99 €, un solo pago, sin suscripción. Funciona sin internet. El precio y la disponibilidad pueden variar según el país.
 Escuchar
 Parar
@@ -308,7 +308,7 @@ Emisión en directo
 Retransmisión en directo de tu música o evento por internet.
 Se cierra la puerta y queda el silencio. Luz cálida, madera a tu alrededor, un micrófono a tu altura. Al otro lado del cristal te escucha alguien que ha estado innumerables veces en tu lugar.
 Giorgos Fanaras conoce la música desde dentro: la canción, la tradición, el canto bizantino. Oye dónde te contienes y dónde puedes dar más, y te lo dice con sencillez y cercanía. Te aconseja como músico y te graba como ingeniero de sonido.
-Trae tu canción, una idea que todavía tarareas en voz baja.
+Trae tu canción o una idea que todavía tarareas en voz baja.
 Ampelókipi, Tesalónica, Grecia. Con cita previa.`,
 it:`IsoFAn, ison bizantino
 Ni Di Ga Pa
@@ -318,7 +318,7 @@ Domande
 L'ison bizantino con vere voci umane
 IsoFAn tiene l'ison con la voce di Giorgos Fanaras, insegnante di musica bizantina. Per quando canti senza nessuno accanto che tenga l'ison e per quando studi.
 Apri nell'App Store
-Trova su Google Play
+Apri in Google Play
 54,99 €, un solo pagamento, senza abbonamento. Funziona senza internet. Prezzo e disponibilità possono variare da Paese a Paese.
 Ascolta
 Ferma
@@ -385,7 +385,7 @@ Diretta streaming
 Trasmissione in diretta della tua musica o del tuo evento su internet.
 La porta si chiude e resta il silenzio. Luce calda, legno intorno a te, un microfono alla tua altezza. Dall'altra parte del vetro ti ascolta qualcuno che è stato innumerevoli volte al tuo posto.
 Giorgos Fanaras conosce la musica dall'interno: la canzone, la tradizione, il canto bizantino. Sente dove ti trattieni e dove puoi dare di più, e te lo dice in modo semplice e amichevole. Ti consiglia da musicista e ti registra da tecnico del suono.
-Porta la tua canzone, un'idea che ancora canticchi sottovoce.
+Porta la tua canzone o un'idea che ancora canticchi sottovoce.
 Ampelokipi, Salonicco, Grecia. Su appuntamento.`,
 pt:`IsoFAn, ison bizantino
 Ni Di Ga Pa
@@ -395,7 +395,7 @@ Perguntas
 O ison bizantino com vozes humanas reais
 O IsoFAn sustenta o ison com a voz de Giorgos Fanaras, professor de música bizantina. Para quando canta sem ninguém a segurar o ison ao seu lado e para quando estuda.
 Abrir na App Store
-Procurar no Google Play
+Abrir no Google Play
 54,99 €, um único pagamento, sem assinatura. Funciona sem internet. O preço e a disponibilidade podem variar conforme o país.
 Ouvir
 Parar
@@ -462,7 +462,7 @@ Transmissão em direto
 Transmissão em direto da sua música ou evento pela internet.
 A porta fecha-se e fica o silêncio. Luz quente, madeira à sua volta, um microfone à sua altura. Do outro lado do vidro ouve-o alguém que já esteve inúmeras vezes no seu lugar.
 Giorgos Fanaras conhece a música por dentro: a canção, a tradição, o canto bizantino. Ouve onde a voz se retrai e onde pode dar mais, e diz-lho de forma simples e amigável. Aconselha-o como músico e grava-o como engenheiro de som.
-Traga a sua canção, uma ideia que ainda trauteia baixinho.
+Traga a sua canção ou uma ideia que ainda trauteia baixinho.
 Ampelokipi, Salónica, Grécia. Por marcação.`,
 ro:`IsoFAn, ison bizantin
 Ni Di Ga Pa
@@ -472,7 +472,7 @@ Autorul
 Ison bizantin cu voci omenești reale
 IsoFAn ține isonul cu vocea lui Giorgos Fanaras, profesor de muzică bizantină. Pentru când cânți fără cineva care să țină isonul lângă tine și pentru când studiezi.
 Deschide în App Store
-Caută în Google Play
+Deschide în Google Play
 54,99 €, o singură plată, fără abonament. Funcționează fără internet. Prețul și disponibilitatea pot varia în funcție de țară.
 Ascultă
 Oprește
@@ -539,7 +539,7 @@ Transmisiune live
 Transmiterea în direct pe internet a muzicii sau a evenimentului tău.
 Ușa se închide și rămâne liniștea. Lumină caldă, lemn în jurul tău, un microfon la înălțimea ta. De cealaltă parte a geamului te ascultă un om care a stat de nenumărate ori în locul tău.
 Giorgos Fanaras cunoaște muzica din interior: cântecul, tradiția, psaltica. Aude unde te reții și unde mai ai de dat și îți spune simplu și prietenos. Te sfătuiește ca muzician și te înregistrează ca inginer de sunet.
-Adu-ți cântecul, o idee pe care încă o murmuri în șoaptă.
+Adu-ți cântecul sau o idee pe care încă o murmuri în șoaptă.
 Ampelokipi, Salonic, Grecia. Cu programare.`,
 ru:`IsoFAn, византийский исон
 Ни Ди Га Па
@@ -549,7 +549,7 @@ ru:`IsoFAn, византийский исон
 Византийский исон с живыми голосами
 IsoFAn держит исон голосом Йоргоса Фанараса, преподавателя византийской музыки. Когда вы поёте и рядом некому держать исон, и когда вы занимаетесь.
 Открыть в App Store
-Найти в Google Play
+Открыть в Google Play
 54,99 €, один платёж, без подписки. Работает без интернета. Цена и доступность могут отличаться в разных странах.
 Послушать
 Остановить
@@ -616,7 +616,7 @@ StudioFAn, где ваш голос находит своё место
 Прямая трансляция вашей музыки или мероприятия в интернете.
 Дверь закрывается, и остаётся тишина. Тёплый свет, дерево вокруг, микрофон на вашей высоте. По ту сторону стекла вас слушает человек, который сам бесчисленное множество раз стоял на вашем месте.
 Йоргос Фанарас знает музыку изнутри: песню, традицию, византийское пение. Он слышит, где вы сдерживаетесь и где можете дать больше, и говорит об этом просто и по-дружески. Он советует как музыкант и записывает как звукорежиссёр.
-Приносите свою песню, идею, которую пока только напеваете шёпотом.
+Приносите свою песню или идею, которую пока только напеваете шёпотом.
 Амбелокипи, Салоники, Греция. По предварительной записи.`,
 uk:`IsoFAn, візантійський ісон
 Ні Ді Га Па
@@ -626,7 +626,7 @@ uk:`IsoFAn, візантійський ісон
 Візантійський ісон зі справжніми голосами
 IsoFAn тримає ісон голосом Йоргоса Фанараса, викладача візантійської музики. Коли ви співаєте й поруч нікому тримати ісон, і коли ви займаєтеся.
 Відкрити в App Store
-Знайти в Google Play
+Відкрити в Google Play
 54,99 €, один платіж, без підписки. Працює без інтернету. Ціна й доступність можуть відрізнятися залежно від країни.
 Послухати
 Зупинити
@@ -693,7 +693,7 @@ StudioFAn, де ваш голос знаходить своє місце
 Пряма трансляція вашої музики чи заходу в інтернеті.
 Двері зачиняються, і лишається тиша. Тепле світло, дерево довкола, мікрофон на вашій висоті. По той бік скла вас слухає людина, яка сама безліч разів стояла на вашому місці.
 Йоргос Фанарас знає музику зсередини: пісню, традицію, візантійський спів. Він чує, де ви стримуєтеся і де можете дати більше, і каже про це просто й по-дружньому. Він радить як музикант і записує як звукорежисер.
-Приносьте свою пісню, ідею, яку поки що лише наспівуєте пошепки.
+Приносьте свою пісню або ідею, яку поки що лише наспівуєте пошепки.
 Амбелокіпі, Салоніки, Греція. За попереднім записом.`,
 bg:`IsoFAn, византийски исон
 Ни Ди Га Па
@@ -703,7 +703,7 @@ bg:`IsoFAn, византийски исон
 Византийски исон с истински човешки гласове
 IsoFAn държи исона с гласа на Йоргос Фанарас, преподавател по византийска музика. За когато пеете и няма кой да държи исона до вас, и за когато се упражнявате.
 Отвори в App Store
-Намери в Google Play
+Отвори в Google Play
 54,99 €, еднократно плащане, без абонамент. Работи без интернет. Цената и наличността може да се различават според държавата.
 Чуйте
 Спрете
@@ -770,7 +770,7 @@ StudioFAn, където гласът ви намира своето място
 Излъчване на живо на вашата музика или събитие в интернет.
 Вратата се затваря и остава тишината. Топла светлина, дърво около вас, микрофон на вашата височина. От другата страна на стъклото ви слуша човек, който безброй пъти е стоял на вашето място.
 Йоргос Фанарас познава музиката отвътре: песента, традицията, псалтикията. Чува къде се сдържате и къде можете да дадете още и ви го казва просто и приятелски. Съветва ви като музикант и ви записва като тонрежисьор.
-Донесете своята песен, идея, която още си тананикате тихо.
+Донесете своята песен или идея, която още си тананикате тихо.
 Амбелокипи, Солун, Гърция. С предварителна уговорка.`,
 sr:`IsoFAn, византијски исон
 Ни Ди Га Па
@@ -780,7 +780,7 @@ sr:`IsoFAn, византијски исон
 Византијски исон са правим људским гласовима
 IsoFAn држи исон гласом Јоргоса Фанараса, наставника византијске музике. За када појете, а нема ко да држи исон поред вас, и за када вежбате.
 Отвори у App Store
-Пронађи на Google Play
+Отвори у Google Play
 54,99 €, једно плаћање, без претплате. Ради без интернета. Цена и доступност могу да се разликују од земље до земље.
 Послушај
 Заустави
@@ -847,7 +847,7 @@ StudioFAn, где ваш глас налази своје место
 Пренос ваше музике или догађаја уживо преко интернета.
 Врата се затварају и остаје тишина. Топла светлост, дрво око вас, микрофон на вашој висини. Са друге стране стакла слуша вас човек који је безброј пута стајао на вашем месту.
 Јоргос Фанарас познаје музику изнутра: песму, традицију, појање. Чује где се уздржавате и где можете да дате још, и каже вам то једноставно и пријатељски. Саветује вас као музичар и снима вас као тонски сниматељ.
-Донесите своју песму, идеју коју још увек тихо певушите.
+Донесите своју песму или идеју коју још увек тихо певушите.
 Ампелокипи, Солун, Грчка. Уз заказивање.`,
 ar:`IsoFAn، الإيسون البيزنطي
 ني دي غا با
@@ -857,7 +857,7 @@ ar:`IsoFAn، الإيسون البيزنطي
 إيسون بيزنطي بأصوات بشرية حقيقية
 يمسك IsoFAn الإيسون بصوت يورغوس فاناراس، مدرّس الموسيقى البيزنطية. لمن يرتّل دون أن يكون إلى جانبه من يمسك الإيسون، وللتدريب والدراسة.
 افتح في App Store
-ابحث في Google Play
+افتح في Google Play
 54.99 يورو، دفعة واحدة، بلا اشتراك. يعمل دون إنترنت. قد يختلف السعر والتوفّر من بلد إلى آخر.
 استمع
 إيقاف
@@ -924,6 +924,6 @@ StudioFAn، حيث يجد صوتك مكانه
 بث مباشر لموسيقاك أو لمناسبتك عبر الإنترنت.
 يُغلق الباب ويبقى الهدوء. ضوء دافئ، وخشب من حولك، وميكروفون على ارتفاعك. وخلف الزجاج يصغي إليك إنسان وقف في مكانك مرات لا تُحصى.
 يعرف يورغوس فاناراس الموسيقى من داخلها: الأغنية والتراث والترتيل. يسمع أين تتردّد وأين يمكنك أن تعطي أكثر، ويقول لك ذلك ببساطة وودّ. ينصحك كموسيقي ويسجّلك كمهندس صوت.
-أحضر أغنيتك، فكرة ما زلت تدندنها همسًا.
+أحضر أغنيتك أو فكرة ما زلت تدندنها همسًا.
 أمبيلوكيبي، سالونيك، اليونان. بموعد مسبق.`
 };

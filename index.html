@@ -43,8 +43,8 @@ nav{display:flex;gap:4px 20px;flex-wrap:wrap}nav a{min-height:44px;display:flex;
 .txt .sep{font-size:16px;font-weight:600;color:#fff;margin-top:-12px}
 .txt small:not(.sep),.note{font-size:14px;color:#dfe4fb}
 .phone{direction:ltr;position:relative;width:100%;max-width:330px;margin:auto;border:9px solid #0f1011;border-radius:44px;overflow:hidden;background:#303030}
-.phone img{display:block;width:100%;height:auto}
-.hit{position:absolute;width:31.2%;height:13.2%;opacity:0;border:4px solid #ffd91c;box-shadow:0 0 18px 2px #ffd91c;transition:opacity .1s}
+.scr{position:relative}.phone img{display:block;width:100%;height:auto}
+.hit{position:absolute;top:var(--y);width:31.2%;height:13.2%;opacity:0;border:4px solid #ffd91c;box-shadow:0 0 18px 2px #ffd91c;transition:opacity .1s}
 .hit.on{opacity:1}
 .play{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:20px}
 .play output{font:700 24px var(--hd);min-width:44px}
@@ -54,7 +54,12 @@ nav{display:flex;gap:4px 20px;flex-wrap:wrap}nav a{min-height:44px;display:flex;
 figure{margin:0}figcaption{margin-top:12px}
 .shots{display:grid;grid-template-columns:minmax(0,1.22fr) minmax(0,1fr);gap:28px;margin-top:36px;align-items:start}
 .dark{background:var(--char)}.deep{background:var(--deep)}.mint{background:var(--mint);color:#10231f}
-.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:36px 48px;margin-top:36px}.feat p{margin-top:8px}.intro{margin-top:24px;font-size:18px}.wide{grid-column:1/-1}#maker .cta{align-content:center}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:36px 48px;margin-top:36px}.feat p{margin-top:8px}.intro{margin-top:24px;font-size:18px}.me img,.room img{display:block;width:100%;object-fit:cover;border-radius:16px}.me img{aspect-ratio:4/5}.room img{aspect-ratio:3/2}
+[hidden]{display:none!important}
+.room{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px;margin-top:36px}.room:not(:has(figure:not([hidden]))){display:none}
+.room figure:only-child img,.room figure:has(+[hidden]) img{aspect-ratio:16/8}
+@media(min-width:761px){.two:has(>.me:not([hidden])){grid-template-columns:minmax(0,.8fr) minmax(0,1.1fr) minmax(0,1fr);gap:28px 44px}}
+.wide{grid-column:1/-1}#maker .cta{align-content:center}
 .visit{margin-top:44px;padding-top:32px;border-top:1px solid #ffffff66}.visit p{margin-top:8px}
 .feat.two-col{grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr))}
 .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 56px}.two>div{display:grid;gap:16px;align-content:start}
@@ -64,20 +69,21 @@ summary{cursor:pointer;font-weight:600;font-size:19px;padding:12px 0}details p{p
 .buy .btn{background:#10231f;color:#fff}.buy .alt{background:none;color:#10231f;box-shadow:inset 0 0 0 2px #10231f}
 .buy p{margin-top:8px}
 footer{padding:28px max(5vw,18px);background:var(--char);font-size:15px}
-@media(max-width:760px){header nav{order:3;width:100%}.hero .in,.two{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:560px){.logo{gap:9px}.logo img{width:42px}.logo .word{height:26px}nav{gap:0 14px;font-size:15px}.feat,.shots{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){header nav{order:3;width:100%}.hero .in,.two{grid-template-columns:minmax(0,1fr)}
+.hero .in{gap:22px}.txt,.demo{display:contents}.play{order:1;margin:0;justify-content:flex-end;flex-direction:row-reverse}.phone{order:2}.scr{aspect-ratio:780/1265;overflow:hidden}.scr .hit{height:17.6%;top:var(--ym)}.txt .cta{order:3}.txt small{order:4}.txt .sep{order:5}}
+@media(max-width:560px){.logo{gap:9px}.logo img{width:42px}.logo .word{height:26px}nav{gap:0 clamp(9px,3vw,14px);font-size:clamp(13px,3.7vw,15px)}.feat,.shots{grid-template-columns:minmax(0,1fr)}}
 </style></head><body>
 <header><div class="in"><a class="logo" href="#top"><img src="icon.png" alt=""><img class="word" src="logo.png" alt="IsoFAn"></a>
-<nav><a data-t="n1" href="#app">Η εφαρμογή</a><a data-t="n2" href="#maker">Ο δημιουργός</a><a data-t="n3" href="#faq">Ερωτήσεις</a></nav><select id="lang" aria-label="Γλώσσα, Language"></select></div></header>
+<nav><a data-t="n1" href="#app">Η εφαρμογή</a><a data-t="n2" href="#maker">Ο δημιουργός</a><a href="#studio">StudioFAn</a><a data-t="n3" href="#faq">Ερωτήσεις</a></nav><select id="lang" aria-label="Γλώσσα, Language"></select></div></header>
 <main id="top">
 <section class="band hero"><div class="in">
 <div class="txt"><h1 data-t="h1">Βυζαντινός ισοκράτης με ανθρώπινη φωνή</h1>
 <p data-t="lead">Το IsoFAn κρατάει το ίσο με τη φωνή του Γιώργου Φανάρα, καθηγητή βυζαντινής μουσικής. Για όταν ψάλλεις χωρίς ισοκράτη δίπλα σου και για όταν μελετάς.</p>
-<div class="cta"><a data-t="as" class="btn" href="https://apps.apple.com/app/id6443764042">Άνοιγμα στο App Store</a><a data-t="gp" class="btn alt" href="https://play.google.com/store/search?q=isofan&amp;c=apps">Εύρεση στο Google Play</a></div>
+<div class="cta"><a data-t="as" class="btn" href="https://apps.apple.com/app/id6443764042">Άνοιγμα στο App Store</a><a data-t="gp" class="btn alt" href="https://play.google.com/store/apps/details?id=com.GiorgosFanaras.IsoFAn">Άνοιγμα στο Google Play</a></div>
 <small data-t="price">54,99 €, μία φορά, χωρίς συνδρομή. Λειτουργεί χωρίς ίντερνετ. Η τιμή και η διαθεσιμότητα μπορεί να διαφέρουν ανά χώρα.</small>
 <small data-t="sep" class="sep">Για Android και iOS αγοράζεται χωριστά.</small></div>
-<div><div class="phone"><img id="main" src="main.webp" width="780" height="1688" alt="Η κεντρική οθόνη του IsoFAn με τα χρωματιστά κουμπιά των φθόγγων">
-<i class="hit" style="left:2.2%;top:33.1%"></i><i class="hit" style="left:34.4%;top:46.8%"></i><i class="hit" style="left:2.2%;top:46.8%"></i><i class="hit" style="left:34.4%;top:33.1%"></i></div>
+<div class="demo"><div class="phone"><div class="scr"><img id="main" src="main.webp" width="780" height="1688" alt="Η κεντρική οθόνη του IsoFAn με τα χρωματιστά κουμπιά των φθόγγων">
+<i class="hit" style="left:2.2%;--y:33.1%;--ym:44.2%"></i><i class="hit" style="left:34.4%;--y:46.8%;--ym:62.5%"></i><i class="hit" style="left:2.2%;--y:46.8%;--ym:62.5%"></i><i class="hit" style="left:34.4%;--y:33.1%;--ym:44.2%"></i></div></div>
 <div class="play"><output id="now" aria-live="off">Νη</output><button id="pp">Άκουσέ το</button></div><audio id="au" src="demo.mp3" preload="auto"></audio></div>
 </div></div></section>
 <section class="band dark" id="app"><div class="in"><h2 data-t="fh">Το ίσο στα μέτρα της φωνής σου</h2>
@@ -102,11 +108,15 @@ footer{padding:28px max(5vw,18px);background:var(--char);font-size:15px}
 <div class="shots"><figure><img class="shot" src="eq.webp" alt="Ο ισοσταθμιστής με επτά ρυθμιστικά"><figcaption data-t="c2">Ο ισοσταθμιστής</figcaption></figure>
 <figure><img class="shot" src="voices.webp" alt="Το μενού επιλογής φωνών"><figcaption data-t="c3">Η επιλογή φωνών</figcaption></figure></div></div></section>
 <section class="band deep" id="maker"><div class="in two">
+<!-- Φωτογραφία: βάλε το αρχείο giorgos.jpg και σβήσε το hidden -->
+<figure class="me" hidden><img data-src="giorgos.jpg" alt="Γιώργος Φανάρας"></figure>
 <div><h2 data-t="mk">Γιώργος Φανάρας</h2><p data-t="mkp">Τραγουδιστής, πρωτοψάλτης, δάσκαλος βυζαντινής μουσικής και ηχολήπτης. Έφτιαξε το IsoFAn και οι ανδρικές φωνές που ακούς είναι δικές του.</p></div>
 <div class="cta"><a class="btn alt" href="https://www.youtube.com/@studiofanthess">YouTube</a><a class="btn alt" href="https://open.spotify.com/artist/1GItI4Qxbj8tkmBacUi3pG">Spotify</a><a class="btn alt" href="https://www.facebook.com/share/1EKwjX6iFG/" data-t="fbp">Facebook προσωπικό προφίλ</a><a class="btn alt" href="https://www.facebook.com/share/19MD5h1VtA/">Facebook IsoFAn</a></div>
 </div></section>
 <section class="band" id="studio"><div class="in"><h2 data-t="sh">StudioFAn, εκεί που η φωνή σου βρίσκει τον χώρο της</h2>
 <div class="two intro"><p data-t="i1">Κλείνει η πόρτα και μένει η ησυχία. Ζεστό φως, ξύλο γύρω σου, ένα μικρόφωνο στο ύψος σου. Από την άλλη πλευρά του τζαμιού σε ακούει ένας άνθρωπος που έχει σταθεί αμέτρητες φορές στη θέση σου.</p><p data-t="i2">Ο Γιώργος Φανάρας ξέρει τη μουσική από μέσα: το τραγούδι, την παράδοση, την ψαλτική. Ακούει πού κρατιέσαι και πού έχεις να δώσεις κι άλλο, και σου το λέει απλά και φιλικά. Σε συμβουλεύει σαν μουσικός και σε ηχογραφεί σαν ηχολήπτης.</p></div>
+<!-- Φωτογραφίες: studio-1.jpg, studio-2.jpg. Σβήσε το hidden σε όσες υπάρχουν -->
+<div class="room"><figure hidden><img data-src="studio-1.jpg" alt="StudioFAn"></figure><figure hidden><img data-src="studio-2.jpg" alt="StudioFAn"></figure></div>
 <div class="feat two-col">
 <div><h3 data-t="s1">Ηχογράφηση</h3><p data-t="s1p">Για τραγούδια, ύμνους και ψαλμωδίες, με το μικρόφωνο που ταιριάζει σε κάθε φωνή. Εδώ ηχογραφήθηκαν και οι φωνές του IsoFAn.</p></div>
 <div><h3 data-t="s2">Μίξη και mastering</h3><p data-t="s2p">Με αναλογικό ήχο και υπομονή, μέχρι το τραγούδι να σταθεί όπως το φαντάστηκες.</p></div>
@@ -114,7 +124,7 @@ footer{padding:28px max(5vw,18px);background:var(--char);font-size:15px}
 <div><h3 data-t="s4">Live streaming</h3><p data-t="s4p">Ζωντανή μετάδοση της μουσικής ή της εκδήλωσής σου στο διαδίκτυο.</p></div>
 <div class="wide"><h3 data-t="st">Μαθήματα βυζαντινής μουσικής</h3><p data-t="stp">Ιδιαίτερα μαθήματα με τον Γιώργο Φανάρα, από κοντά στο στούντιο ή μέσω διαδικτύου, από όπου κι αν βρίσκεσαι.</p></div>
 </div>
-<div class="visit"><h3 data-t="sc">Φέρε το τραγούδι σου, μια ιδέα που ακόμα τη σιγοψιθυρίζεις.</h3><p data-t="loc">Αμπελόκηποι, Θεσσαλονίκη. Με ραντεβού.</p><p><a href="mailto:studiofan.fanaras@gmail.com">studiofan.fanaras@gmail.com</a></p></div>
+<div class="visit"><h3 data-t="sc">Φέρε το τραγούδι σου ή μια ιδέα που ακόμα τη σιγοψιθυρίζεις.</h3><p data-t="loc">Αμπελόκηποι, Θεσσαλονίκη. Με ραντεβού.</p><p><a href="mailto:studiofan.fanaras@gmail.com">studiofan.fanaras@gmail.com</a></p></div>
 <div class="cta" style="margin-top:20px"><a class="btn alt" href="https://www.facebook.com/share/1D1Jdtw5mX/">Facebook StudioFAn</a></div></div></section>
 <section class="band dark" id="faq"><div class="in"><h2 data-t="qh">Συχνές ερωτήσεις</h2><div class="faq">
 <details open><summary data-t="q1">Σε ποιες συσκευές λειτουργεί;</summary><p data-t="r1">Σε iPhone και iPad από το App Store, και σε Android από το Google Play.</p></details>
@@ -127,7 +137,7 @@ footer{padding:28px max(5vw,18px);background:var(--char);font-size:15px}
 <details><summary data-t="q7">Σε ποιες γλώσσες είναι η εφαρμογή;</summary><p data-t="r7">Στα ελληνικά και στα αγγλικά.</p></details>
 </div></div></section>
 <section class="band mint buy"><div class="in"><div><h2 data-t="bh">Βάλε το ίσο στο κινητό σου</h2><p data-t="bp">Μία αγορά 54,99 €, για πάντα δικό σου</p><p data-t="sep">Για Android και iOS αγοράζεται χωριστά.</p></div>
-<div class="cta"><a class="btn" href="https://apps.apple.com/app/id6443764042">App Store</a><a class="btn alt" href="https://play.google.com/store/search?q=isofan&amp;c=apps">Google Play</a></div></div></section>
+<div class="cta"><a class="btn" href="https://apps.apple.com/app/id6443764042">App Store</a><a class="btn alt" href="https://play.google.com/store/apps/details?id=com.GiorgosFanaras.IsoFAn">Google Play</a></div></div></section>
 </main>
 <footer><div class="in"><img class="word" src="logo.png" alt="IsoFAn">Γιώργος Φανάρας, StudioFAn, <a href="mailto:studiofan.fanaras@gmail.com">studiofan.fanaras@gmail.com</a></div></footer>
 <script src="lang.js"></script>
