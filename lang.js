@@ -1,5 +1,5 @@
 // Μία γραμμή ανά κλειδί, με τη σειρά του KEYS. Τα ελληνικά διαβάζονται από το index.html.
-const KEYS='title notes n1 n2 n3 h1 lead as gp price listen stop fh f1 f1p f2 f2p f3 f3p f4 f4p f5 f5p f6 f6p f7 f7p f8 f8p f9 f9p a1 a1p a2 a2p ih c1 c2 c3 mk mkp st stp qh q1 r1 q2 r2 q3 r3 q4 r4 q5 r5 q6 r6 q7 r7 bh bp sep q8 r8 fbp sh s1 s1p s2 s2p s3 s3p s4 s4p i1 i2 sc loc rate q9 r9 q10 r10'.split(' ');
+const KEYS='title notes n1 n2 n3 h1 lead as gp price listen stop fh f1 f1p f2 f2p f3 f3p f4 f4p f5 f5p f6 f6p f7 f7p f8 f8p f9 f9p a1 a1p a2 a2p ih c1 c2 c3 mk mkp st stp qh q1 r1 q2 r2 q3 r3 q4 r4 q5 r5 q6 r6 q7 r7 bh bp sep q8 r8 fbp sh s1 s1p s2 s2p s3 s3p s4 s4p i1 i2 sc loc rate q9 r9 q10 r10 q11 r11'.split(' ');
 const NAMES={el:'Ελληνικά',en:'English',fr:'Français',de:'Deutsch',es:'Español',it:'Italiano',pt:'Português',ro:'Română',ru:'Русский',uk:'Українська',bg:'Български',sr:'Српски',ar:'العربية'};
 const TEXT={
 en:`IsoFAn ison app
@@ -83,7 +83,9 @@ Ampelokipoi, Thessaloniki, Greece. By appointment.
 If I change phones, do I lose the app?
 No. The app is yours forever. On your new phone, sign in to Google Play or the App Store with the same email you had when you got it, and download it again at no charge. Do the same if you delete it by accident.
 I installed the app with a promo code. If I delete it or change phones, will I need the code again?
-No. The code works once and expires as soon as you use it. From then on the app is linked to your account. Find it in the same store, with the same email, and tap download.`,
+No. The code works once and expires as soon as you use it. From then on the app is linked to your account. Find it in the same store, with the same email, and tap download.
+Why can't I hear the low Di, the black key?
+The low Di (−Δι) is in the set with 3 voices of Fanaras, not in the one with 6 voices. Open the settings with the gear at the top left, choose the 3 voices of Fanaras, and you will hear it.`,
 fr:`IsoFAn, ison byzantin
 Ni Di Ga Pa
 L'application
@@ -165,7 +167,9 @@ Ampelokipi, Thessalonique, Grèce. Sur rendez-vous.
 Si je change de téléphone, est-ce que je perds l'application ?
 Non. L'application est à vous pour toujours. Sur le nouveau téléphone, connectez-vous à Google Play ou à l'App Store avec la même adresse e-mail que lors de l'achat et téléchargez-la à nouveau, sans payer. Faites de même si vous la supprimez par erreur.
 J'ai installé l'application avec un code promotionnel. Si je la supprime ou si je change de téléphone, en aurai-je encore besoin ?
-Non. Le code est à usage unique et expire dès que vous l'utilisez. Ensuite, l'application est liée à votre compte. Retrouvez-la dans la même boutique, avec la même adresse e-mail, et appuyez sur télécharger.`,
+Non. Le code est à usage unique et expire dès que vous l'utilisez. Ensuite, l'application est liée à votre compte. Retrouvez-la dans la même boutique, avec la même adresse e-mail, et appuyez sur télécharger.
+Pourquoi n'entend-on pas le Di grave, la touche noire ?
+Le Di grave (−Δι) se trouve dans l'ensemble de 3 voix de Fanaras, pas dans celui de 6 voix. Ouvrez les réglages avec la roue dentée en haut à gauche, choisissez les 3 voix de Fanaras et vous l'entendrez.`,
 de:`IsoFAn, byzantinisches Ison
 Ni Di Ga Pa
 Die App
@@ -247,7 +251,9 @@ Ampelokipi, Thessaloniki, Griechenland. Nach Vereinbarung.
 Verliere ich die App, wenn ich das Handy wechsle?
 Nein. Die App gehört dir für immer. Melde dich auf dem neuen Handy bei Google Play oder im App Store mit derselben E-Mail-Adresse an, mit der du sie erhalten hast, und lade sie kostenlos erneut herunter. Genauso gehst du vor, wenn du sie versehentlich löschst.
 Ich habe die App mit einem Promo-Code installiert. Brauche ich ihn wieder, wenn ich sie lösche oder das Handy wechsle?
-Nein. Der Code gilt nur einmal und verfällt, sobald du ihn einlöst. Danach ist die App mit deinem Konto verknüpft. Suche sie im selben Store, mit derselben E-Mail-Adresse, und tippe auf Laden.`,
+Nein. Der Code gilt nur einmal und verfällt, sobald du ihn einlöst. Danach ist die App mit deinem Konto verknüpft. Suche sie im selben Store, mit derselben E-Mail-Adresse, und tippe auf Laden.
+Warum höre ich das tiefe Di, die schwarze Taste, nicht?
+Das tiefe Di (−Δι) ist im Set mit 3 Stimmen von Fanaras enthalten, nicht in dem mit 6 Stimmen. Öffne die Einstellungen über das Zahnrad oben links, wähle die 3 Stimmen von Fanaras, und du hörst es.`,
 es:`IsoFAn, ison bizantino
 Ni Di Ga Pa
 La aplicación
@@ -329,7 +335,9 @@ Ampelókipi, Tesalónica, Grecia. Con cita previa.
 Si cambio de móvil, ¿pierdo la aplicación?
 No. La aplicación es tuya para siempre. En el móvil nuevo, inicia sesión en Google Play o en App Store con el mismo correo que tenías cuando la conseguiste y descárgala de nuevo sin pagar. Haz lo mismo si la borras por error.
 Instalé la aplicación con un código promocional. Si la borro o cambio de móvil, ¿lo necesitaré otra vez?
-No. El código es de un solo uso y caduca en cuanto lo canjeas. A partir de ahí, la aplicación queda vinculada a tu cuenta. Búscala en la misma tienda, con el mismo correo, y pulsa descargar.`,
+No. El código es de un solo uso y caduca en cuanto lo canjeas. A partir de ahí, la aplicación queda vinculada a tu cuenta. Búscala en la misma tienda, con el mismo correo, y pulsa descargar.
+¿Por qué no se oye el Di grave, la tecla negra?
+El Di grave (−Δι) está en el conjunto de 3 voces de Fanaras, no en el de 6 voces. Abre los ajustes con el engranaje de arriba a la izquierda, elige las 3 voces de Fanaras y lo oirás.`,
 it:`IsoFAn, ison bizantino
 Ni Di Ga Pa
 L'app
@@ -411,7 +419,9 @@ Ampelokipi, Salonicco, Grecia. Su appuntamento.
 Se cambio telefono, perdo l'app?
 No. L'app è tua per sempre. Sul nuovo telefono accedi a Google Play o all'App Store con la stessa email che avevi quando l'hai ottenuta e scaricala di nuovo senza pagare. Fai lo stesso se la cancelli per errore.
 Ho installato l'app con un codice promozionale. Se la cancello o cambio telefono, mi servirà di nuovo?
-No. Il codice è monouso e scade appena lo usi. Da quel momento l'app è collegata al tuo account. Cercala nello stesso store, con la stessa email, e tocca scarica.`,
+No. Il codice è monouso e scade appena lo usi. Da quel momento l'app è collegata al tuo account. Cercala nello stesso store, con la stessa email, e tocca scarica.
+Perché non sento il Di basso, il tasto nero?
+Il Di basso (−Δι) è nel set con 3 voci di Fanaras, non in quello con 6 voci. Apri le impostazioni con l'ingranaggio in alto a sinistra, scegli le 3 voci di Fanaras e lo sentirai.`,
 pt:`IsoFAn, ison bizantino
 Ni Di Ga Pa
 A aplicação
@@ -493,7 +503,9 @@ Ampelokipi, Salónica, Grécia. Por marcação.
 Se mudar de telemóvel, perco a aplicação?
 Não. A aplicação é sua para sempre. No novo telemóvel, inicie sessão no Google Play ou na App Store com o mesmo email que tinha quando a obteve e descarregue-a de novo sem pagar. Faça o mesmo se a apagar por engano.
 Instalei a aplicação com um código promocional. Se a apagar ou mudar de telemóvel, vou precisar dele outra vez?
-Não. O código é de utilização única e expira assim que o utiliza. A partir daí, a aplicação fica associada à sua conta. Procure-a na mesma loja, com o mesmo email, e toque em descarregar.`,
+Não. O código é de utilização única e expira assim que o utiliza. A partir daí, a aplicação fica associada à sua conta. Procure-a na mesma loja, com o mesmo email, e toque em descarregar.
+Porque não se ouve o Di grave, a tecla preta?
+O Di grave (−Δι) está no conjunto de 3 vozes de Fanaras, não no de 6 vozes. Abra as definições na roda dentada, em cima à esquerda, escolha as 3 vozes de Fanaras e vai ouvi-lo.`,
 ro:`IsoFAn, ison bizantin
 Ni Di Ga Pa
 Aplicația
@@ -575,7 +587,9 @@ Ampelokipi, Salonic, Grecia. Cu programare.
 Dacă îmi schimb telefonul, pierd aplicația?
 Nu. Aplicația este a ta pentru totdeauna. Pe telefonul nou, conectează-te la Google Play sau App Store cu același e-mail pe care îl aveai când ai obținut-o și descarc-o din nou, fără să plătești. La fel faci și dacă o ștergi din greșeală.
 Am instalat aplicația cu un cod promoțional. Dacă o șterg sau îmi schimb telefonul, voi avea din nou nevoie de el?
-Nu. Codul este de unică folosință și expiră imediat ce îl folosești. De atunci, aplicația este legată de contul tău. Caut-o în același magazin, cu același e-mail, și apasă pe descărcare.`,
+Nu. Codul este de unică folosință și expiră imediat ce îl folosești. De atunci, aplicația este legată de contul tău. Caut-o în același magazin, cu același e-mail, și apasă pe descărcare.
+De ce nu se aude Di de jos, tasta neagră?
+Di de jos (−Δι) este în setul cu 3 voci Fanaras, nu în cel cu 6 voci. Deschide setările din rotița din stânga sus, alege cele 3 voci Fanaras și îl vei auzi.`,
 ru:`IsoFAn, византийский исон
 Ни Ди Га Па
 Приложение
@@ -657,7 +671,9 @@ StudioFAn, где ваш голос находит своё место
 Если я сменю телефон, приложение пропадёт?
 Нет. Приложение остаётся вашим навсегда. На новом телефоне войдите в Google Play или App Store с тем же email, с которым вы его получили, и скачайте снова бесплатно. Так же поступите, если случайно удалите его.
 Я установил приложение по промокоду. Если я удалю его или сменю телефон, код понадобится снова?
-Нет. Код одноразовый и перестаёт действовать сразу после использования. После этого приложение привязано к вашему аккаунту. Найдите его в том же магазине, с тем же email, и нажмите «Скачать».`,
+Нет. Код одноразовый и перестаёт действовать сразу после использования. После этого приложение привязано к вашему аккаунту. Найдите его в том же магазине, с тем же email, и нажмите «Скачать».
+Почему не слышно нижнее Ди, чёрную кнопку?
+Нижнее Ди (−Δι) есть в наборе из 3 голосов Фанараса, а не из 6. Откройте настройки (шестерёнка слева вверху), выберите 3 голоса Фанараса, и вы его услышите.`,
 uk:`IsoFAn, візантійський ісон
 Ні Ді Га Па
 Застосунок
@@ -739,7 +755,9 @@ StudioFAn, де ваш голос знаходить своє місце
 Якщо я зміню телефон, застосунок пропаде?
 Ні. Застосунок залишається вашим назавжди. На новому телефоні увійдіть у Google Play або App Store з тим самим email, з яким ви його отримали, і завантажте знову безкоштовно. Так само зробіть, якщо випадково видалите його.
 Я встановив застосунок за промокодом. Якщо я видалю його або зміню телефон, код знадобиться знову?
-Ні. Код одноразовий і перестає діяти одразу після використання. Відтоді застосунок прив’язаний до вашого облікового запису. Знайдіть його в тому самому магазині, з тим самим email, і натисніть «Завантажити».`,
+Ні. Код одноразовий і перестає діяти одразу після використання. Відтоді застосунок прив’язаний до вашого облікового запису. Знайдіть його в тому самому магазині, з тим самим email, і натисніть «Завантажити».
+Чому не чути нижнє Ді, чорну кнопку?
+Нижнє Ді (−Δι) є в наборі з 3 голосів Фанараса, а не з 6. Відкрийте налаштування (шестерня вгорі ліворуч), виберіть 3 голоси Фанараса, і ви його почуєте.`,
 bg:`IsoFAn, византийски исон
 Ни Ди Га Па
 Приложението
@@ -821,7 +839,9 @@ StudioFAn, където гласът ви намира своето място
 Ако сменя телефона си, губя ли приложението?
 Не. Приложението е ваше завинаги. На новия телефон влезте в Google Play или App Store със същия имейл, с който сте го получили, и го изтеглете отново, без да плащате. Направете същото и ако го изтриете по погрешка.
 Инсталирах приложението с промоционален код. Ако го изтрия или сменя телефона си, ще ми трябва ли отново?
-Не. Кодът е за еднократна употреба и става невалиден веднага щом го използвате. Оттам нататък приложението е свързано с профила ви. Намерете го в същия магазин, със същия имейл, и натиснете изтегляне.`,
+Не. Кодът е за еднократна употреба и става невалиден веднага щом го използвате. Оттам нататък приложението е свързано с профила ви. Намерете го в същия магазин, със същия имейл, и натиснете изтегляне.
+Защо не се чува долното Ди, черният бутон?
+Долното Ди (−Δι) е в набора с 3 гласа на Фанарас, а не в този с 6 гласа. Отворете настройките от зъбното колело горе вляво, изберете 3-те гласа на Фанарас и ще го чуете.`,
 sr:`IsoFAn, византијски исон
 Ни Ди Га Па
 Апликација
@@ -903,7 +923,9 @@ StudioFAn, где ваш глас налази своје место
 Ако променим телефон, да ли губим апликацију?
 Не. Апликација је заувек ваша. На новом телефону пријавите се на Google Play или App Store истом имејл адресом коју сте имали када сте је добили и преузмите је поново, без плаћања. Исто урадите и ако је случајно обришете.
 Инсталирао сам апликацију помоћу промотивног кода. Ако је обришем или променим телефон, да ли ће ми поново требати?
-Не. Код је за једнократну употребу и престаје да важи чим га искористите. Од тада је апликација повезана са вашим налогом. Пронађите је у истој продавници, са истом имејл адресом, и додирните преузимање.`,
+Не. Код је за једнократну употребу и престаје да важи чим га искористите. Од тада је апликација повезана са вашим налогом. Пронађите је у истој продавници, са истом имејл адресом, и додирните преузимање.
+Зашто се не чује доње Ди, црно дугме?
+Доње Ди (−Δι) налази се у сету са 3 гласа Фанараса, а не у оном са 6 гласова. Отворите подешавања преко зупчаника горе лево, изаберите 3 гласа Фанараса и чућете га.`,
 ar:`IsoFAn، الإيسون البيزنطي
 ني دي غا با
 التطبيق
@@ -985,5 +1007,7 @@ StudioFAn، حيث يجد صوتك مكانه
 إذا غيّرت هاتفي، هل أفقد التطبيق؟
 لا. التطبيق لك إلى الأبد. على الهاتف الجديد، سجّل الدخول إلى Google Play أو App Store بالبريد الإلكتروني نفسه الذي حصلت به على التطبيق، ونزّله من جديد دون أن تدفع. وافعل الأمر نفسه إذا حذفته بالخطأ.
 ثبّتُّ التطبيق برمز ترويجي. إذا حذفته أو غيّرت هاتفي، هل سأحتاج إلى الرمز مرة أخرى؟
-لا. الرمز يُستخدم مرة واحدة وتنتهي صلاحيته فور استخدامه. بعد ذلك يصبح التطبيق مرتبطًا بحسابك. ابحث عنه في المتجر نفسه، بالبريد الإلكتروني نفسه، واضغط على التنزيل.`
+لا. الرمز يُستخدم مرة واحدة وتنتهي صلاحيته فور استخدامه. بعد ذلك يصبح التطبيق مرتبطًا بحسابك. ابحث عنه في المتجر نفسه، بالبريد الإلكتروني نفسه، واضغط على التنزيل.
+لماذا لا أسمع «دي» المنخفضة، أي الزر الأسود؟
+نغمة «دي» المنخفضة (−Δι) موجودة في مجموعة أصوات فاناراس الثلاثة، لا في مجموعة الأصوات الستة. افتح الإعدادات من رمز الترس في أعلى اليسار، واختر أصوات فاناراس الثلاثة، وستسمعها.`
 };
