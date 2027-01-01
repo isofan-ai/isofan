@@ -1,5 +1,5 @@
 // Μία γραμμή ανά κλειδί, με τη σειρά του KEYS. Τα ελληνικά διαβάζονται από το index.html.
-const KEYS='title notes n1 n2 n3 h1 lead as gp price listen stop fh f1 f1p f2 f2p f3 f3p f4 f4p f5 f5p f6 f6p f7 f7p f8 f8p f9 f9p a1 a1p a2 a2p ih c1 c2 c3 mk mkp st stp ct qh q1 r1 q2 r2 q3 r3 q4 r4 q5 r5 q6 r6 q7 r7 bh bp sep q8 r8 fbp'.split(' ');
+const KEYS='title notes n1 n2 n3 h1 lead as gp price listen stop fh f1 f1p f2 f2p f3 f3p f4 f4p f5 f5p f6 f6p f7 f7p f8 f8p f9 f9p a1 a1p a2 a2p ih c1 c2 c3 mk mkp st stp ct qh q1 r1 q2 r2 q3 r3 q4 r4 q5 r5 q6 r6 q7 r7 bh bp sep q8 r8 fbp sh s1 s1p s2 s2p s3 s3p s4 s4p'.split(' ');
 const NAMES={el:'Ελληνικά',en:'English',fr:'Français',de:'Deutsch',es:'Español',it:'Italiano',pt:'Português',ro:'Română',ru:'Русский',uk:'Українська',bg:'Български',sr:'Српски',ar:'العربية'};
 const TEXT={
 en:`IsoFAn ison app
@@ -66,7 +66,16 @@ One purchase of €54.99, yours for good
 Android and iOS are bought separately.
 If I move from Android to iPhone, do I have to buy it again?
 Yes, and the same goes for moving from iPhone to Android. Google Play and the App Store are different stores, and a purchase in one does not carry over to the other. The sale and payment are handled by the store, not by the maker of the app.
-Facebook personal profile`,
+Facebook personal profile
+What StudioFAn offers
+Recording
+Voice, songs and instruments, in a purpose-built studio. The voices of IsoFAn were recorded here too.
+Mixing and mastering
+Your recording becomes a finished track, ready for release.
+Video clips and editing
+Filming and editing, to give your song a picture as well.
+Live streaming
+Live broadcast of your music or event over the internet.`,
 fr:`IsoFAn, ison byzantin
 Ni Di Ga Pa
 L'application
@@ -131,7 +140,16 @@ Un seul achat de 54,99 €, à vous pour toujours
 Android et iOS s'achètent séparément.
 Si je passe d'Android à l'iPhone, dois-je la racheter ?
 Oui, et de même de l'iPhone vers Android. Google Play et l'App Store sont deux boutiques différentes, et un achat dans l'une n'est pas valable dans l'autre. La vente et le paiement sont gérés par la boutique, pas par le créateur de l'application.
-Facebook, profil personnel`,
+Facebook, profil personnel
+Ce que propose StudioFAn
+Enregistrement
+Voix, chansons et instruments, dans un studio aménagé. Les voix d'IsoFAn y ont aussi été enregistrées.
+Mixage et mastering
+Votre enregistrement devient un morceau fini, prêt à être publié.
+Clips vidéo et montage
+Tournage et montage, pour donner aussi une image à votre chanson.
+Diffusion en direct
+Diffusion en direct de votre musique ou de votre événement sur internet.`,
 de:`IsoFAn, byzantinisches Ison
 Ni Di Ga Pa
 Die App
@@ -196,7 +214,16 @@ Einmal 54,99 €, dauerhaft deins
 Android und iOS werden getrennt gekauft.
 Muss ich die App neu kaufen, wenn ich von Android zum iPhone wechsle?
 Ja, und ebenso beim Wechsel vom iPhone zu Android. Google Play und der App Store sind verschiedene Stores, und ein Kauf in einem gilt nicht im anderen. Verkauf und Zahlung laufen über den Store, nicht über den Entwickler der App.
-Facebook, persönliches Profil`,
+Facebook, persönliches Profil
+Was StudioFAn anbietet
+Aufnahme
+Gesang, Lieder und Instrumente in einem eingerichteten Studio. Auch die Stimmen von IsoFAn wurden hier aufgenommen.
+Mix und Mastering
+Aus deiner Aufnahme wird ein fertiger Titel, bereit zur Veröffentlichung.
+Musikvideos und Schnitt
+Dreh und Schnitt, damit dein Lied auch ein Bild bekommt.
+Livestreaming
+Liveübertragung deiner Musik oder Veranstaltung im Internet.`,
 es:`IsoFAn, ison bizantino
 Ni Di Ga Pa
 La aplicación
@@ -261,7 +288,16 @@ Una sola compra de 54,99 €, tuya para siempre
 Android e iOS se compran por separado.
 Si paso de Android a iPhone, ¿tengo que comprarla otra vez?
 Sí, y lo mismo al pasar de iPhone a Android. Google Play y App Store son tiendas distintas, y la compra en una no sirve en la otra. La venta y el pago los gestiona la tienda, no el creador de la aplicación.
-Facebook, perfil personal`,
+Facebook, perfil personal
+Qué ofrece StudioFAn
+Grabación
+Voz, canciones e instrumentos, en un estudio acondicionado. Aquí se grabaron también las voces de IsoFAn.
+Mezcla y mastering
+Tu grabación se convierte en un tema terminado, listo para publicar.
+Videoclips y montaje
+Rodaje y montaje, para que tu canción tenga también imagen.
+Emisión en directo
+Retransmisión en directo de tu música o evento por internet.`,
 it:`IsoFAn, ison bizantino
 Ni Di Ga Pa
 L'app
@@ -326,7 +362,16 @@ Un solo acquisto di 54,99 €, tua per sempre
 Android e iOS si acquistano separatamente.
 Se passo da Android a iPhone, devo ricomprarla?
 Sì, e lo stesso vale passando da iPhone ad Android. Google Play e App Store sono negozi diversi, e l'acquisto in uno non vale nell'altro. Vendita e pagamento sono gestiti dallo store, non dall'autore dell'app.
-Facebook, profilo personale`,
+Facebook, profilo personale
+Cosa offre StudioFAn
+Registrazione
+Voce, canzoni e strumenti, in uno studio attrezzato. Qui sono state registrate anche le voci di IsoFAn.
+Mix e mastering
+La tua registrazione diventa un brano finito, pronto per la pubblicazione.
+Videoclip e montaggio
+Riprese e montaggio, per dare alla tua canzone anche un'immagine.
+Diretta streaming
+Trasmissione in diretta della tua musica o del tuo evento su internet.`,
 pt:`IsoFAn, ison bizantino
 Ni Di Ga Pa
 A aplicação
@@ -391,7 +436,16 @@ Uma única compra de 54,99 €, sua para sempre
 Android e iOS compram-se separadamente.
 Se mudar de Android para iPhone, tenho de a comprar de novo?
 Sim, e o mesmo ao mudar de iPhone para Android. O Google Play e a App Store são lojas diferentes, e a compra numa não é válida na outra. A venda e o pagamento são tratados pela loja, não pelo criador da aplicação.
-Facebook, perfil pessoal`,
+Facebook, perfil pessoal
+O que o StudioFAn oferece
+Gravação
+Voz, canções e instrumentos, num estúdio equipado. As vozes do IsoFAn também foram gravadas aqui.
+Mistura e masterização
+A sua gravação torna-se uma faixa acabada, pronta a publicar.
+Videoclipes e edição
+Filmagem e edição, para dar também imagem à sua canção.
+Transmissão em direto
+Transmissão em direto da sua música ou evento pela internet.`,
 ro:`IsoFAn, ison bizantin
 Ni Di Ga Pa
 Aplicația
@@ -456,7 +510,16 @@ O singură plată de 54,99 €, a ta pentru totdeauna
 Pentru Android și iOS se cumpără separat.
 Dacă trec de la Android la iPhone, trebuie să o cumpăr din nou?
 Da, la fel și de la iPhone la Android. Google Play și App Store sunt magazine diferite, iar cumpărarea dintr-unul nu este valabilă în celălalt. Vânzarea și plata sunt gestionate de magazin, nu de autorul aplicației.
-Facebook, profil personal`,
+Facebook, profil personal
+Ce oferă StudioFAn
+Înregistrare
+Voce, cântece și instrumente, într-un studio amenajat. Tot aici au fost înregistrate și vocile IsoFAn.
+Mixaj și mastering
+Înregistrarea ta devine o piesă finită, gata de lansare.
+Videoclipuri și montaj
+Filmare și montaj, ca piesa ta să aibă și imagine.
+Transmisiune live
+Transmiterea în direct pe internet a muzicii sau a evenimentului tău.`,
 ru:`IsoFAn, византийский исон
 Ни Ди Га Па
 Приложение
@@ -521,7 +584,16 @@ IsoFAn держит исон голосом Йоргоса Фанараса, п�
 Для Android и iOS приложение покупается отдельно.
 Если я перейду с Android на iPhone, нужно ли покупать снова?
 Да, и при переходе с iPhone на Android тоже. Google Play и App Store — разные магазины, и покупка в одном не действует в другом. Продажей и оплатой занимается магазин, а не автор приложения.
-Facebook, личный профиль`,
+Facebook, личный профиль
+Что предлагает StudioFAn
+Запись
+Голос, песни и инструменты в оборудованной студии. Здесь записаны и голоса IsoFAn.
+Сведение и мастеринг
+Ваша запись становится готовым треком для выпуска.
+Клипы и монтаж
+Съёмка и монтаж, чтобы у вашей песни было и изображение.
+Прямые трансляции
+Прямая трансляция вашей музыки или мероприятия в интернете.`,
 uk:`IsoFAn, візантійський ісон
 Ні Ді Га Па
 Застосунок
@@ -586,7 +658,16 @@ IsoFAn тримає ісон голосом Йоргоса Фанараса, в�
 Для Android та iOS застосунок купується окремо.
 Якщо я перейду з Android на iPhone, чи треба купувати знову?
 Так, і при переході з iPhone на Android теж. Google Play та App Store — різні магазини, і покупка в одному не діє в іншому. Продажем і оплатою займається магазин, а не автор застосунку.
-Facebook, особистий профіль`,
+Facebook, особистий профіль
+Що пропонує StudioFAn
+Запис
+Голос, пісні та інструменти в обладнаній студії. Тут записано й голоси IsoFAn.
+Зведення та мастеринг
+Ваш запис стає готовим треком для випуску.
+Кліпи та монтаж
+Зйомка й монтаж, щоб ваша пісня мала й зображення.
+Прямі трансляції
+Пряма трансляція вашої музики чи заходу в інтернеті.`,
 bg:`IsoFAn, византийски исон
 Ни Ди Га Па
 Приложението
@@ -651,7 +732,16 @@ IsoFAn държи исона с гласа на Йоргос Фанарас, п�
 За Android и iOS се купува поотделно.
 Ако премина от Android на iPhone, трябва ли да го купя отново?
 Да, същото важи и от iPhone към Android. Google Play и App Store са различни магазини и покупката в единия не важи в другия. Продажбата и плащането се извършват от магазина, а не от автора на приложението.
-Facebook, личен профил`,
+Facebook, личен профил
+Какво предлага StudioFAn
+Запис
+Глас, песни и инструменти в оборудвано студио. Тук са записани и гласовете на IsoFAn.
+Смесване и мастеринг
+Вашият запис става завършено парче, готово за издаване.
+Видеоклипове и монтаж
+Заснемане и монтаж, за да има песента ви и картина.
+Предаване на живо
+Излъчване на живо на вашата музика или събитие в интернет.`,
 sr:`IsoFAn, византијски исон
 Ни Ди Га Па
 Апликација
@@ -716,7 +806,16 @@ IsoFAn држи исон гласом Јоргоса Фанараса, наст�
 За Android и iOS купује се одвојено.
 Ако пређем са Android-а на iPhone, морам ли поново да је купим?
 Да, а исто важи и за прелазак са iPhone-а на Android. Google Play и App Store су различите продавнице и куповина у једној не важи у другој. Продају и плаћање обавља продавница, а не аутор апликације.
-Facebook, лични профил`,
+Facebook, лични профил
+Шта нуди StudioFAn
+Снимање
+Глас, песме и инструменти у опремљеном студију. Овде су снимљени и гласови за IsoFAn.
+Микс и мастеринг
+Ваш снимак постаје готова нумера, спремна за објављивање.
+Спотови и монтажа
+Снимање и монтажа, да ваша песма добије и слику.
+Пренос уживо
+Пренос ваше музике или догађаја уживо преко интернета.`,
 ar:`IsoFAn، الإيسون البيزنطي
 ني دي غا با
 التطبيق
@@ -781,5 +880,14 @@ ar:`IsoFAn، الإيسون البيزنطي
 يُشترى التطبيق لأجهزة Android وiOS كلٌّ على حدة.
 إذا انتقلت من Android إلى iPhone، هل عليّ شراؤه من جديد؟
 نعم، وكذلك عند الانتقال من iPhone إلى Android. فمتجر Google Play ومتجر App Store مختلفان، والشراء من أحدهما لا يسري في الآخر. البيع والدفع يتمّان عبر المتجر، لا عبر صاحب التطبيق.
-Facebook، الملف الشخصي`
+Facebook، الملف الشخصي
+ماذا يقدّم StudioFAn
+التسجيل
+الصوت والأغاني والآلات في استوديو مجهّز. هنا سُجّلت أيضًا أصوات IsoFAn.
+المكساج والماسترينغ
+يتحوّل تسجيلك إلى عمل مكتمل جاهز للنشر.
+فيديو كليب ومونتاج
+تصوير ومونتاج، لتكون لأغنيتك صورة أيضًا.
+بث مباشر
+بث مباشر لموسيقاك أو لمناسبتك عبر الإنترنت.`
 };
