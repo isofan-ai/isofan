@@ -54,10 +54,10 @@ nav{display:flex;gap:4px 20px;flex-wrap:wrap}nav a{min-height:44px;display:flex;
 figure{margin:0}figcaption{margin-top:12px}
 .shots{display:grid;grid-template-columns:minmax(0,1.22fr) minmax(0,1fr);gap:28px;margin-top:36px;align-items:start}
 .dark{background:var(--char)}.deep{background:var(--deep)}.mint{background:var(--mint);color:#10231f}
-.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:36px 48px;margin-top:36px}.feat p{margin-top:8px}.intro{margin-top:24px;font-size:18px}.me img,.room img{display:block;width:100%;object-fit:cover;border-radius:16px}.me img{aspect-ratio:4/5}.room img{aspect-ratio:3/2}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:36px 48px;margin-top:36px}.feat p{margin-top:8px}.intro{margin-top:24px;font-size:18px}.me img,.room img{display:block;width:100%;object-fit:cover;border-radius:16px}.me img{aspect-ratio:4/5}
 [hidden]{display:none!important}
-.room{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px;margin-top:36px}.room:not(:has(figure:not([hidden]))){display:none}
-.room figure:only-child img,.room figure:has(+[hidden]) img{aspect-ratio:16/8}
+.room{display:grid;grid-template-columns:1fr 1fr;gap:clamp(10px,2vw,20px);margin-top:36px}.room img{height:auto}.room img:first-child{grid-column:1/-1}
+.sthead{display:flex;align-items:center;gap:clamp(18px,4vw,40px);margin-bottom:28px}.sthead h2{margin:0}.sthead img{width:clamp(84px,13vw,150px);height:auto;flex:none}
 @media(min-width:761px){.two:has(>.me:not([hidden])){grid-template-columns:minmax(0,.8fr) minmax(0,1.1fr) minmax(0,1fr);gap:28px 44px}}
 .wide{grid-column:1/-1}#maker .cta{align-content:center}
 .visit{margin-top:44px;padding-top:32px;border-top:1px solid #ffffff66}.visit p{margin-top:8px}
@@ -113,10 +113,9 @@ footer{padding:28px max(5vw,18px);background:var(--char);font-size:15px}
 <div><h2 data-t="mk">Γιώργος Φανάρας</h2><p data-t="mkp">Τραγουδιστής, πρωτοψάλτης, δάσκαλος βυζαντινής μουσικής και ηχολήπτης. Έφτιαξε το IsoFAn και οι ανδρικές φωνές που ακούς είναι δικές του.</p></div>
 <div class="cta"><a class="btn alt" href="https://www.youtube.com/@studiofanthess">YouTube</a><a class="btn alt" href="https://open.spotify.com/artist/1GItI4Qxbj8tkmBacUi3pG">Spotify</a><a class="btn alt" href="https://www.facebook.com/share/1EKwjX6iFG/" data-t="fbp">Facebook προσωπικό προφίλ</a><a class="btn alt" href="https://www.facebook.com/share/19MD5h1VtA/">Facebook IsoFAn</a></div>
 </div></section>
-<section class="band" id="studio"><div class="in"><h2 data-t="sh">StudioFAn, εκεί που η φωνή σου βρίσκει τον χώρο της</h2>
+<section class="band" id="studio"><div class="in"><div class="sthead"><img src="studiofan.webp" width="360" height="379" alt="StudioFAn"><h2 data-t="sh">StudioFAn, εκεί που η φωνή σου βρίσκει τον χώρο της</h2></div>
 <div class="two intro"><p data-t="i1">Κλείνει η πόρτα και μένει η ησυχία. Ζεστό φως, ξύλο γύρω σου, ένα μικρόφωνο στο ύψος σου. Από την άλλη πλευρά του τζαμιού σε ακούει ένας άνθρωπος που έχει σταθεί αμέτρητες φορές στη θέση σου.</p><p data-t="i2">Ο Γιώργος Φανάρας ξέρει τη μουσική από μέσα: το τραγούδι, την παράδοση, την ψαλτική. Ακούει πού κρατιέσαι και πού έχεις να δώσεις κι άλλο, και σου το λέει απλά και φιλικά. Σε συμβουλεύει σαν μουσικός και σε ηχογραφεί σαν ηχολήπτης.</p></div>
-<!-- Φωτογραφίες: studio-1.jpg, studio-2.jpg. Σβήσε το hidden σε όσες υπάρχουν -->
-<div class="room"><figure hidden><img data-src="studio-1.jpg" alt="StudioFAn"></figure><figure hidden><img data-src="studio-2.jpg" alt="StudioFAn"></figure></div>
+<div class="room"><img src="studio-1.webp" width="1600" height="960" loading="lazy" alt="StudioFAn"><img src="studio-2.webp" width="1000" height="750" loading="lazy" alt="StudioFAn"><img src="studio-3.webp" width="1000" height="750" loading="lazy" alt="StudioFAn"></div>
 <div class="feat two-col">
 <div><h3 data-t="s1">Ηχογράφηση</h3><p data-t="s1p">Για τραγούδια, ύμνους και ψαλμωδίες, με το μικρόφωνο που ταιριάζει σε κάθε φωνή. Εδώ ηχογραφήθηκαν και οι φωνές του IsoFAn.</p></div>
 <div><h3 data-t="s2">Μίξη και mastering</h3><p data-t="s2p">Με αναλογικό ήχο και υπομονή, μέχρι το τραγούδι να σταθεί όπως το φαντάστηκες.</p></div>
