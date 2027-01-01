@@ -32,7 +32,11 @@ p{margin:0;max-width:62ch}a{color:inherit}
 header{position:sticky;top:0;z-index:5;background:var(--blue);padding:10px max(5vw,18px);box-shadow:0 1px 0 #ffffff26}header nav{margin-inline-start:auto}header .in{display:flex;align-items:center;justify-content:space-between;gap:8px 24px;flex-wrap:wrap}
 .logo{display:flex;align-items:center;gap:12px;font-size:26px;text-decoration:none}.logo{direction:ltr}.logo img{width:46px;border-radius:11px}.logo .word,footer .word{width:auto;height:34px;border-radius:0}
 footer .word{display:block;margin-bottom:12px}
-nav{display:flex;gap:4px 20px;flex-wrap:wrap}nav a{min-height:44px;display:flex;align-items:center;text-decoration:none}nav a:hover{text-decoration:underline}nav a[aria-current]{box-shadow:inset 0 -3px 0 var(--mint)}.up{position:fixed;z-index:5;bottom:max(18px,env(safe-area-inset-bottom));inset-inline-end:18px;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:var(--mint);color:#10231f;box-shadow:0 2px 12px #0006}
+nav{display:flex;gap:4px 20px;flex-wrap:wrap}nav a{min-height:44px;display:flex;align-items:center;text-decoration:none}nav a:hover{text-decoration:underline}nav a[aria-current]{box-shadow:inset 0 -3px 0 var(--mint)}.me img,.room img{cursor:zoom-in}
+#zoom{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#0b0c12f2;overflow:hidden;touch-action:none}#zoom::backdrop{background:none}
+#zoom img{position:absolute;inset:0;margin:auto;max-width:100%;max-height:100%;object-fit:contain;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;will-change:transform}
+#zoom button{position:absolute;z-index:1;top:max(14px,env(safe-area-inset-top));inset-inline-end:14px;width:48px;height:48px;border:0;border-radius:50%;background:var(--mint);color:#10231f;font:600 22px/1 system-ui,sans-serif;cursor:pointer}
+.up{position:fixed;z-index:5;bottom:max(18px,env(safe-area-inset-bottom));inset-inline-end:18px;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:var(--mint);color:#10231f;box-shadow:0 2px 12px #0006}
 .hero{padding-top:clamp(16px,3vw,40px)}
 .hero .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);align-items:center}
 .txt{display:grid;gap:22px}.txt p{font-size:19px}
@@ -118,7 +122,7 @@ footer{padding:28px max(5vw,18px);background:var(--char);font-size:15px}
 </div></section>
 <section class="band" id="studio"><div class="in"><div class="sthead"><img src="studiofan.webp" width="360" height="379" alt="StudioFAn"><h2 data-t="sh">StudioFAn, εκεί που η φωνή σου βρίσκει τον χώρο της</h2></div>
 <div class="two intro"><p data-t="i1">Κλείνει η πόρτα και μένει η ησυχία. Ζεστό φως, ξύλο γύρω σου, ένα μικρόφωνο στο ύψος σου. Από την άλλη πλευρά του τζαμιού σε ακούει ένας άνθρωπος που έχει σταθεί αμέτρητες φορές στη θέση σου.</p><p data-t="i2">Ο Γιώργος Φανάρας ξέρει τη μουσική από μέσα: το τραγούδι, την παράδοση, την ψαλτική. Ακούει πού κρατιέσαι και πού έχεις να δώσεις κι άλλο, και σου το λέει απλά και φιλικά. Σε συμβουλεύει σαν μουσικός και σε ηχογραφεί σαν ηχολήπτης.</p></div>
-<div class="room"><img src="studio-wide.webp" width="1055" height="984" loading="lazy" alt="StudioFAn"><img src="studio-booth.webp" width="984" height="905" loading="lazy" alt="StudioFAn"><img class="tall" src="studio-rack-2.webp" width="1200" height="1898" loading="lazy" alt="StudioFAn"></div>
+<div class="room"><img src="studio-wide.webp" width="1055" height="984" loading="lazy" alt="StudioFAn"><img src="studio-booth.webp" width="984" height="905" loading="lazy" alt="StudioFAn"><img class="tall" src="studio-rack-2.webp" data-full="studio-rack-full.webp" width="1200" height="1898" loading="lazy" alt="StudioFAn"></div>
 <div class="feat two-col">
 <div><h3 data-t="s1">Ηχογράφηση</h3><p data-t="s1p">Για τραγούδια, ύμνους και ψαλμωδίες, με το μικρόφωνο που ταιριάζει σε κάθε φωνή. Εδώ ηχογραφήθηκαν και οι φωνές του IsoFAn.</p></div>
 <div><h3 data-t="s2">Μίξη και mastering</h3><p data-t="s2p">Με αναλογικό ήχο και υπομονή, μέχρι το τραγούδι να σταθεί όπως το φαντάστηκες.</p></div>
@@ -142,6 +146,7 @@ footer{padding:28px max(5vw,18px);background:var(--char);font-size:15px}
 <div class="cta"><a class="btn" href="https://apps.apple.com/app/id6443764042">App Store</a><a class="btn alt" href="https://play.google.com/store/apps/details?id=com.GiorgosFanaras.IsoFAn">Google Play</a></div><p class="rate" data-t="rate">★ 4,9 στο Google Play, από 163 κριτικές. Πάνω από 1.000 λήψεις.</p></div></section>
 </main>
 <a class="up" hidden href="#top" aria-label="IsoFAn"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 16V3M3 8.5 9 2.5l6 6"/></svg></a>
+<dialog id="zoom"><button aria-label="Close">✕</button><img alt="" draggable="false"></dialog>
 <footer><div class="in"><img class="word" src="logo.png" alt="IsoFAn">Γιώργος Φανάρας, StudioFAn, <a href="mailto:studiofan.fanaras@gmail.com">studiofan.fanaras@gmail.com</a></div></footer>
 <script src="lang.js"></script>
 <script>{
@@ -184,4 +189,31 @@ const fit=()=>{hd.style.top=matchMedia('(max-width:900px)').matches?-nav.offsetT
 const mark=()=>{up.hidden=scrollY<innerHeight*.8;let on;for(const a of links)if(document.querySelector(a.hash).getBoundingClientRect().top<innerHeight*.35)on=a;
   for(const a of links)a===on?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current')};
 addEventListener('scroll',mark,{passive:true});addEventListener('resize',fit);addEventListener('lang',fit);addEventListener('load',fit);fit();
+}
+{
+// Φωτογραφίες σε όλη την οθόνη: τσίμπημα ή ροδέλα για ζουμ, διπλό πάτημα, σύρσιμο, ✕ ή «πίσω» για κλείσιμο
+const box=document.getElementById('zoom'),im=box.querySelector('img'),pts=new Map();
+let s=1,x=0,y=0,moved=false,tap=0,from;
+const draw=()=>{const w=Math.max(0,(im.offsetWidth*s-innerWidth)/2),h=Math.max(0,(im.offsetHeight*s-innerHeight)/2);
+  x=Math.min(w,Math.max(-w,x));y=Math.min(h,Math.max(-h,y));im.style.transform=`translate(${x}px,${y}px) scale(${s})`};
+// μεγάλωσε γύρω από το σημείο (cx,cy), ώστε να μένει κάτω από το δάχτυλο
+const zoom=(n,cx,cy)=>{n=Math.min(6,Math.max(1,n));const a=cx-innerWidth/2,b=cy-innerHeight/2;x=a-(a-x)*n/s;y=b-(b-y)*n/s;s=n;draw()};
+const open=e=>{from=e;im.src=e.currentSrc||e.src;im.alt=e.alt;if(e.dataset.full){const f=new Image;f.onload=()=>{if(from===e&&box.open)im.src=f.src};f.src=e.dataset.full}
+  s=1;x=y=0;pts.clear();im.style.transform='';box.showModal();history.pushState({zoom:1},'')};
+const close=()=>{if(box.open)history.back()};
+addEventListener('popstate',()=>{if(box.open){box.close();from.focus({preventScroll:true})}});
+for(const e of document.querySelectorAll('.me img,.room img')){e.tabIndex=0;e.setAttribute('role','button');e.onclick=()=>open(e);
+  e.onkeydown=k=>{if(k.key==='Enter'||k.key===' '){k.preventDefault();open(e)}}}
+box.querySelector('button').onclick=close;box.addEventListener('cancel',e=>{e.preventDefault();close()});
+const mid=()=>{const p=[...pts.values()];return p.length>1?{x:(p[0].x+p[1].x)/2,y:(p[0].y+p[1].y)/2,d:Math.hypot(p[0].x-p[1].x,p[0].y-p[1].y)}:{...p[0],d:0}};
+box.onpointerdown=e=>{if(e.target.closest('button'))return;if(!pts.size)moved=false;pts.set(e.pointerId,{x:e.clientX,y:e.clientY});if(pts.size>1)moved=true;try{box.setPointerCapture(e.pointerId)}catch{}};
+box.onpointermove=e=>{if(!pts.has(e.pointerId))return;const a=mid();pts.set(e.pointerId,{x:e.clientX,y:e.clientY});const b=mid();
+  if(Math.hypot(b.x-a.x,b.y-a.y)>3)moved=true;x+=b.x-a.x;y+=b.y-a.y;if(a.d&&b.d)zoom(s*b.d/a.d,b.x,b.y);else draw()};
+const up=e=>{if(!pts.delete(e.pointerId)||pts.size||moved||e.type==='pointercancel')return;
+  const r=im.getBoundingClientRect(),on=e.clientX>=r.left&&e.clientX<=r.right&&e.clientY>=r.top&&e.clientY<=r.bottom;
+  if(!on)return close();
+  if(e.timeStamp-tap<350){tap=0;zoom(s>1.2?1:3,e.clientX,e.clientY)}else tap=e.timeStamp};
+box.onpointerup=up;box.onpointercancel=up;
+box.addEventListener('wheel',e=>{e.preventDefault();zoom(s*Math.exp(-e.deltaY/300),e.clientX,e.clientY)},{passive:false});
+addEventListener('resize',()=>{if(box.open)draw()});
 }</script></body></html>
