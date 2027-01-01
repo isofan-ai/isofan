@@ -1,5 +1,5 @@
 // Μία γραμμή ανά κλειδί, με τη σειρά του KEYS. Τα ελληνικά διαβάζονται από το index.html.
-const KEYS='title notes n1 n2 n3 h1 lead as gp price listen stop fh f1 f1p f2 f2p f3 f3p f4 f4p f5 f5p f6 f6p f7 f7p f8 f8p f9 f9p a1 a1p a2 a2p ih c1 c2 c3 mk mkp st stp qh q1 r1 q2 r2 q3 r3 q4 r4 q5 r5 q6 r6 q7 r7 bh bp sep q8 r8 fbp sh s1 s1p s2 s2p s3 s3p s4 s4p i1 i2 sc loc rate'.split(' ');
+const KEYS='title notes n1 n2 n3 h1 lead as gp price listen stop fh f1 f1p f2 f2p f3 f3p f4 f4p f5 f5p f6 f6p f7 f7p f8 f8p f9 f9p a1 a1p a2 a2p ih c1 c2 c3 mk mkp st stp qh q1 r1 q2 r2 q3 r3 q4 r4 q5 r5 q6 r6 q7 r7 bh bp sep q8 r8 fbp sh s1 s1p s2 s2p s3 s3p s4 s4p i1 i2 sc loc rate q9 r9 q10 r10'.split(' ');
 const NAMES={el:'Ελληνικά',en:'English',fr:'Français',de:'Deutsch',es:'Español',it:'Italiano',pt:'Português',ro:'Română',ru:'Русский',uk:'Українська',bg:'Български',sr:'Српски',ar:'العربية'};
 const TEXT={
 en:`IsoFAn ison app
@@ -79,7 +79,11 @@ The door closes and the quiet stays. Warm light, wood all around you, a micropho
 Giorgos Fanaras knows music from the inside: song, tradition, chant. He hears where you hold back and where you have more to give, and tells you simply and kindly. He advises you as a musician and records you as an engineer.
 Bring your song or an idea you are still only humming.
 Ampelokipoi, Thessaloniki, Greece. By appointment.
-★ 4.9 on Google Play, from 163 reviews. Over 1,000 downloads.`,
+★ 4.9 on Google Play, from 163 reviews. Over 1,000 downloads.
+If I change phones, do I lose the app?
+No. The app is yours forever. On your new phone, sign in to Google Play or the App Store with the same email you had when you got it, and download it again at no charge. Do the same if you delete it by accident.
+I installed the app with a promo code. If I delete it or change phones, will I need the code again?
+No. The code works once and expires as soon as you use it. From then on the app is linked to your account. Find it in the same store, with the same email, and tap download.`,
 fr:`IsoFAn, ison byzantin
 Ni Di Ga Pa
 L'application
@@ -157,7 +161,11 @@ La porte se ferme et le silence reste. Une lumière chaude, du bois autour de vo
 Giorgos Fanaras connaît la musique de l'intérieur : la chanson, la tradition, le chant byzantin. Il entend où vous vous retenez et où vous pouvez donner davantage, et vous le dit simplement, avec bienveillance. Il vous conseille en musicien et vous enregistre en ingénieur du son.
 Apportez votre chanson ou une idée que vous fredonnez encore tout bas.
 Ampelokipi, Thessalonique, Grèce. Sur rendez-vous.
-★ 4,9 sur Google Play, d’après 163 avis. Plus de 1 000 téléchargements.`,
+★ 4,9 sur Google Play, d’après 163 avis. Plus de 1 000 téléchargements.
+Si je change de téléphone, est-ce que je perds l'application ?
+Non. L'application est à vous pour toujours. Sur le nouveau téléphone, connectez-vous à Google Play ou à l'App Store avec la même adresse e-mail que lors de l'achat et téléchargez-la à nouveau, sans payer. Faites de même si vous la supprimez par erreur.
+J'ai installé l'application avec un code promotionnel. Si je la supprime ou si je change de téléphone, en aurai-je encore besoin ?
+Non. Le code est à usage unique et expire dès que vous l'utilisez. Ensuite, l'application est liée à votre compte. Retrouvez-la dans la même boutique, avec la même adresse e-mail, et appuyez sur télécharger.`,
 de:`IsoFAn, byzantinisches Ison
 Ni Di Ga Pa
 Die App
@@ -235,7 +243,11 @@ Die Tür schließt sich und die Stille bleibt. Warmes Licht, Holz um dich herum,
 Giorgos Fanaras kennt die Musik von innen: das Lied, die Tradition, den byzantinischen Gesang. Er hört, wo du dich zurückhältst und wo du mehr geben kannst, und sagt es dir einfach und freundlich. Er berät dich als Musiker und nimmt dich als Toningenieur auf.
 Bring dein Lied mit oder eine Idee, die du noch leise vor dich hin summst.
 Ampelokipi, Thessaloniki, Griechenland. Nach Vereinbarung.
-★ 4,9 bei Google Play, aus 163 Rezensionen. Über 1.000 Downloads.`,
+★ 4,9 bei Google Play, aus 163 Rezensionen. Über 1.000 Downloads.
+Verliere ich die App, wenn ich das Handy wechsle?
+Nein. Die App gehört dir für immer. Melde dich auf dem neuen Handy bei Google Play oder im App Store mit derselben E-Mail-Adresse an, mit der du sie erhalten hast, und lade sie kostenlos erneut herunter. Genauso gehst du vor, wenn du sie versehentlich löschst.
+Ich habe die App mit einem Promo-Code installiert. Brauche ich ihn wieder, wenn ich sie lösche oder das Handy wechsle?
+Nein. Der Code gilt nur einmal und verfällt, sobald du ihn einlöst. Danach ist die App mit deinem Konto verknüpft. Suche sie im selben Store, mit derselben E-Mail-Adresse, und tippe auf Laden.`,
 es:`IsoFAn, ison bizantino
 Ni Di Ga Pa
 La aplicación
@@ -313,7 +325,11 @@ Se cierra la puerta y queda el silencio. Luz cálida, madera a tu alrededor, un 
 Giorgos Fanaras conoce la música desde dentro: la canción, la tradición, el canto bizantino. Oye dónde te contienes y dónde puedes dar más, y te lo dice con sencillez y cercanía. Te aconseja como músico y te graba como ingeniero de sonido.
 Trae tu canción o una idea que todavía tarareas en voz baja.
 Ampelókipi, Tesalónica, Grecia. Con cita previa.
-★ 4,9 en Google Play, con 163 reseñas. Más de 1.000 descargas.`,
+★ 4,9 en Google Play, con 163 reseñas. Más de 1.000 descargas.
+Si cambio de móvil, ¿pierdo la aplicación?
+No. La aplicación es tuya para siempre. En el móvil nuevo, inicia sesión en Google Play o en App Store con el mismo correo que tenías cuando la conseguiste y descárgala de nuevo sin pagar. Haz lo mismo si la borras por error.
+Instalé la aplicación con un código promocional. Si la borro o cambio de móvil, ¿lo necesitaré otra vez?
+No. El código es de un solo uso y caduca en cuanto lo canjeas. A partir de ahí, la aplicación queda vinculada a tu cuenta. Búscala en la misma tienda, con el mismo correo, y pulsa descargar.`,
 it:`IsoFAn, ison bizantino
 Ni Di Ga Pa
 L'app
@@ -391,7 +407,11 @@ La porta si chiude e resta il silenzio. Luce calda, legno intorno a te, un micro
 Giorgos Fanaras conosce la musica dall'interno: la canzone, la tradizione, il canto bizantino. Sente dove ti trattieni e dove puoi dare di più, e te lo dice in modo semplice e amichevole. Ti consiglia da musicista e ti registra da tecnico del suono.
 Porta la tua canzone o un'idea che ancora canticchi sottovoce.
 Ampelokipi, Salonicco, Grecia. Su appuntamento.
-★ 4,9 su Google Play, da 163 recensioni. Oltre 1.000 download.`,
+★ 4,9 su Google Play, da 163 recensioni. Oltre 1.000 download.
+Se cambio telefono, perdo l'app?
+No. L'app è tua per sempre. Sul nuovo telefono accedi a Google Play o all'App Store con la stessa email che avevi quando l'hai ottenuta e scaricala di nuovo senza pagare. Fai lo stesso se la cancelli per errore.
+Ho installato l'app con un codice promozionale. Se la cancello o cambio telefono, mi servirà di nuovo?
+No. Il codice è monouso e scade appena lo usi. Da quel momento l'app è collegata al tuo account. Cercala nello stesso store, con la stessa email, e tocca scarica.`,
 pt:`IsoFAn, ison bizantino
 Ni Di Ga Pa
 A aplicação
@@ -469,7 +489,11 @@ A porta fecha-se e fica o silêncio. Luz quente, madeira à sua volta, um microf
 Giorgos Fanaras conhece a música por dentro: a canção, a tradição, o canto bizantino. Ouve onde a voz se retrai e onde pode dar mais, e diz-lho de forma simples e amigável. Aconselha-o como músico e grava-o como engenheiro de som.
 Traga a sua canção ou uma ideia que ainda trauteia baixinho.
 Ampelokipi, Salónica, Grécia. Por marcação.
-★ 4,9 no Google Play, com 163 avaliações. Mais de 1.000 transferências.`,
+★ 4,9 no Google Play, com 163 avaliações. Mais de 1.000 transferências.
+Se mudar de telemóvel, perco a aplicação?
+Não. A aplicação é sua para sempre. No novo telemóvel, inicie sessão no Google Play ou na App Store com o mesmo email que tinha quando a obteve e descarregue-a de novo sem pagar. Faça o mesmo se a apagar por engano.
+Instalei a aplicação com um código promocional. Se a apagar ou mudar de telemóvel, vou precisar dele outra vez?
+Não. O código é de utilização única e expira assim que o utiliza. A partir daí, a aplicação fica associada à sua conta. Procure-a na mesma loja, com o mesmo email, e toque em descarregar.`,
 ro:`IsoFAn, ison bizantin
 Ni Di Ga Pa
 Aplicația
@@ -547,7 +571,11 @@ Ușa se închide și rămâne liniștea. Lumină caldă, lemn în jurul tău, un
 Giorgos Fanaras cunoaște muzica din interior: cântecul, tradiția, psaltica. Aude unde te reții și unde mai ai de dat și îți spune simplu și prietenos. Te sfătuiește ca muzician și te înregistrează ca inginer de sunet.
 Adu-ți cântecul sau o idee pe care încă o murmuri în șoaptă.
 Ampelokipi, Salonic, Grecia. Cu programare.
-★ 4,9 pe Google Play, din 163 de recenzii. Peste 1.000 de descărcări.`,
+★ 4,9 pe Google Play, din 163 de recenzii. Peste 1.000 de descărcări.
+Dacă îmi schimb telefonul, pierd aplicația?
+Nu. Aplicația este a ta pentru totdeauna. Pe telefonul nou, conectează-te la Google Play sau App Store cu același e-mail pe care îl aveai când ai obținut-o și descarc-o din nou, fără să plătești. La fel faci și dacă o ștergi din greșeală.
+Am instalat aplicația cu un cod promoțional. Dacă o șterg sau îmi schimb telefonul, voi avea din nou nevoie de el?
+Nu. Codul este de unică folosință și expiră imediat ce îl folosești. De atunci, aplicația este legată de contul tău. Caut-o în același magazin, cu același e-mail, și apasă pe descărcare.`,
 ru:`IsoFAn, византийский исон
 Ни Ди Га Па
 Приложение
@@ -625,7 +653,11 @@ StudioFAn, где ваш голос находит своё место
 Йоргос Фанарас знает музыку изнутри: песню, традицию, византийское пение. Он слышит, где вы сдерживаетесь и где можете дать больше, и говорит об этом просто и по-дружески. Он советует как музыкант и записывает как звукорежиссёр.
 Приносите свою песню или идею, которую пока только напеваете шёпотом.
 Амбелокипи, Салоники, Греция. По предварительной записи.
-★ 4,9 в Google Play на основе 163 отзывов. Более 1000 скачиваний.`,
+★ 4,9 в Google Play на основе 163 отзывов. Более 1000 скачиваний.
+Если я сменю телефон, приложение пропадёт?
+Нет. Приложение остаётся вашим навсегда. На новом телефоне войдите в Google Play или App Store с тем же email, с которым вы его получили, и скачайте снова бесплатно. Так же поступите, если случайно удалите его.
+Я установил приложение по промокоду. Если я удалю его или сменю телефон, код понадобится снова?
+Нет. Код одноразовый и перестаёт действовать сразу после использования. После этого приложение привязано к вашему аккаунту. Найдите его в том же магазине, с тем же email, и нажмите «Скачать».`,
 uk:`IsoFAn, візантійський ісон
 Ні Ді Га Па
 Застосунок
@@ -703,7 +735,11 @@ StudioFAn, де ваш голос знаходить своє місце
 Йоргос Фанарас знає музику зсередини: пісню, традицію, візантійський спів. Він чує, де ви стримуєтеся і де можете дати більше, і каже про це просто й по-дружньому. Він радить як музикант і записує як звукорежисер.
 Приносьте свою пісню або ідею, яку поки що лише наспівуєте пошепки.
 Амбелокіпі, Салоніки, Греція. За попереднім записом.
-★ 4,9 у Google Play на основі 163 відгуків. Понад 1000 завантажень.`,
+★ 4,9 у Google Play на основі 163 відгуків. Понад 1000 завантажень.
+Якщо я зміню телефон, застосунок пропаде?
+Ні. Застосунок залишається вашим назавжди. На новому телефоні увійдіть у Google Play або App Store з тим самим email, з яким ви його отримали, і завантажте знову безкоштовно. Так само зробіть, якщо випадково видалите його.
+Я встановив застосунок за промокодом. Якщо я видалю його або зміню телефон, код знадобиться знову?
+Ні. Код одноразовий і перестає діяти одразу після використання. Відтоді застосунок прив’язаний до вашого облікового запису. Знайдіть його в тому самому магазині, з тим самим email, і натисніть «Завантажити».`,
 bg:`IsoFAn, византийски исон
 Ни Ди Га Па
 Приложението
@@ -781,7 +817,11 @@ StudioFAn, където гласът ви намира своето място
 Йоргос Фанарас познава музиката отвътре: песента, традицията, псалтикията. Чува къде се сдържате и къде можете да дадете още и ви го казва просто и приятелски. Съветва ви като музикант и ви записва като тонрежисьор.
 Донесете своята песен или идея, която още си тананикате тихо.
 Амбелокипи, Солун, Гърция. С предварителна уговорка.
-★ 4,9 в Google Play от 163 отзива. Над 1000 изтегляния.`,
+★ 4,9 в Google Play от 163 отзива. Над 1000 изтегляния.
+Ако сменя телефона си, губя ли приложението?
+Не. Приложението е ваше завинаги. На новия телефон влезте в Google Play или App Store със същия имейл, с който сте го получили, и го изтеглете отново, без да плащате. Направете същото и ако го изтриете по погрешка.
+Инсталирах приложението с промоционален код. Ако го изтрия или сменя телефона си, ще ми трябва ли отново?
+Не. Кодът е за еднократна употреба и става невалиден веднага щом го използвате. Оттам нататък приложението е свързано с профила ви. Намерете го в същия магазин, със същия имейл, и натиснете изтегляне.`,
 sr:`IsoFAn, византијски исон
 Ни Ди Га Па
 Апликација
@@ -859,7 +899,11 @@ StudioFAn, где ваш глас налази своје место
 Јоргос Фанарас познаје музику изнутра: песму, традицију, појање. Чује где се уздржавате и где можете да дате још, и каже вам то једноставно и пријатељски. Саветује вас као музичар и снима вас као тонски сниматељ.
 Донесите своју песму или идеју коју још увек тихо певушите.
 Ампелокипи, Солун, Грчка. Уз заказивање.
-★ 4,9 на Google Play-у, на основу 163 рецензије. Преко 1.000 преузимања.`,
+★ 4,9 на Google Play-у, на основу 163 рецензије. Преко 1.000 преузимања.
+Ако променим телефон, да ли губим апликацију?
+Не. Апликација је заувек ваша. На новом телефону пријавите се на Google Play или App Store истом имејл адресом коју сте имали када сте је добили и преузмите је поново, без плаћања. Исто урадите и ако је случајно обришете.
+Инсталирао сам апликацију помоћу промотивног кода. Ако је обришем или променим телефон, да ли ће ми поново требати?
+Не. Код је за једнократну употребу и престаје да важи чим га искористите. Од тада је апликација повезана са вашим налогом. Пронађите је у истој продавници, са истом имејл адресом, и додирните преузимање.`,
 ar:`IsoFAn، الإيسون البيزنطي
 ني دي غا با
 التطبيق
@@ -937,5 +981,9 @@ StudioFAn، حيث يجد صوتك مكانه
 يعرف يورغوس فاناراس الموسيقى من داخلها: الأغنية والتراث والترتيل. يسمع أين تتردّد وأين يمكنك أن تعطي أكثر، ويقول لك ذلك ببساطة وودّ. ينصحك كموسيقي ويسجّلك كمهندس صوت.
 أحضر أغنيتك أو فكرة ما زلت تدندنها همسًا.
 أمبيلوكيبي، سالونيك، اليونان. بموعد مسبق.
-★ 4.9 على Google Play من 163 مراجعة. أكثر من 1000 عملية تنزيل.`
+★ 4.9 على Google Play من 163 مراجعة. أكثر من 1000 عملية تنزيل.
+إذا غيّرت هاتفي، هل أفقد التطبيق؟
+لا. التطبيق لك إلى الأبد. على الهاتف الجديد، سجّل الدخول إلى Google Play أو App Store بالبريد الإلكتروني نفسه الذي حصلت به على التطبيق، ونزّله من جديد دون أن تدفع. وافعل الأمر نفسه إذا حذفته بالخطأ.
+ثبّتُّ التطبيق برمز ترويجي. إذا حذفته أو غيّرت هاتفي، هل سأحتاج إلى الرمز مرة أخرى؟
+لا. الرمز يُستخدم مرة واحدة وتنتهي صلاحيته فور استخدامه. بعد ذلك يصبح التطبيق مرتبطًا بحسابك. ابحث عنه في المتجر نفسه، بالبريد الإلكتروني نفسه، واضغط على التنزيل.`
 };
