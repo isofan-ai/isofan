@@ -1,5 +1,5 @@
 // Μία γραμμή ανά κλειδί, με τη σειρά του KEYS. Τα ελληνικά διαβάζονται από το index.html.
-const KEYS='title notes n1 n2 n3 h1 lead as gp price listen stop fh f1 f1p f2 f2p f3 f3p f4 f4p f5 f5p f6 f6p f7 f7p f8 f8p f9 f9p a1 a1p a2 a2p ih c1 c2 c3 mk mkp st stp ct qh q1 r1 q2 r2 q3 r3 q4 r4 q5 r5 q6 r6 q7 r7 bh bp sep q8 r8 fbp sh s1 s1p s2 s2p s3 s3p s4 s4p'.split(' ');
+const KEYS='title notes n1 n2 n3 h1 lead as gp price listen stop fh f1 f1p f2 f2p f3 f3p f4 f4p f5 f5p f6 f6p f7 f7p f8 f8p f9 f9p a1 a1p a2 a2p ih c1 c2 c3 mk mkp st stp ct qh q1 r1 q2 r2 q3 r3 q4 r4 q5 r5 q6 r6 q7 r7 bh bp sep q8 r8 fbp sh s1 s1p s2 s2p s3 s3p s4 s4p i1 i2 sc loc'.split(' ');
 const NAMES={el:'Ελληνικά',en:'English',fr:'Français',de:'Deutsch',es:'Español',it:'Italiano',pt:'Português',ro:'Română',ru:'Русский',uk:'Українська',bg:'Български',sr:'Српски',ar:'العربية'};
 const TEXT={
 en:`IsoFAn ison app
@@ -42,7 +42,7 @@ Held sideways, all the notes in two rows
 The equalizer
 Choosing the voices
 Giorgos Fanaras
-Teacher of Byzantine music, singer and songwriter. He made IsoFAn, and the male voices you hear are his own.
+Singer, protopsaltis (lead cantor), teacher of Byzantine music and sound engineer. He made IsoFAn, and the male voices you hear are his own.
 Online lessons and StudioFAn
 He gives private Byzantine music lessons online and runs his own studio, StudioFAn.
 Contact:
@@ -67,15 +67,19 @@ Android and iOS are bought separately.
 If I move from Android to iPhone, do I have to buy it again?
 Yes, and the same goes for moving from iPhone to Android. Google Play and the App Store are different stores, and a purchase in one does not carry over to the other. The sale and payment are handled by the store, not by the maker of the app.
 Facebook personal profile
-What StudioFAn offers
+StudioFAn, where your voice finds its space
 Recording
-Voice, songs and instruments, in a purpose-built studio. The voices of IsoFAn were recorded here too.
+For songs, hymns and chant, with the microphone that suits each voice. The voices of IsoFAn were recorded here too.
 Mixing and mastering
-Your recording becomes a finished track, ready for release.
+With analogue sound and patience, until the song stands the way you imagined it.
 Video clips and editing
 Filming and editing, to give your song a picture as well.
 Live streaming
-Live broadcast of your music or event over the internet.`,
+Live broadcast of your music or event over the internet.
+The door closes and the quiet stays. Warm light, wood all around you, a microphone at your height. On the other side of the glass, someone is listening who has stood in your place countless times.
+Giorgos Fanaras knows music from the inside: song, tradition, chant. He hears where you hold back and where you have more to give, and tells you simply and kindly. He advises you as a musician and records you as an engineer.
+Bring your song, your hymn, or an idea you are still only humming.
+Ampelokipoi, Thessaloniki, Greece. By appointment.`,
 fr:`IsoFAn, ison byzantin
 Ni Di Ga Pa
 L'application
@@ -116,7 +120,7 @@ Dans l'application
 L'égaliseur
 Le choix des voix
 Giorgos Fanaras
-Professeur de musique byzantine, chanteur et auteur-compositeur. Il a créé IsoFAn, et les voix d'hommes que vous entendez sont les siennes.
+Chanteur, protopsalte (premier chantre), professeur de musique byzantine et ingénieur du son. Il a créé IsoFAn, et les voix d'hommes que vous entendez sont les siennes.
 Cours en ligne et StudioFAn
 Il donne des cours particuliers de musique byzantine en ligne et possède son propre studio, StudioFAn.
 Contact :
@@ -141,15 +145,19 @@ Android et iOS s'achètent séparément.
 Si je passe d'Android à l'iPhone, dois-je la racheter ?
 Oui, et de même de l'iPhone vers Android. Google Play et l'App Store sont deux boutiques différentes, et un achat dans l'une n'est pas valable dans l'autre. La vente et le paiement sont gérés par la boutique, pas par le créateur de l'application.
 Facebook, profil personnel
-Ce que propose StudioFAn
+StudioFAn, là où votre voix trouve sa place
 Enregistrement
-Voix, chansons et instruments, dans un studio aménagé. Les voix d'IsoFAn y ont aussi été enregistrées.
+Pour les chansons, les hymnes et le chant byzantin, avec le micro qui convient à chaque voix. Les voix d'IsoFAn ont aussi été enregistrées ici.
 Mixage et mastering
-Votre enregistrement devient un morceau fini, prêt à être publié.
+Avec un son analogique et de la patience, jusqu'à ce que la chanson soit telle que vous l'aviez imaginée.
 Clips vidéo et montage
 Tournage et montage, pour donner aussi une image à votre chanson.
 Diffusion en direct
-Diffusion en direct de votre musique ou de votre événement sur internet.`,
+Diffusion en direct de votre musique ou de votre événement sur internet.
+La porte se ferme et le silence reste. Une lumière chaude, du bois autour de vous, un micro à votre hauteur. De l'autre côté de la vitre, quelqu'un vous écoute, qui s'est tenu d'innombrables fois à votre place.
+Giorgos Fanaras connaît la musique de l'intérieur : la chanson, la tradition, le chant byzantin. Il entend où vous vous retenez et où vous pouvez donner davantage, et vous le dit simplement, avec bienveillance. Il vous conseille en musicien et vous enregistre en ingénieur du son.
+Apportez votre chanson, votre hymne ou une idée que vous fredonnez encore tout bas.
+Ampelokipi, Thessalonique, Grèce. Sur rendez-vous.`,
 de:`IsoFAn, byzantinisches Ison
 Ni Di Ga Pa
 Die App
@@ -190,7 +198,7 @@ Im Querformat, alle Töne in zwei Reihen
 Der Equalizer
 Die Auswahl der Stimmen
 Giorgos Fanaras
-Lehrer für byzantinische Musik, Sänger und Songwriter. Er hat IsoFAn entwickelt, und die Männerstimmen, die du hörst, sind seine eigenen.
+Sänger, Protopsaltis (erster Kantor), Lehrer für byzantinische Musik und Toningenieur. Er hat IsoFAn entwickelt, und die Männerstimmen, die du hörst, sind seine eigenen.
 Online-Unterricht und StudioFAn
 Er gibt online Privatunterricht in byzantinischer Musik und hat sein eigenes Studio, das StudioFAn.
 Kontakt:
@@ -215,15 +223,19 @@ Android und iOS werden getrennt gekauft.
 Muss ich die App neu kaufen, wenn ich von Android zum iPhone wechsle?
 Ja, und ebenso beim Wechsel vom iPhone zu Android. Google Play und der App Store sind verschiedene Stores, und ein Kauf in einem gilt nicht im anderen. Verkauf und Zahlung laufen über den Store, nicht über den Entwickler der App.
 Facebook, persönliches Profil
-Was StudioFAn anbietet
+StudioFAn, wo deine Stimme ihren Raum findet
 Aufnahme
-Gesang, Lieder und Instrumente in einem eingerichteten Studio. Auch die Stimmen von IsoFAn wurden hier aufgenommen.
+Für Lieder, Hymnen und byzantinischen Gesang, mit dem passenden Mikrofon für jede Stimme. Auch die Stimmen von IsoFAn wurden hier aufgenommen.
 Mix und Mastering
-Aus deiner Aufnahme wird ein fertiger Titel, bereit zur Veröffentlichung.
+Mit analogem Klang und Geduld, bis das Lied so steht, wie du es dir vorgestellt hast.
 Musikvideos und Schnitt
 Dreh und Schnitt, damit dein Lied auch ein Bild bekommt.
 Livestreaming
-Liveübertragung deiner Musik oder Veranstaltung im Internet.`,
+Liveübertragung deiner Musik oder Veranstaltung im Internet.
+Die Tür schließt sich und die Stille bleibt. Warmes Licht, Holz um dich herum, ein Mikrofon auf deiner Höhe. Hinter der Scheibe hört dir jemand zu, der unzählige Male an deiner Stelle stand.
+Giorgos Fanaras kennt die Musik von innen: das Lied, die Tradition, den byzantinischen Gesang. Er hört, wo du dich zurückhältst und wo du mehr geben kannst, und sagt es dir einfach und freundlich. Er berät dich als Musiker und nimmt dich als Toningenieur auf.
+Bring dein Lied mit, deinen Hymnus oder eine Idee, die du noch leise vor dich hin summst.
+Ampelokipi, Thessaloniki, Griechenland. Nach Vereinbarung.`,
 es:`IsoFAn, ison bizantino
 Ni Di Ga Pa
 La aplicación
@@ -264,7 +276,7 @@ En horizontal, todas las notas en dos filas
 El ecualizador
 La elección de voces
 Giorgos Fanaras
-Profesor de música bizantina, cantante y compositor de canciones. Creó IsoFAn, y las voces masculinas que oyes son suyas.
+Cantante, protopsaltis (primer cantor), profesor de música bizantina e ingeniero de sonido. Creó IsoFAn, y las voces masculinas que oyes son suyas.
 Clases en línea y StudioFAn
 Da clases particulares de música bizantina por internet y tiene su propio estudio, StudioFAn.
 Contacto:
@@ -289,15 +301,19 @@ Android e iOS se compran por separado.
 Si paso de Android a iPhone, ¿tengo que comprarla otra vez?
 Sí, y lo mismo al pasar de iPhone a Android. Google Play y App Store son tiendas distintas, y la compra en una no sirve en la otra. La venta y el pago los gestiona la tienda, no el creador de la aplicación.
 Facebook, perfil personal
-Qué ofrece StudioFAn
+StudioFAn, donde tu voz encuentra su espacio
 Grabación
-Voz, canciones e instrumentos, en un estudio acondicionado. Aquí se grabaron también las voces de IsoFAn.
+Para canciones, himnos y canto bizantino, con el micrófono que conviene a cada voz. Aquí se grabaron también las voces de IsoFAn.
 Mezcla y mastering
-Tu grabación se convierte en un tema terminado, listo para publicar.
+Con sonido analógico y paciencia, hasta que la canción quede como la imaginaste.
 Videoclips y montaje
 Rodaje y montaje, para que tu canción tenga también imagen.
 Emisión en directo
-Retransmisión en directo de tu música o evento por internet.`,
+Retransmisión en directo de tu música o evento por internet.
+Se cierra la puerta y queda el silencio. Luz cálida, madera a tu alrededor, un micrófono a tu altura. Al otro lado del cristal te escucha alguien que ha estado innumerables veces en tu lugar.
+Giorgos Fanaras conoce la música desde dentro: la canción, la tradición, el canto bizantino. Oye dónde te contienes y dónde puedes dar más, y te lo dice con sencillez y cercanía. Te aconseja como músico y te graba como ingeniero de sonido.
+Trae tu canción, tu himno o una idea que todavía tarareas en voz baja.
+Ampelókipi, Tesalónica, Grecia. Con cita previa.`,
 it:`IsoFAn, ison bizantino
 Ni Di Ga Pa
 L'app
@@ -338,7 +354,7 @@ In orizzontale, tutte le note su due file
 L'equalizzatore
 La scelta delle voci
 Giorgos Fanaras
-Insegnante di musica bizantina, cantante e autore di canzoni. Ha creato IsoFAn, e le voci maschili che senti sono le sue.
+Cantante, protopsaltis (primo cantore), insegnante di musica bizantina e tecnico del suono. Ha creato IsoFAn, e le voci maschili che senti sono le sue.
 Lezioni online e StudioFAn
 Dà lezioni private di musica bizantina online e ha un proprio studio, lo StudioFAn.
 Contatto:
@@ -363,15 +379,19 @@ Android e iOS si acquistano separatamente.
 Se passo da Android a iPhone, devo ricomprarla?
 Sì, e lo stesso vale passando da iPhone ad Android. Google Play e App Store sono negozi diversi, e l'acquisto in uno non vale nell'altro. Vendita e pagamento sono gestiti dallo store, non dall'autore dell'app.
 Facebook, profilo personale
-Cosa offre StudioFAn
+StudioFAn, dove la tua voce trova il suo spazio
 Registrazione
-Voce, canzoni e strumenti, in uno studio attrezzato. Qui sono state registrate anche le voci di IsoFAn.
+Per canzoni, inni e canto bizantino, con il microfono adatto a ogni voce. Qui sono state registrate anche le voci di IsoFAn.
 Mix e mastering
-La tua registrazione diventa un brano finito, pronto per la pubblicazione.
+Con suono analogico e pazienza, finché la canzone non è come l'avevi immaginata.
 Videoclip e montaggio
 Riprese e montaggio, per dare alla tua canzone anche un'immagine.
 Diretta streaming
-Trasmissione in diretta della tua musica o del tuo evento su internet.`,
+Trasmissione in diretta della tua musica o del tuo evento su internet.
+La porta si chiude e resta il silenzio. Luce calda, legno intorno a te, un microfono alla tua altezza. Dall'altra parte del vetro ti ascolta qualcuno che è stato innumerevoli volte al tuo posto.
+Giorgos Fanaras conosce la musica dall'interno: la canzone, la tradizione, il canto bizantino. Sente dove ti trattieni e dove puoi dare di più, e te lo dice in modo semplice e amichevole. Ti consiglia da musicista e ti registra da tecnico del suono.
+Porta la tua canzone, il tuo inno o un'idea che ancora canticchi sottovoce.
+Ampelokipi, Salonicco, Grecia. Su appuntamento.`,
 pt:`IsoFAn, ison bizantino
 Ni Di Ga Pa
 A aplicação
@@ -412,7 +432,7 @@ Na horizontal, todas as notas em duas filas
 O equalizador
 A escolha das vozes
 Giorgos Fanaras
-Professor de música bizantina, cantor e compositor de canções. Criou o IsoFAn, e as vozes masculinas que ouve são dele.
+Cantor, protopsaltis (primeiro cantor), professor de música bizantina e engenheiro de som. Criou o IsoFAn, e as vozes masculinas que ouve são dele.
 Aulas online e StudioFAn
 Dá aulas particulares de música bizantina online e tem o seu próprio estúdio, o StudioFAn.
 Contacto:
@@ -437,15 +457,19 @@ Android e iOS compram-se separadamente.
 Se mudar de Android para iPhone, tenho de a comprar de novo?
 Sim, e o mesmo ao mudar de iPhone para Android. O Google Play e a App Store são lojas diferentes, e a compra numa não é válida na outra. A venda e o pagamento são tratados pela loja, não pelo criador da aplicação.
 Facebook, perfil pessoal
-O que o StudioFAn oferece
+StudioFAn, onde a sua voz encontra o seu espaço
 Gravação
-Voz, canções e instrumentos, num estúdio equipado. As vozes do IsoFAn também foram gravadas aqui.
+Para canções, hinos e canto bizantino, com o microfone certo para cada voz. As vozes do IsoFAn também foram gravadas aqui.
 Mistura e masterização
-A sua gravação torna-se uma faixa acabada, pronta a publicar.
+Com som analógico e paciência, até a canção ficar como a imaginou.
 Videoclipes e edição
 Filmagem e edição, para dar também imagem à sua canção.
 Transmissão em direto
-Transmissão em direto da sua música ou evento pela internet.`,
+Transmissão em direto da sua música ou evento pela internet.
+A porta fecha-se e fica o silêncio. Luz quente, madeira à sua volta, um microfone à sua altura. Do outro lado do vidro ouve-o alguém que já esteve inúmeras vezes no seu lugar.
+Giorgos Fanaras conhece a música por dentro: a canção, a tradição, o canto bizantino. Ouve onde a voz se retrai e onde pode dar mais, e diz-lho de forma simples e amigável. Aconselha-o como músico e grava-o como engenheiro de som.
+Traga a sua canção, o seu hino ou uma ideia que ainda trauteia baixinho.
+Ampelokipi, Salónica, Grécia. Por marcação.`,
 ro:`IsoFAn, ison bizantin
 Ni Di Ga Pa
 Aplicația
@@ -486,7 +510,7 @@ Pe orizontală, toate notele pe două rânduri
 Egalizatorul
 Alegerea vocilor
 Giorgos Fanaras
-Profesor de muzică bizantină, cântăreț și autor de cântece. El a creat IsoFAn, iar vocile bărbătești pe care le auzi sunt ale lui.
+Cântăreț, protopsalt, profesor de muzică bizantină și inginer de sunet. El a creat IsoFAn, iar vocile bărbătești pe care le auzi sunt ale lui.
 Lecții online și StudioFAn
 Oferă lecții particulare de muzică bizantină online și are propriul studio, StudioFAn.
 Contact:
@@ -511,15 +535,19 @@ Pentru Android și iOS se cumpără separat.
 Dacă trec de la Android la iPhone, trebuie să o cumpăr din nou?
 Da, la fel și de la iPhone la Android. Google Play și App Store sunt magazine diferite, iar cumpărarea dintr-unul nu este valabilă în celălalt. Vânzarea și plata sunt gestionate de magazin, nu de autorul aplicației.
 Facebook, profil personal
-Ce oferă StudioFAn
+StudioFAn, acolo unde vocea ta își găsește locul
 Înregistrare
-Voce, cântece și instrumente, într-un studio amenajat. Tot aici au fost înregistrate și vocile IsoFAn.
+Pentru cântece, imne și cântare psaltică, cu microfonul potrivit fiecărei voci. Tot aici au fost înregistrate și vocile IsoFAn.
 Mixaj și mastering
-Înregistrarea ta devine o piesă finită, gata de lansare.
+Cu sunet analogic și răbdare, până când piesa sună așa cum ți-ai imaginat-o.
 Videoclipuri și montaj
 Filmare și montaj, ca piesa ta să aibă și imagine.
 Transmisiune live
-Transmiterea în direct pe internet a muzicii sau a evenimentului tău.`,
+Transmiterea în direct pe internet a muzicii sau a evenimentului tău.
+Ușa se închide și rămâne liniștea. Lumină caldă, lemn în jurul tău, un microfon la înălțimea ta. De cealaltă parte a geamului te ascultă un om care a stat de nenumărate ori în locul tău.
+Giorgos Fanaras cunoaște muzica din interior: cântecul, tradiția, psaltica. Aude unde te reții și unde mai ai de dat și îți spune simplu și prietenos. Te sfătuiește ca muzician și te înregistrează ca inginer de sunet.
+Adu-ți cântecul, imnul sau o idee pe care încă o murmuri în șoaptă.
+Ampelokipi, Salonic, Grecia. Cu programare.`,
 ru:`IsoFAn, византийский исон
 Ни Ди Га Па
 Приложение
@@ -560,7 +588,7 @@ IsoFAn держит исон голосом Йоргоса Фанараса, п�
 Эквалайзер
 Выбор голосов
 Йоргос Фанарас
-Преподаватель византийской музыки, певец и автор песен. Он создал IsoFAn, и мужские голоса, которые вы слышите, принадлежат ему.
+Певец, протопсалт (первый певчий), преподаватель византийской музыки и звукорежиссёр. Он создал IsoFAn, и мужские голоса, которые вы слышите, принадлежат ему.
 Онлайн-уроки и StudioFAn
 Он даёт частные онлайн-уроки византийской музыки и имеет собственную студию StudioFAn.
 Связаться:
@@ -585,15 +613,19 @@ IsoFAn держит исон голосом Йоргоса Фанараса, п�
 Если я перейду с Android на iPhone, нужно ли покупать снова?
 Да, и при переходе с iPhone на Android тоже. Google Play и App Store — разные магазины, и покупка в одном не действует в другом. Продажей и оплатой занимается магазин, а не автор приложения.
 Facebook, личный профиль
-Что предлагает StudioFAn
+StudioFAn, где ваш голос находит своё место
 Запись
-Голос, песни и инструменты в оборудованной студии. Здесь записаны и голоса IsoFAn.
+Для песен, гимнов и церковного пения, с микрофоном, который подходит каждому голосу. Здесь записаны и голоса IsoFAn.
 Сведение и мастеринг
-Ваша запись становится готовым треком для выпуска.
+С аналоговым звуком и терпением, пока песня не зазвучит так, как вы её представляли.
 Клипы и монтаж
 Съёмка и монтаж, чтобы у вашей песни было и изображение.
 Прямые трансляции
-Прямая трансляция вашей музыки или мероприятия в интернете.`,
+Прямая трансляция вашей музыки или мероприятия в интернете.
+Дверь закрывается, и остаётся тишина. Тёплый свет, дерево вокруг, микрофон на вашей высоте. По ту сторону стекла вас слушает человек, который сам бесчисленное множество раз стоял на вашем месте.
+Йоргос Фанарас знает музыку изнутри: песню, традицию, византийское пение. Он слышит, где вы сдерживаетесь и где можете дать больше, и говорит об этом просто и по-дружески. Он советует как музыкант и записывает как звукорежиссёр.
+Приносите свою песню, свой гимн или идею, которую пока только напеваете шёпотом.
+Амбелокипи, Салоники, Греция. По предварительной записи.`,
 uk:`IsoFAn, візантійський ісон
 Ні Ді Га Па
 Застосунок
@@ -634,7 +666,7 @@ IsoFAn тримає ісон голосом Йоргоса Фанараса, в�
 Еквалайзер
 Вибір голосів
 Йоргос Фанарас
-Викладач візантійської музики, співак і автор пісень. Він створив IsoFAn, і чоловічі голоси, які ви чуєте, належать йому.
+Співак, протопсалт (перший півчий), викладач візантійської музики та звукорежисер. Він створив IsoFAn, і чоловічі голоси, які ви чуєте, належать йому.
 Онлайн-уроки та StudioFAn
 Він дає приватні онлайн-уроки візантійської музики й має власну студію StudioFAn.
 Зв'язатися:
@@ -659,15 +691,19 @@ IsoFAn тримає ісон голосом Йоргоса Фанараса, в�
 Якщо я перейду з Android на iPhone, чи треба купувати знову?
 Так, і при переході з iPhone на Android теж. Google Play та App Store — різні магазини, і покупка в одному не діє в іншому. Продажем і оплатою займається магазин, а не автор застосунку.
 Facebook, особистий профіль
-Що пропонує StudioFAn
+StudioFAn, де ваш голос знаходить своє місце
 Запис
-Голос, пісні та інструменти в обладнаній студії. Тут записано й голоси IsoFAn.
+Для пісень, гімнів і церковного співу, з мікрофоном, який пасує кожному голосу. Тут записано й голоси IsoFAn.
 Зведення та мастеринг
-Ваш запис стає готовим треком для випуску.
+З аналоговим звуком і терпінням, доки пісня не зазвучить так, як ви її уявляли.
 Кліпи та монтаж
 Зйомка й монтаж, щоб ваша пісня мала й зображення.
 Прямі трансляції
-Пряма трансляція вашої музики чи заходу в інтернеті.`,
+Пряма трансляція вашої музики чи заходу в інтернеті.
+Двері зачиняються, і лишається тиша. Тепле світло, дерево довкола, мікрофон на вашій висоті. По той бік скла вас слухає людина, яка сама безліч разів стояла на вашому місці.
+Йоргос Фанарас знає музику зсередини: пісню, традицію, візантійський спів. Він чує, де ви стримуєтеся і де можете дати більше, і каже про це просто й по-дружньому. Він радить як музикант і записує як звукорежисер.
+Приносьте свою пісню, свій гімн або ідею, яку поки що лише наспівуєте пошепки.
+Амбелокіпі, Салоніки, Греція. За попереднім записом.`,
 bg:`IsoFAn, византийски исон
 Ни Ди Га Па
 Приложението
@@ -708,7 +744,7 @@ IsoFAn държи исона с гласа на Йоргос Фанарас, п�
 Еквалайзерът
 Изборът на гласове
 Йоргос Фанарас
-Преподавател по византийска музика, певец и автор на песни. Той създаде IsoFAn и мъжките гласове, които чувате, са негови.
+Певец, протопсалт, преподавател по византийска музика и тонрежисьор. Той създаде IsoFAn и мъжките гласове, които чувате, са негови.
 Онлайн уроци и StudioFAn
 Дава частни онлайн уроци по византийска музика и има собствено студио, StudioFAn.
 Контакт:
@@ -733,15 +769,19 @@ IsoFAn държи исона с гласа на Йоргос Фанарас, п�
 Ако премина от Android на iPhone, трябва ли да го купя отново?
 Да, същото важи и от iPhone към Android. Google Play и App Store са различни магазини и покупката в единия не важи в другия. Продажбата и плащането се извършват от магазина, а не от автора на приложението.
 Facebook, личен профил
-Какво предлага StudioFAn
+StudioFAn, където гласът ви намира своето място
 Запис
-Глас, песни и инструменти в оборудвано студио. Тук са записани и гласовете на IsoFAn.
+За песни, химни и псалтово пеене, с микрофона, който подхожда на всеки глас. Тук са записани и гласовете на IsoFAn.
 Смесване и мастеринг
-Вашият запис става завършено парче, готово за издаване.
+С аналогов звук и търпение, докато песента зазвучи така, както сте си я представяли.
 Видеоклипове и монтаж
 Заснемане и монтаж, за да има песента ви и картина.
 Предаване на живо
-Излъчване на живо на вашата музика или събитие в интернет.`,
+Излъчване на живо на вашата музика или събитие в интернет.
+Вратата се затваря и остава тишината. Топла светлина, дърво около вас, микрофон на вашата височина. От другата страна на стъклото ви слуша човек, който безброй пъти е стоял на вашето място.
+Йоргос Фанарас познава музиката отвътре: песента, традицията, псалтикията. Чува къде се сдържате и къде можете да дадете още и ви го казва просто и приятелски. Съветва ви като музикант и ви записва като тонрежисьор.
+Донесете своята песен, своя химн или идея, която още си тананикате тихо.
+Амбелокипи, Солун, Гърция. С предварителна уговорка.`,
 sr:`IsoFAn, византијски исон
 Ни Ди Га Па
 Апликација
@@ -782,7 +822,7 @@ IsoFAn држи исон гласом Јоргоса Фанараса, наст�
 Еквилајзер
 Избор гласова
 Јоргос Фанарас
-Наставник византијске музике, певач и аутор песама. Направио је IsoFAn, а мушки гласови које чујете су његови.
+Певач, протопсалт (први појац), наставник византијске музике и тонски сниматељ. Направио је IsoFAn, а мушки гласови које чујете су његови.
 Онлајн часови и StudioFAn
 Држи приватне часове византијске музике преко интернета и има сопствени студио, StudioFAn.
 Контакт:
@@ -807,15 +847,19 @@ IsoFAn држи исон гласом Јоргоса Фанараса, наст�
 Ако пређем са Android-а на iPhone, морам ли поново да је купим?
 Да, а исто важи и за прелазак са iPhone-а на Android. Google Play и App Store су различите продавнице и куповина у једној не важи у другој. Продају и плаћање обавља продавница, а не аутор апликације.
 Facebook, лични профил
-Шта нуди StudioFAn
+StudioFAn, где ваш глас налази своје место
 Снимање
-Глас, песме и инструменти у опремљеном студију. Овде су снимљени и гласови за IsoFAn.
+За песме, химне и појање, са микрофоном који одговара сваком гласу. Овде су снимљени и гласови за IsoFAn.
 Микс и мастеринг
-Ваш снимак постаје готова нумера, спремна за објављивање.
+Са аналогним звуком и стрпљењем, док песма не зазвучи онако како сте је замислили.
 Спотови и монтажа
 Снимање и монтажа, да ваша песма добије и слику.
 Пренос уживо
-Пренос ваше музике или догађаја уживо преко интернета.`,
+Пренос ваше музике или догађаја уживо преко интернета.
+Врата се затварају и остаје тишина. Топла светлост, дрво око вас, микрофон на вашој висини. Са друге стране стакла слуша вас човек који је безброј пута стајао на вашем месту.
+Јоргос Фанарас познаје музику изнутра: песму, традицију, појање. Чује где се уздржавате и где можете да дате још, и каже вам то једноставно и пријатељски. Саветује вас као музичар и снима вас као тонски сниматељ.
+Донесите своју песму, своју химну или идеју коју још увек тихо певушите.
+Ампелокипи, Солун, Грчка. Уз заказивање.`,
 ar:`IsoFAn، الإيسون البيزنطي
 ني دي غا با
 التطبيق
@@ -856,7 +900,7 @@ ar:`IsoFAn، الإيسون البيزنطي
 معادل الصوت
 اختيار الأصوات
 يورغوس فاناراس
-مدرّس موسيقى بيزنطية ومغنٍّ ومؤلف أغانٍ. هو من صنع IsoFAn، والأصوات الرجالية التي تسمعها هي صوته.
+مغنٍّ وبروتوبسالتي (كبير المرتّلين) ومدرّس موسيقى بيزنطية ومهندس صوت. هو من صنع IsoFAn، والأصوات الرجالية التي تسمعها هي صوته.
 دروس عبر الإنترنت وStudioFAn
 يعطي دروسًا خصوصية في الموسيقى البيزنطية عبر الإنترنت، وله استوديو خاص به هو StudioFAn.
 للتواصل:
@@ -881,13 +925,17 @@ ar:`IsoFAn، الإيسون البيزنطي
 إذا انتقلت من Android إلى iPhone، هل عليّ شراؤه من جديد؟
 نعم، وكذلك عند الانتقال من iPhone إلى Android. فمتجر Google Play ومتجر App Store مختلفان، والشراء من أحدهما لا يسري في الآخر. البيع والدفع يتمّان عبر المتجر، لا عبر صاحب التطبيق.
 Facebook، الملف الشخصي
-ماذا يقدّم StudioFAn
+StudioFAn، حيث يجد صوتك مكانه
 التسجيل
-الصوت والأغاني والآلات في استوديو مجهّز. هنا سُجّلت أيضًا أصوات IsoFAn.
+للأغاني والأناشيد والتراتيل، مع الميكروفون المناسب لكل صوت. هنا سُجّلت أيضًا أصوات IsoFAn.
 المكساج والماسترينغ
-يتحوّل تسجيلك إلى عمل مكتمل جاهز للنشر.
+بصوت تناظري وبصبر، إلى أن تصبح الأغنية كما تخيّلتها.
 فيديو كليب ومونتاج
 تصوير ومونتاج، لتكون لأغنيتك صورة أيضًا.
 بث مباشر
-بث مباشر لموسيقاك أو لمناسبتك عبر الإنترنت.`
+بث مباشر لموسيقاك أو لمناسبتك عبر الإنترنت.
+يُغلق الباب ويبقى الهدوء. ضوء دافئ، وخشب من حولك، وميكروفون على ارتفاعك. وخلف الزجاج يصغي إليك إنسان وقف في مكانك مرات لا تُحصى.
+يعرف يورغوس فاناراس الموسيقى من داخلها: الأغنية والتراث والترتيل. يسمع أين تتردّد وأين يمكنك أن تعطي أكثر، ويقول لك ذلك ببساطة وودّ. ينصحك كموسيقي ويسجّلك كمهندس صوت.
+أحضر أغنيتك أو ترنيمتك أو فكرة ما زلت تدندنها همسًا.
+أمبيلوكيبي، سالونيك، اليونان. بموعد مسبق.`
 };
