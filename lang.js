@@ -1,5 +1,5 @@
 // Μία γραμμή ανά κλειδί, με τη σειρά του KEYS. Τα ελληνικά διαβάζονται από το index.html.
-const KEYS='title notes n1 n2 n3 h1 lead as gp price listen stop fh f1 f1p f2 f2p f3 f3p f4 f4p f5 f5p f6 f6p f7 f7p f8 f8p f9 f9p a1 a1p a2 a2p ih c1 c2 c3 mk mkp st stp ct qh q1 r1 q2 r2 q3 r3 q4 r4 q5 r5 q6 r6 q7 r7 bh bp sep q8 r8 fbp sh s1 s1p s2 s2p s3 s3p s4 s4p i1 i2 sc loc'.split(' ');
+const KEYS='title notes n1 n2 n3 h1 lead as gp price listen stop fh f1 f1p f2 f2p f3 f3p f4 f4p f5 f5p f6 f6p f7 f7p f8 f8p f9 f9p a1 a1p a2 a2p ih c1 c2 c3 mk mkp st stp qh q1 r1 q2 r2 q3 r3 q4 r4 q5 r5 q6 r6 q7 r7 bh bp sep q8 r8 fbp sh s1 s1p s2 s2p s3 s3p s4 s4p i1 i2 sc loc'.split(' ');
 const NAMES={el:'Ελληνικά',en:'English',fr:'Français',de:'Deutsch',es:'Español',it:'Italiano',pt:'Português',ro:'Română',ru:'Русский',uk:'Українська',bg:'Български',sr:'Српски',ar:'العربية'};
 const TEXT={
 en:`IsoFAn ison app
@@ -43,9 +43,8 @@ The equalizer
 Choosing the voices
 Giorgos Fanaras
 Singer, protopsaltis (lead cantor), teacher of Byzantine music and sound engineer. He made IsoFAn, and the male voices you hear are his own.
-Online lessons and StudioFAn
-He gives private Byzantine music lessons online and runs his own studio, StudioFAn.
-Contact:
+Online lessons
+Private Byzantine music lessons with Giorgos Fanaras, wherever you are.
 Common questions
 Which devices does it work on?
 iPhone and iPad from the App Store, and Android from Google Play.
@@ -121,9 +120,8 @@ L'égaliseur
 Le choix des voix
 Giorgos Fanaras
 Chanteur, protopsalte (premier chantre), professeur de musique byzantine et ingénieur du son. Il a créé IsoFAn, et les voix d'hommes que vous entendez sont les siennes.
-Cours en ligne et StudioFAn
-Il donne des cours particuliers de musique byzantine en ligne et possède son propre studio, StudioFAn.
-Contact :
+Cours en ligne
+Cours particuliers de musique byzantine avec Giorgos Fanaras, où que vous soyez.
 Questions fréquentes
 Sur quels appareils fonctionne-t-il ?
 Sur iPhone et iPad depuis l'App Store, et sur Android depuis Google Play.
@@ -199,9 +197,8 @@ Der Equalizer
 Die Auswahl der Stimmen
 Giorgos Fanaras
 Sänger, Protopsaltis (erster Kantor), Lehrer für byzantinische Musik und Toningenieur. Er hat IsoFAn entwickelt, und die Männerstimmen, die du hörst, sind seine eigenen.
-Online-Unterricht und StudioFAn
-Er gibt online Privatunterricht in byzantinischer Musik und hat sein eigenes Studio, das StudioFAn.
-Kontakt:
+Online-Unterricht
+Privatunterricht in byzantinischer Musik mit Giorgos Fanaras, wo immer du bist.
 Häufige Fragen
 Auf welchen Geräten läuft die App?
 Auf iPhone und iPad über den App Store und auf Android über Google Play.
@@ -277,9 +274,8 @@ El ecualizador
 La elección de voces
 Giorgos Fanaras
 Cantante, protopsaltis (primer cantor), profesor de música bizantina e ingeniero de sonido. Creó IsoFAn, y las voces masculinas que oyes son suyas.
-Clases en línea y StudioFAn
-Da clases particulares de música bizantina por internet y tiene su propio estudio, StudioFAn.
-Contacto:
+Clases en línea
+Clases particulares de música bizantina con Giorgos Fanaras, estés donde estés.
 Preguntas frecuentes
 ¿En qué dispositivos funciona?
 En iPhone y iPad desde App Store, y en Android desde Google Play.
@@ -355,9 +351,8 @@ L'equalizzatore
 La scelta delle voci
 Giorgos Fanaras
 Cantante, protopsaltis (primo cantore), insegnante di musica bizantina e tecnico del suono. Ha creato IsoFAn, e le voci maschili che senti sono le sue.
-Lezioni online e StudioFAn
-Dà lezioni private di musica bizantina online e ha un proprio studio, lo StudioFAn.
-Contatto:
+Lezioni online
+Lezioni private di musica bizantina con Giorgos Fanaras, ovunque tu sia.
 Domande frequenti
 Su quali dispositivi funziona?
 Su iPhone e iPad dall'App Store, e su Android da Google Play.
@@ -433,9 +428,8 @@ O equalizador
 A escolha das vozes
 Giorgos Fanaras
 Cantor, protopsaltis (primeiro cantor), professor de música bizantina e engenheiro de som. Criou o IsoFAn, e as vozes masculinas que ouve são dele.
-Aulas online e StudioFAn
-Dá aulas particulares de música bizantina online e tem o seu próprio estúdio, o StudioFAn.
-Contacto:
+Aulas online
+Aulas particulares de música bizantina com Giorgos Fanaras, onde quer que esteja.
 Perguntas frequentes
 Em que dispositivos funciona?
 Em iPhone e iPad pela App Store, e em Android pelo Google Play.
@@ -511,9 +505,8 @@ Egalizatorul
 Alegerea vocilor
 Giorgos Fanaras
 Cântăreț, protopsalt, profesor de muzică bizantină și inginer de sunet. El a creat IsoFAn, iar vocile bărbătești pe care le auzi sunt ale lui.
-Lecții online și StudioFAn
-Oferă lecții particulare de muzică bizantină online și are propriul studio, StudioFAn.
-Contact:
+Lecții online
+Lecții particulare de muzică bizantină cu Giorgos Fanaras, oriunde te-ai afla.
 Întrebări frecvente
 Pe ce dispozitive funcționează?
 Pe iPhone și iPad din App Store și pe Android din Google Play.
@@ -589,9 +582,8 @@ IsoFAn держит исон голосом Йоргоса Фанараса, п�
 Выбор голосов
 Йоргос Фанарас
 Певец, протопсалт (первый певчий), преподаватель византийской музыки и звукорежиссёр. Он создал IsoFAn, и мужские голоса, которые вы слышите, принадлежат ему.
-Онлайн-уроки и StudioFAn
-Он даёт частные онлайн-уроки византийской музыки и имеет собственную студию StudioFAn.
-Связаться:
+Онлайн-уроки
+Частные уроки византийской музыки с Йоргосом Фанарасом, где бы вы ни находились.
 Частые вопросы
 На каких устройствах работает?
 На iPhone и iPad из App Store и на Android из Google Play.
@@ -667,9 +659,8 @@ IsoFAn тримає ісон голосом Йоргоса Фанараса, в�
 Вибір голосів
 Йоргос Фанарас
 Співак, протопсалт (перший півчий), викладач візантійської музики та звукорежисер. Він створив IsoFAn, і чоловічі голоси, які ви чуєте, належать йому.
-Онлайн-уроки та StudioFAn
-Він дає приватні онлайн-уроки візантійської музики й має власну студію StudioFAn.
-Зв'язатися:
+Онлайн-уроки
+Приватні уроки візантійської музики з Йоргосом Фанарасом, де б ви не були.
 Часті запитання
 На яких пристроях працює?
 На iPhone та iPad з App Store і на Android з Google Play.
@@ -745,9 +736,8 @@ IsoFAn държи исона с гласа на Йоргос Фанарас, п�
 Изборът на гласове
 Йоргос Фанарас
 Певец, протопсалт, преподавател по византийска музика и тонрежисьор. Той създаде IsoFAn и мъжките гласове, които чувате, са негови.
-Онлайн уроци и StudioFAn
-Дава частни онлайн уроци по византийска музика и има собствено студио, StudioFAn.
-Контакт:
+Онлайн уроци
+Частни уроци по византийска музика с Йоргос Фанарас, където и да се намирате.
 Чести въпроси
 На какви устройства работи?
 На iPhone и iPad от App Store и на Android от Google Play.
@@ -823,9 +813,8 @@ IsoFAn држи исон гласом Јоргоса Фанараса, наст�
 Избор гласова
 Јоргос Фанарас
 Певач, протопсалт (први појац), наставник византијске музике и тонски сниматељ. Направио је IsoFAn, а мушки гласови које чујете су његови.
-Онлајн часови и StudioFAn
-Држи приватне часове византијске музике преко интернета и има сопствени студио, StudioFAn.
-Контакт:
+Онлајн часови
+Приватни часови византијске музике са Јоргосом Фанарасом, где год да сте.
 Честа питања
 На којим уређајима ради?
 На iPhone и iPad уређајима из App Store и на Android уређајима са Google Play.
@@ -901,9 +890,8 @@ ar:`IsoFAn، الإيسون البيزنطي
 اختيار الأصوات
 يورغوس فاناراس
 مغنٍّ وبروتوبسالتي (كبير المرتّلين) ومدرّس موسيقى بيزنطية ومهندس صوت. هو من صنع IsoFAn، والأصوات الرجالية التي تسمعها هي صوته.
-دروس عبر الإنترنت وStudioFAn
-يعطي دروسًا خصوصية في الموسيقى البيزنطية عبر الإنترنت، وله استوديو خاص به هو StudioFAn.
-للتواصل:
+دروس عبر الإنترنت
+دروس خصوصية في الموسيقى البيزنطية مع يورغوس فاناراس، أينما كنت.
 أسئلة شائعة
 على أي أجهزة يعمل؟
 على iPhone وiPad من App Store، وعلى أجهزة Android من Google Play.
