@@ -1,5 +1,5 @@
 // Μία γραμμή ανά κλειδί, με τη σειρά του KEYS. Τα ελληνικά διαβάζονται από το index.html.
-const KEYS='title notes n1 n2 n3 h1 lead as gp price listen stop fh f1 f1p f2 f2p f3 f3p f4 f4p f5 f5p f6 f6p f7 f7p f8 f8p f9 f9p a1 a1p a2 a2p ih c1 c2 c3 mk mkp st stp qh q1 r1 q2 r2 q3 r3 q4 r4 q5 r5 q6 r6 q7 r7 bh bp sep q8 r8 fbp sh s1 s1p s2 s2p s3 s3p s4 s4p i1 i2 sc loc'.split(' ');
+const KEYS='title notes n1 n2 n3 h1 lead as gp price listen stop fh f1 f1p f2 f2p f3 f3p f4 f4p f5 f5p f6 f6p f7 f7p f8 f8p f9 f9p a1 a1p a2 a2p ih c1 c2 c3 mk mkp st stp qh q1 r1 q2 r2 q3 r3 q4 r4 q5 r5 q6 r6 q7 r7 bh bp sep q8 r8 fbp sh s1 s1p s2 s2p s3 s3p s4 s4p i1 i2 sc loc rate'.split(' ');
 const NAMES={el:'Ελληνικά',en:'English',fr:'Français',de:'Deutsch',es:'Español',it:'Italiano',pt:'Português',ro:'Română',ru:'Русский',uk:'Українська',bg:'Български',sr:'Српски',ar:'العربية'};
 const TEXT={
 en:`IsoFAn ison app
@@ -78,7 +78,8 @@ Live broadcast of your music or event over the internet.
 The door closes and the quiet stays. Warm light, wood all around you, a microphone at your height. On the other side of the glass, someone is listening who has stood in your place countless times.
 Giorgos Fanaras knows music from the inside: song, tradition, chant. He hears where you hold back and where you have more to give, and tells you simply and kindly. He advises you as a musician and records you as an engineer.
 Bring your song or an idea you are still only humming.
-Ampelokipoi, Thessaloniki, Greece. By appointment.`,
+Ampelokipoi, Thessaloniki, Greece. By appointment.
+★ 4.8 on Google Play, from 163 reviews. Over 1,000 downloads.`,
 fr:`IsoFAn, ison byzantin
 Ni Di Ga Pa
 L'application
@@ -155,7 +156,8 @@ Diffusion en direct de votre musique ou de votre événement sur internet.
 La porte se ferme et le silence reste. Une lumière chaude, du bois autour de vous, un micro à votre hauteur. De l'autre côté de la vitre, quelqu'un vous écoute, qui s'est tenu d'innombrables fois à votre place.
 Giorgos Fanaras connaît la musique de l'intérieur : la chanson, la tradition, le chant byzantin. Il entend où vous vous retenez et où vous pouvez donner davantage, et vous le dit simplement, avec bienveillance. Il vous conseille en musicien et vous enregistre en ingénieur du son.
 Apportez votre chanson ou une idée que vous fredonnez encore tout bas.
-Ampelokipi, Thessalonique, Grèce. Sur rendez-vous.`,
+Ampelokipi, Thessalonique, Grèce. Sur rendez-vous.
+★ 4,8 sur Google Play, d’après 163 avis. Plus de 1 000 téléchargements.`,
 de:`IsoFAn, byzantinisches Ison
 Ni Di Ga Pa
 Die App
@@ -232,7 +234,8 @@ Liveübertragung deiner Musik oder Veranstaltung im Internet.
 Die Tür schließt sich und die Stille bleibt. Warmes Licht, Holz um dich herum, ein Mikrofon auf deiner Höhe. Hinter der Scheibe hört dir jemand zu, der unzählige Male an deiner Stelle stand.
 Giorgos Fanaras kennt die Musik von innen: das Lied, die Tradition, den byzantinischen Gesang. Er hört, wo du dich zurückhältst und wo du mehr geben kannst, und sagt es dir einfach und freundlich. Er berät dich als Musiker und nimmt dich als Toningenieur auf.
 Bring dein Lied mit oder eine Idee, die du noch leise vor dich hin summst.
-Ampelokipi, Thessaloniki, Griechenland. Nach Vereinbarung.`,
+Ampelokipi, Thessaloniki, Griechenland. Nach Vereinbarung.
+★ 4,8 bei Google Play, aus 163 Rezensionen. Über 1.000 Downloads.`,
 es:`IsoFAn, ison bizantino
 Ni Di Ga Pa
 La aplicación
@@ -309,7 +312,8 @@ Retransmisión en directo de tu música o evento por internet.
 Se cierra la puerta y queda el silencio. Luz cálida, madera a tu alrededor, un micrófono a tu altura. Al otro lado del cristal te escucha alguien que ha estado innumerables veces en tu lugar.
 Giorgos Fanaras conoce la música desde dentro: la canción, la tradición, el canto bizantino. Oye dónde te contienes y dónde puedes dar más, y te lo dice con sencillez y cercanía. Te aconseja como músico y te graba como ingeniero de sonido.
 Trae tu canción o una idea que todavía tarareas en voz baja.
-Ampelókipi, Tesalónica, Grecia. Con cita previa.`,
+Ampelókipi, Tesalónica, Grecia. Con cita previa.
+★ 4,8 en Google Play, con 163 reseñas. Más de 1.000 descargas.`,
 it:`IsoFAn, ison bizantino
 Ni Di Ga Pa
 L'app
@@ -386,7 +390,8 @@ Trasmissione in diretta della tua musica o del tuo evento su internet.
 La porta si chiude e resta il silenzio. Luce calda, legno intorno a te, un microfono alla tua altezza. Dall'altra parte del vetro ti ascolta qualcuno che è stato innumerevoli volte al tuo posto.
 Giorgos Fanaras conosce la musica dall'interno: la canzone, la tradizione, il canto bizantino. Sente dove ti trattieni e dove puoi dare di più, e te lo dice in modo semplice e amichevole. Ti consiglia da musicista e ti registra da tecnico del suono.
 Porta la tua canzone o un'idea che ancora canticchi sottovoce.
-Ampelokipi, Salonicco, Grecia. Su appuntamento.`,
+Ampelokipi, Salonicco, Grecia. Su appuntamento.
+★ 4,8 su Google Play, da 163 recensioni. Oltre 1.000 download.`,
 pt:`IsoFAn, ison bizantino
 Ni Di Ga Pa
 A aplicação
@@ -463,7 +468,8 @@ Transmissão em direto da sua música ou evento pela internet.
 A porta fecha-se e fica o silêncio. Luz quente, madeira à sua volta, um microfone à sua altura. Do outro lado do vidro ouve-o alguém que já esteve inúmeras vezes no seu lugar.
 Giorgos Fanaras conhece a música por dentro: a canção, a tradição, o canto bizantino. Ouve onde a voz se retrai e onde pode dar mais, e diz-lho de forma simples e amigável. Aconselha-o como músico e grava-o como engenheiro de som.
 Traga a sua canção ou uma ideia que ainda trauteia baixinho.
-Ampelokipi, Salónica, Grécia. Por marcação.`,
+Ampelokipi, Salónica, Grécia. Por marcação.
+★ 4,8 no Google Play, com 163 avaliações. Mais de 1.000 transferências.`,
 ro:`IsoFAn, ison bizantin
 Ni Di Ga Pa
 Aplicația
@@ -540,7 +546,8 @@ Transmiterea în direct pe internet a muzicii sau a evenimentului tău.
 Ușa se închide și rămâne liniștea. Lumină caldă, lemn în jurul tău, un microfon la înălțimea ta. De cealaltă parte a geamului te ascultă un om care a stat de nenumărate ori în locul tău.
 Giorgos Fanaras cunoaște muzica din interior: cântecul, tradiția, psaltica. Aude unde te reții și unde mai ai de dat și îți spune simplu și prietenos. Te sfătuiește ca muzician și te înregistrează ca inginer de sunet.
 Adu-ți cântecul sau o idee pe care încă o murmuri în șoaptă.
-Ampelokipi, Salonic, Grecia. Cu programare.`,
+Ampelokipi, Salonic, Grecia. Cu programare.
+★ 4,8 pe Google Play, din 163 de recenzii. Peste 1.000 de descărcări.`,
 ru:`IsoFAn, византийский исон
 Ни Ди Га Па
 Приложение
@@ -617,7 +624,8 @@ StudioFAn, где ваш голос находит своё место
 Дверь закрывается, и остаётся тишина. Тёплый свет, дерево вокруг, микрофон на вашей высоте. По ту сторону стекла вас слушает человек, который сам бесчисленное множество раз стоял на вашем месте.
 Йоргос Фанарас знает музыку изнутри: песню, традицию, византийское пение. Он слышит, где вы сдерживаетесь и где можете дать больше, и говорит об этом просто и по-дружески. Он советует как музыкант и записывает как звукорежиссёр.
 Приносите свою песню или идею, которую пока только напеваете шёпотом.
-Амбелокипи, Салоники, Греция. По предварительной записи.`,
+Амбелокипи, Салоники, Греция. По предварительной записи.
+★ 4,8 в Google Play на основе 163 отзывов. Более 1000 скачиваний.`,
 uk:`IsoFAn, візантійський ісон
 Ні Ді Га Па
 Застосунок
@@ -694,7 +702,8 @@ StudioFAn, де ваш голос знаходить своє місце
 Двері зачиняються, і лишається тиша. Тепле світло, дерево довкола, мікрофон на вашій висоті. По той бік скла вас слухає людина, яка сама безліч разів стояла на вашому місці.
 Йоргос Фанарас знає музику зсередини: пісню, традицію, візантійський спів. Він чує, де ви стримуєтеся і де можете дати більше, і каже про це просто й по-дружньому. Він радить як музикант і записує як звукорежисер.
 Приносьте свою пісню або ідею, яку поки що лише наспівуєте пошепки.
-Амбелокіпі, Салоніки, Греція. За попереднім записом.`,
+Амбелокіпі, Салоніки, Греція. За попереднім записом.
+★ 4,8 у Google Play на основі 163 відгуків. Понад 1000 завантажень.`,
 bg:`IsoFAn, византийски исон
 Ни Ди Га Па
 Приложението
@@ -771,7 +780,8 @@ StudioFAn, където гласът ви намира своето място
 Вратата се затваря и остава тишината. Топла светлина, дърво около вас, микрофон на вашата височина. От другата страна на стъклото ви слуша човек, който безброй пъти е стоял на вашето място.
 Йоргос Фанарас познава музиката отвътре: песента, традицията, псалтикията. Чува къде се сдържате и къде можете да дадете още и ви го казва просто и приятелски. Съветва ви като музикант и ви записва като тонрежисьор.
 Донесете своята песен или идея, която още си тананикате тихо.
-Амбелокипи, Солун, Гърция. С предварителна уговорка.`,
+Амбелокипи, Солун, Гърция. С предварителна уговорка.
+★ 4,8 в Google Play от 163 отзива. Над 1000 изтегляния.`,
 sr:`IsoFAn, византијски исон
 Ни Ди Га Па
 Апликација
@@ -848,7 +858,8 @@ StudioFAn, где ваш глас налази своје место
 Врата се затварају и остаје тишина. Топла светлост, дрво око вас, микрофон на вашој висини. Са друге стране стакла слуша вас човек који је безброј пута стајао на вашем месту.
 Јоргос Фанарас познаје музику изнутра: песму, традицију, појање. Чује где се уздржавате и где можете да дате још, и каже вам то једноставно и пријатељски. Саветује вас као музичар и снима вас као тонски сниматељ.
 Донесите своју песму или идеју коју још увек тихо певушите.
-Ампелокипи, Солун, Грчка. Уз заказивање.`,
+Ампелокипи, Солун, Грчка. Уз заказивање.
+★ 4,8 на Google Play-у, на основу 163 рецензије. Преко 1.000 преузимања.`,
 ar:`IsoFAn، الإيسون البيزنطي
 ني دي غا با
 التطبيق
@@ -925,5 +936,6 @@ StudioFAn، حيث يجد صوتك مكانه
 يُغلق الباب ويبقى الهدوء. ضوء دافئ، وخشب من حولك، وميكروفون على ارتفاعك. وخلف الزجاج يصغي إليك إنسان وقف في مكانك مرات لا تُحصى.
 يعرف يورغوس فاناراس الموسيقى من داخلها: الأغنية والتراث والترتيل. يسمع أين تتردّد وأين يمكنك أن تعطي أكثر، ويقول لك ذلك ببساطة وودّ. ينصحك كموسيقي ويسجّلك كمهندس صوت.
 أحضر أغنيتك أو فكرة ما زلت تدندنها همسًا.
-أمبيلوكيبي، سالونيك، اليونان. بموعد مسبق.`
+أمبيلوكيبي، سالونيك، اليونان. بموعد مسبق.
+★ 4.8 على Google Play من 163 مراجعة. أكثر من 1000 عملية تنزيل.`
 };
