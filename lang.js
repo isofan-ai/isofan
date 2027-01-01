@@ -66,7 +66,7 @@ One purchase of €54.99, yours for good
 Android and iOS are bought separately.
 If I move from Android to iPhone, do I have to buy it again?
 Yes, and the same goes for moving from iPhone to Android. Google Play and the App Store are different stores, and a purchase in one does not carry over to the other. The sale and payment are handled by the store, not by the maker of the app.
-Facebook Chanting`,
+Personal profile`,
 fr:`IsoFAn, ison byzantin
 Ni Di Ga Pa
 L'application
@@ -131,7 +131,7 @@ Un seul achat de 54,99 €, à vous pour toujours
 Android et iOS s'achètent séparément.
 Si je passe d'Android à l'iPhone, dois-je la racheter ?
 Oui, et de même de l'iPhone vers Android. Google Play et l'App Store sont deux boutiques différentes, et un achat dans l'une n'est pas valable dans l'autre. La vente et le paiement sont gérés par la boutique, pas par le créateur de l'application.
-Facebook Chant byzantin`,
+Profil personnel`,
 de:`IsoFAn, byzantinisches Ison
 Ni Di Ga Pa
 Die App
@@ -196,7 +196,7 @@ Einmal 54,99 €, dauerhaft deins
 Android und iOS werden getrennt gekauft.
 Muss ich die App neu kaufen, wenn ich von Android zum iPhone wechsle?
 Ja, und ebenso beim Wechsel vom iPhone zu Android. Google Play und der App Store sind verschiedene Stores, und ein Kauf in einem gilt nicht im anderen. Verkauf und Zahlung laufen über den Store, nicht über den Entwickler der App.
-Facebook Byzantinischer Gesang`,
+Persönliches Profil`,
 es:`IsoFAn, ison bizantino
 Ni Di Ga Pa
 La aplicación
@@ -261,7 +261,7 @@ Una sola compra de 54,99 €, tuya para siempre
 Android e iOS se compran por separado.
 Si paso de Android a iPhone, ¿tengo que comprarla otra vez?
 Sí, y lo mismo al pasar de iPhone a Android. Google Play y App Store son tiendas distintas, y la compra en una no sirve en la otra. La venta y el pago los gestiona la tienda, no el creador de la aplicación.
-Facebook Canto bizantino`,
+Perfil personal`,
 it:`IsoFAn, ison bizantino
 Ni Di Ga Pa
 L'app
@@ -326,7 +326,7 @@ Un solo acquisto di 54,99 €, tua per sempre
 Android e iOS si acquistano separatamente.
 Se passo da Android a iPhone, devo ricomprarla?
 Sì, e lo stesso vale passando da iPhone ad Android. Google Play e App Store sono negozi diversi, e l'acquisto in uno non vale nell'altro. Vendita e pagamento sono gestiti dallo store, non dall'autore dell'app.
-Facebook Canto bizantino`,
+Profilo personale`,
 pt:`IsoFAn, ison bizantino
 Ni Di Ga Pa
 A aplicação
@@ -391,7 +391,7 @@ Uma única compra de 54,99 €, sua para sempre
 Android e iOS compram-se separadamente.
 Se mudar de Android para iPhone, tenho de a comprar de novo?
 Sim, e o mesmo ao mudar de iPhone para Android. O Google Play e a App Store são lojas diferentes, e a compra numa não é válida na outra. A venda e o pagamento são tratados pela loja, não pelo criador da aplicação.
-Facebook Canto bizantino`,
+Perfil pessoal`,
 ro:`IsoFAn, ison bizantin
 Ni Di Ga Pa
 Aplicația
@@ -456,7 +456,7 @@ O singură plată de 54,99 €, a ta pentru totdeauna
 Pentru Android și iOS se cumpără separat.
 Dacă trec de la Android la iPhone, trebuie să o cumpăr din nou?
 Da, la fel și de la iPhone la Android. Google Play și App Store sunt magazine diferite, iar cumpărarea dintr-unul nu este valabilă în celălalt. Vânzarea și plata sunt gestionate de magazin, nu de autorul aplicației.
-Facebook Psaltică`,
+Profil personal`,
 ru:`IsoFAn, византийский исон
 Ни Ди Га Па
 Приложение
@@ -521,7 +521,7 @@ IsoFAn держит исон голосом Йоргоса Фанараса, п�
 Для Android и iOS приложение покупается отдельно.
 Если я перейду с Android на iPhone, нужно ли покупать снова?
 Да, и при переходе с iPhone на Android тоже. Google Play и App Store — разные магазины, и покупка в одном не действует в другом. Продажей и оплатой занимается магазин, а не автор приложения.
-Facebook Византийское пение`,
+Личный профиль`,
 uk:`IsoFAn, візантійський ісон
 Ні Ді Га Па
 Застосунок
@@ -586,7 +586,7 @@ IsoFAn тримає ісон голосом Йоргоса Фанараса, в�
 Для Android та iOS застосунок купується окремо.
 Якщо я перейду з Android на iPhone, чи треба купувати знову?
 Так, і при переході з iPhone на Android теж. Google Play та App Store — різні магазини, і покупка в одному не діє в іншому. Продажем і оплатою займається магазин, а не автор застосунку.
-Facebook Візантійський спів`,
+Особистий профіль`,
 bg:`IsoFAn, византийски исон
 Ни Ди Га Па
 Приложението
@@ -651,7 +651,7 @@ IsoFAn държи исона с гласа на Йоргос Фанарас, п�
 За Android и iOS се купува поотделно.
 Ако премина от Android на iPhone, трябва ли да го купя отново?
 Да, същото важи и от iPhone към Android. Google Play и App Store са различни магазини и покупката в единия не важи в другия. Продажбата и плащането се извършват от магазина, а не от автора на приложението.
-Facebook Псалтово пеене`,
+Личен профил`,
 sr:`IsoFAn, византијски исон
 Ни Ди Га Па
 Апликација
@@ -716,7 +716,7 @@ IsoFAn држи исон гласом Јоргоса Фанараса, наст�
 За Android и iOS купује се одвојено.
 Ако пређем са Android-а на iPhone, морам ли поново да је купим?
 Да, а исто важи и за прелазак са iPhone-а на Android. Google Play и App Store су различите продавнице и куповина у једној не важи у другој. Продају и плаћање обавља продавница, а не аутор апликације.
-Facebook Појање`,
+Лични профил`,
 ar:`IsoFAn، الإيسون البيزنطي
 ني دي غا با
 التطبيق
@@ -781,5 +781,5 @@ ar:`IsoFAn، الإيسون البيزنطي
 يُشترى التطبيق لأجهزة Android وiOS كلٌّ على حدة.
 إذا انتقلت من Android إلى iPhone، هل عليّ شراؤه من جديد؟
 نعم، وكذلك عند الانتقال من iPhone إلى Android. فمتجر Google Play ومتجر App Store مختلفان، والشراء من أحدهما لا يسري في الآخر. البيع والدفع يتمّان عبر المتجر، لا عبر صاحب التطبيق.
-Facebook الترتيل`
+الملف الشخصي`
 };
