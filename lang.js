@@ -1,5 +1,5 @@
 // Μία γραμμή ανά κλειδί, με τη σειρά του KEYS. Τα ελληνικά διαβάζονται από το index.html.
-const KEYS='title notes n1 n2 n3 h1 lead as gp price listen stop fh f1 f1p f2 f2p f3 f3p f4 f4p f5 f5p f6 f6p f7 f7p f8 f8p f9 f9p a1 a1p a2 a2p ih c1 c2 c3 mk mkp st stp qh q1 r1 q2 r2 q3 r3 q4 r4 q5 r5 q6 r6 q7 r7 bh bp sep q8 r8 fbp sh s1 s1p s2 s2p s3 s3p s4 s4p i1 i2 sc loc rate q9 r9 q10 r10 q11 r11 q12 r12 q13 r13 q14 r14'.split(' ');
+const KEYS='title notes n1 n2 n3 h1 lead as gp price listen stop fh f1 f1p f2 f2p f3 f3p f4 f4p f5 f5p f6 f6p f7 f7p f8 f8p f9 f9p a1 a1p a2 a2p ih c1 c2 c3 mk mkp st stp qh q1 r1 q2 r2 q3 r3 q4 r4 q5 r5 q6 r6 q7 r7 bh bp sep q8 r8 fbp sh s1 s1p s2 s2p s3 s3p s4 s4p i1 i2 sc loc rate q9 r9 q10 r10 q11 r11 q12 r12 q13 r13 q14 r14 q15 r15'.split(' ');
 const NAMES={el:'Ελληνικά',en:'English',fr:'Français',de:'Deutsch',es:'Español',it:'Italiano',pt:'Português',ro:'Română',ru:'Русский',uk:'Українська',bg:'Български',sr:'Српски',ar:'العربية'};
 const TEXT={
 en:`IsoFAn ison app
@@ -91,7 +91,9 @@ No, neither on Windows nor on a Mac. It only works on Android phones and tablets
 Can I get my money back?
 Refunds are handled by the store where you bought the app, Google Play or the App Store, under its own terms and the law. Switching from Android to iPhone, or the other way round, is not in itself a reason for a refund.
 Can I have it on both my phone and my tablet?
-Yes, with one purchase, as long as both use the same store and the same email. That means an Android phone and an Android tablet, or an iPhone and an iPad. If you have an iPhone and an Android tablet, or the other way round, you need a second purchase. If the second device still shows a price, do not pay again. Check that it uses the same email, restart it and try again in a few hours.`,
+Yes, with one purchase, as long as both use the same store and the same email. That means an Android phone and an Android tablet, or an iPhone and an iPad. If you have an iPhone and an Android tablet, or the other way round, you need a second purchase. If the second device still shows a price, do not pay again. Check that it uses the same email, restart it and try again in a few hours.
+Why does my tablet say the app won't work on my device?
+Because its Android version is too old. IsoFAn needs Android 7.1 or later, on both phones and tablets. To see what you have, open Settings and find “Android version”, usually under “About phone” or “About tablet”. If it is older, try a software update. If there is no update, the app cannot be installed on that device. Your purchase is not lost: on a newer Android device with the same email, you can download it without paying again.`,
 fr:`IsoFAn, ison byzantin
 Ni Di Ga Pa
 L'application
@@ -181,7 +183,9 @@ Non, ni sur Windows ni sur Mac. Elle fonctionne uniquement sur les téléphones 
 Puis-je être remboursé ?
 Les remboursements sont examinés par la boutique où vous avez acheté l'application, Google Play ou l'App Store, selon ses propres conditions et la loi. Passer d'Android à iPhone, ou l'inverse, n'est pas en soi un motif de remboursement.
 Puis-je l'avoir à la fois sur mon téléphone et ma tablette ?
-Oui, avec un seul achat, à condition d'utiliser la même boutique et la même adresse e-mail. C'est-à-dire un téléphone et une tablette Android, ou un iPhone et un iPad. Si vous avez un iPhone et une tablette Android, ou l'inverse, un second achat est nécessaire. Si le second appareil affiche encore un prix, ne payez pas à nouveau. Vérifiez qu'il utilise la même adresse e-mail, redémarrez-le et réessayez dans quelques heures.`,
+Oui, avec un seul achat, à condition d'utiliser la même boutique et la même adresse e-mail. C'est-à-dire un téléphone et une tablette Android, ou un iPhone et un iPad. Si vous avez un iPhone et une tablette Android, ou l'inverse, un second achat est nécessaire. Si le second appareil affiche encore un prix, ne payez pas à nouveau. Vérifiez qu'il utilise la même adresse e-mail, redémarrez-le et réessayez dans quelques heures.
+Pourquoi ma tablette indique-t-elle que l'application ne fonctionnera pas sur mon appareil ?
+Parce que sa version d'Android est trop ancienne. IsoFAn nécessite Android 7.1 ou une version plus récente, sur téléphone comme sur tablette. Pour vérifier, ouvrez les Paramètres et cherchez « Version d'Android », en général dans « À propos du téléphone » ou « À propos de la tablette ». Si elle est plus ancienne, essayez une mise à jour du logiciel. S'il n'y en a pas, l'application ne peut pas être installée sur cet appareil. Votre achat n'est pas perdu : sur un appareil Android plus récent, avec la même adresse e-mail, vous la téléchargez sans payer à nouveau.`,
 de:`IsoFAn, byzantinisches Ison
 Ni Di Ga Pa
 Die App
@@ -271,7 +275,9 @@ Nein, weder unter Windows noch auf dem Mac. Sie läuft nur auf Android-Handys un
 Kann ich mein Geld zurückbekommen?
 Erstattungen prüft der Store, in dem du die App gekauft hast, also Google Play oder der App Store, nach seinen eigenen Bedingungen und dem Gesetz. Der Wechsel von Android zu iPhone oder umgekehrt ist für sich allein kein Erstattungsgrund.
 Kann ich die App auf dem Handy und auf dem Tablet haben?
-Ja, mit einem Kauf, sofern beide denselben Store und dieselbe E-Mail-Adresse nutzen. Also Android-Handy und Android-Tablet oder iPhone und iPad. Hast du ein iPhone und ein Android-Tablet oder umgekehrt, brauchst du einen zweiten Kauf. Zeigt das zweite Gerät noch einen Preis an, zahle nicht noch einmal. Prüfe, ob es dieselbe E-Mail-Adresse nutzt, starte es neu und versuche es in ein paar Stunden wieder.`,
+Ja, mit einem Kauf, sofern beide denselben Store und dieselbe E-Mail-Adresse nutzen. Also Android-Handy und Android-Tablet oder iPhone und iPad. Hast du ein iPhone und ein Android-Tablet oder umgekehrt, brauchst du einen zweiten Kauf. Zeigt das zweite Gerät noch einen Preis an, zahle nicht noch einmal. Prüfe, ob es dieselbe E-Mail-Adresse nutzt, starte es neu und versuche es in ein paar Stunden wieder.
+Warum zeigt mein Tablet an, dass die App auf meinem Gerät nicht funktioniert?
+Weil die Android-Version zu alt ist. IsoFAn braucht Android 7.1 oder neuer, auf dem Handy und auf dem Tablet. Öffne die Einstellungen und suche „Android-Version“, meist unter „Über das Telefon“ oder „Über das Tablet“. Ist sie älter, versuche ein Software-Update. Gibt es keines, lässt sich die App auf diesem Gerät nicht installieren. Dein Kauf geht nicht verloren: Auf einem neueren Android-Gerät mit derselben E-Mail-Adresse lädst du sie ohne erneute Zahlung herunter.`,
 es:`IsoFAn, ison bizantino
 Ni Di Ga Pa
 La aplicación
@@ -361,7 +367,9 @@ No, ni en Windows ni en Mac. Solo funciona en móviles y tabletas Android, y en 
 ¿Puedo recuperar mi dinero?
 Los reembolsos los gestiona la tienda donde compraste la aplicación, Google Play o App Store, según sus propias condiciones y la ley. Cambiar de Android a iPhone, o al revés, no es por sí solo motivo de reembolso.
 ¿Puedo tenerla en el móvil y en la tableta?
-Sí, con una sola compra, siempre que uses la misma tienda y el mismo correo. Es decir, móvil y tableta Android, o iPhone y iPad. Si tienes un iPhone y una tableta Android, o al revés, hace falta una segunda compra. Si el segundo dispositivo todavía muestra un precio, no pagues otra vez. Comprueba que usa el mismo correo, reinícialo y vuelve a intentarlo en unas horas.`,
+Sí, con una sola compra, siempre que uses la misma tienda y el mismo correo. Es decir, móvil y tableta Android, o iPhone y iPad. Si tienes un iPhone y una tableta Android, o al revés, hace falta una segunda compra. Si el segundo dispositivo todavía muestra un precio, no pagues otra vez. Comprueba que usa el mismo correo, reinícialo y vuelve a intentarlo en unas horas.
+¿Por qué mi tablet dice que la aplicación no funcionará en mi dispositivo?
+Porque su versión de Android es demasiado antigua. IsoFAn necesita Android 7.1 o posterior, tanto en el móvil como en la tablet. Para comprobarlo, abre Ajustes y busca «Versión de Android», normalmente en «Acerca del teléfono» o «Acerca de la tablet». Si es anterior, prueba a actualizar el software. Si no hay actualización, la aplicación no se puede instalar en ese dispositivo. Tu compra no se pierde: en un dispositivo Android más reciente, con el mismo correo, la descargas sin volver a pagar.`,
 it:`IsoFAn, ison bizantino
 Ni Di Ga Pa
 L'app
@@ -451,7 +459,9 @@ No, né su Windows né su Mac. Funziona solo su telefoni e tablet Android e su i
 Posso riavere i miei soldi?
 I rimborsi sono valutati dallo store dove hai acquistato l'app, Google Play o App Store, secondo le proprie condizioni e la legge. Passare da Android a iPhone, o viceversa, non è di per sé un motivo di rimborso.
 Posso averla sia sul telefono sia sul tablet?
-Sì, con un solo acquisto, purché usi lo stesso store e la stessa email. Cioè telefono e tablet Android, oppure iPhone e iPad. Se hai un iPhone e un tablet Android, o viceversa, serve un secondo acquisto. Se il secondo dispositivo mostra ancora un prezzo, non pagare di nuovo. Controlla che usi la stessa email, riavvialo e riprova tra qualche ora.`,
+Sì, con un solo acquisto, purché usi lo stesso store e la stessa email. Cioè telefono e tablet Android, oppure iPhone e iPad. Se hai un iPhone e un tablet Android, o viceversa, serve un secondo acquisto. Se il secondo dispositivo mostra ancora un prezzo, non pagare di nuovo. Controlla che usi la stessa email, riavvialo e riprova tra qualche ora.
+Perché il mio tablet dice che l'app non funzionerà sul mio dispositivo?
+Perché la versione di Android è troppo vecchia. IsoFAn richiede Android 7.1 o successivo, sia sul telefono sia sul tablet. Per controllare, apri Impostazioni e cerca «Versione di Android», di solito in «Informazioni sul telefono» o «Informazioni sul tablet». Se è precedente, prova ad aggiornare il software. Se non ci sono aggiornamenti, l'app non si può installare su quel dispositivo. Il tuo acquisto non va perso: su un dispositivo Android più recente, con la stessa email, la scarichi senza pagare di nuovo.`,
 pt:`IsoFAn, ison bizantino
 Ni Di Ga Pa
 A aplicação
@@ -541,7 +551,9 @@ Não, nem em Windows nem em Mac. Só funciona em telemóveis e tablets Android, 
 Posso reaver o meu dinheiro?
 Os reembolsos são analisados pela loja onde comprou a aplicação, o Google Play ou a App Store, segundo as suas próprias condições e a lei. Mudar de Android para iPhone, ou o contrário, não é por si só motivo de reembolso.
 Posso tê-la no telemóvel e no tablet?
-Sim, com uma só compra, desde que use a mesma loja e o mesmo email. Ou seja, telemóvel e tablet Android, ou iPhone e iPad. Se tiver um iPhone e um tablet Android, ou o contrário, é necessária uma segunda compra. Se o segundo dispositivo ainda mostrar um preço, não pague outra vez. Verifique se usa o mesmo email, reinicie-o e tente de novo dentro de algumas horas.`,
+Sim, com uma só compra, desde que use a mesma loja e o mesmo email. Ou seja, telemóvel e tablet Android, ou iPhone e iPad. Se tiver um iPhone e um tablet Android, ou o contrário, é necessária uma segunda compra. Se o segundo dispositivo ainda mostrar um preço, não pague outra vez. Verifique se usa o mesmo email, reinicie-o e tente de novo dentro de algumas horas.
+Porque é que o meu tablet diz que a aplicação não vai funcionar no dispositivo?
+Porque a versão do Android é demasiado antiga. O IsoFAn precisa do Android 7.1 ou mais recente, tanto no telemóvel como no tablet. Para verificar, abra as Definições e procure «Versão do Android», normalmente em «Acerca do telefone» ou «Acerca do tablet». Se for mais antiga, tente atualizar o software. Se não houver atualização, a aplicação não pode ser instalada nesse dispositivo. A sua compra não se perde: num dispositivo Android mais recente, com o mesmo email, pode descarregá-la sem pagar outra vez.`,
 ro:`IsoFAn, ison bizantin
 Ni Di Ga Pa
 Aplicația
@@ -631,7 +643,9 @@ Nu, nici pe Windows, nici pe Mac. Funcționează doar pe telefoane și tablete A
 Îmi pot primi banii înapoi?
 Rambursările sunt analizate de magazinul din care ai cumpărat aplicația, Google Play sau App Store, conform propriilor condiții și legii. Trecerea de la Android la iPhone, sau invers, nu este în sine un motiv de rambursare.
 O pot avea și pe telefon, și pe tabletă?
-Da, cu o singură achiziție, dacă folosești același magazin și același e-mail. Adică telefon și tabletă Android sau iPhone și iPad. Dacă ai iPhone și tabletă Android, sau invers, este nevoie de o a doua achiziție. Dacă al doilea dispozitiv arată încă un preț, nu plăti din nou. Verifică dacă folosește același e-mail, repornește-l și încearcă iar peste câteva ore.`,
+Da, cu o singură achiziție, dacă folosești același magazin și același e-mail. Adică telefon și tabletă Android sau iPhone și iPad. Dacă ai iPhone și tabletă Android, sau invers, este nevoie de o a doua achiziție. Dacă al doilea dispozitiv arată încă un preț, nu plăti din nou. Verifică dacă folosește același e-mail, repornește-l și încearcă iar peste câteva ore.
+De ce îmi scrie pe tabletă că aplicația nu va funcționa pe dispozitiv?
+Pentru că versiunea de Android este prea veche. IsoFAn are nevoie de Android 7.1 sau mai nou, atât pe telefon, cât și pe tabletă. Ca să verifici, deschide Setări și caută „Versiune Android”, de obicei în „Despre telefon” sau „Despre tabletă”. Dacă este mai veche, încearcă o actualizare de software. Dacă nu există actualizare, aplicația nu poate fi instalată pe acel dispozitiv. Achiziția ta nu se pierde: pe un dispozitiv Android mai nou, cu același e-mail, o descarci fără să plătești din nou.`,
 ru:`IsoFAn, византийский исон
 Ни Ди Га Па
 Приложение
@@ -721,7 +735,9 @@ StudioFAn, где ваш голос находит своё место
 Можно ли вернуть деньги?
 Возвраты рассматривает магазин, в котором вы купили приложение, Google Play или App Store, по своим правилам и в соответствии с законом. Переход с Android на iPhone или наоборот сам по себе не является основанием для возврата.
 Можно ли установить приложение и на телефон, и на планшет?
-Да, одной покупки достаточно, если магазин и email одни и те же. То есть телефон и планшет Android либо iPhone и iPad. Если у вас iPhone и планшет Android или наоборот, нужна вторая покупка. Если на втором устройстве всё ещё показана цена, не платите повторно. Проверьте, что там тот же email, перезагрузите устройство и попробуйте снова через несколько часов.`,
+Да, одной покупки достаточно, если магазин и email одни и те же. То есть телефон и планшет Android либо iPhone и iPad. Если у вас iPhone и планшет Android или наоборот, нужна вторая покупка. Если на втором устройстве всё ещё показана цена, не платите повторно. Проверьте, что там тот же email, перезагрузите устройство и попробуйте снова через несколько часов.
+Почему планшет пишет, что приложение не будет работать на моём устройстве?
+Потому что на нём слишком старая версия Android. Для IsoFAn нужен Android 7.1 или новее, и на телефоне, и на планшете. Чтобы проверить, откройте «Настройки» и найдите «Версия Android», обычно в разделе «О телефоне» или «О планшете». Если версия старее, попробуйте обновить систему. Если обновления нет, установить приложение на это устройство нельзя. Покупка не пропадает: на более новом устройстве Android с тем же email вы скачаете его без повторной оплаты.`,
 uk:`IsoFAn, візантійський ісон
 Ні Ді Га Па
 Застосунок
@@ -811,7 +827,9 @@ StudioFAn, де ваш голос знаходить своє місце
 Чи можна повернути гроші?
 Повернення коштів розглядає магазин, у якому ви купили застосунок, Google Play або App Store, за власними правилами та згідно із законом. Перехід з Android на iPhone чи навпаки сам по собі не є підставою для повернення.
 Чи можна встановити застосунок і на телефон, і на планшет?
-Так, однієї покупки достатньо, якщо магазин і email ті самі. Тобто телефон і планшет Android або iPhone та iPad. Якщо у вас iPhone і планшет Android чи навпаки, потрібна друга покупка. Якщо на другому пристрої досі показано ціну, не платіть повторно. Перевірте, що там той самий email, перезавантажте пристрій і спробуйте знову за кілька годин.`,
+Так, однієї покупки достатньо, якщо магазин і email ті самі. Тобто телефон і планшет Android або iPhone та iPad. Якщо у вас iPhone і планшет Android чи навпаки, потрібна друга покупка. Якщо на другому пристрої досі показано ціну, не платіть повторно. Перевірте, що там той самий email, перезавантажте пристрій і спробуйте знову за кілька годин.
+Чому планшет пише, що застосунок не працюватиме на моєму пристрої?
+Тому що на ньому застаріла версія Android. Для IsoFAn потрібен Android 7.1 або новіший, і на телефоні, і на планшеті. Щоб перевірити, відкрийте «Налаштування» і знайдіть «Версія Android», зазвичай у розділі «Про телефон» або «Про планшет». Якщо версія старіша, спробуйте оновити систему. Якщо оновлення немає, встановити застосунок на цей пристрій не можна. Покупка не зникає: на новішому пристрої Android з тим самим email ви завантажите його без повторної оплати.`,
 bg:`IsoFAn, византийски исон
 Ни Ди Га Па
 Приложението
@@ -901,7 +919,9 @@ StudioFAn, където гласът ви намира своето място
 Мога ли да си върна парите?
 Възстановяването на суми се разглежда от магазина, от който сте купили приложението, Google Play или App Store, според неговите условия и закона. Преминаването от Android към iPhone или обратно само по себе си не е причина за възстановяване.
 Мога ли да го имам и на телефона, и на таблета?
-Да, с една покупка, стига да използвате същия магазин и същия имейл. Тоест телефон и таблет с Android или iPhone и iPad. Ако имате iPhone и таблет с Android или обратно, е нужна втора покупка. Ако на второто устройство все още се показва цена, не плащайте отново. Проверете дали използва същия имейл, рестартирайте го и опитайте пак след няколко часа.`,
+Да, с една покупка, стига да използвате същия магазин и същия имейл. Тоест телефон и таблет с Android или iPhone и iPad. Ако имате iPhone и таблет с Android или обратно, е нужна втора покупка. Ако на второто устройство все още се показва цена, не плащайте отново. Проверете дали използва същия имейл, рестартирайте го и опитайте пак след няколко часа.
+Защо таблетът ми пише, че приложението няма да работи на устройството?
+Защото версията на Android е твърде стара. IsoFAn изисква Android 7.1 или по-нова версия, и на телефон, и на таблет. За да проверите, отворете „Настройки“ и намерете „Версия на Android“, обикновено в „Всичко за телефона“ или „Всичко за таблета“. Ако е по-стара, опитайте да актуализирате софтуера. Ако няма актуализация, приложението не може да се инсталира на това устройство. Покупката ви не се губи: на по-ново устройство с Android и със същия имейл го изтегляте, без да плащате отново.`,
 sr:`IsoFAn, византијски исон
 Ни Ди Га Па
 Апликација
@@ -991,7 +1011,9 @@ StudioFAn, где ваш глас налази своје место
 Могу ли да добијем новац назад?
 Повраћај новца разматра продавница у којој сте купили апликацију, Google Play или App Store, према својим условима и закону. Прелазак са Android-а на iPhone, или обрнуто, сам по себи није разлог за повраћај.
 Могу ли да је имам и на телефону и на таблету?
-Да, уз једну куповину, ако користите исту продавницу и исту имејл адресу. То јест Android телефон и Android таблет, или iPhone и iPad. Ако имате iPhone и Android таблет, или обрнуто, потребна је друга куповина. Ако други уређај и даље приказује цену, немојте плаћати поново. Проверите да ли користи исту имејл адресу, поново га покрените и покушајте опет за неколико сати.`,
+Да, уз једну куповину, ако користите исту продавницу и исту имејл адресу. То јест Android телефон и Android таблет, или iPhone и iPad. Ако имате iPhone и Android таблет, или обрнуто, потребна је друга куповина. Ако други уређај и даље приказује цену, немојте плаћати поново. Проверите да ли користи исту имејл адресу, поново га покрените и покушајте опет за неколико сати.
+Зашто ми на таблету пише да апликација неће радити на уређају?
+Зато што је верзија Android-а превише стара. За IsoFAn је потребан Android 7.1 или новији, и на телефону и на таблету. Да бисте проверили, отворите „Подешавања“ и пронађите „Верзија Android-а“, обично у делу „О телефону“ или „О таблету“. Ако је старија, покушајте да ажурирате софтвер. Ако нема ажурирања, апликација не може да се инсталира на тај уређај. Куповина није изгубљена: на новијем Android уређају, са истом имејл адресом, преузимате је без поновног плаћања.`,
 ar:`IsoFAn، الإيسون البيزنطي
 ني دي غا با
 التطبيق
@@ -1081,5 +1103,7 @@ StudioFAn، حيث يجد صوتك مكانه
 هل يمكنني استرداد أموالي؟
 ينظر في طلبات الاسترداد المتجر الذي اشتريت منه التطبيق، Google Play أو App Store، وفق شروطه الخاصة والقانون. الانتقال من Android إلى iPhone أو العكس ليس في حد ذاته سببًا للاسترداد.
 هل يمكنني استخدامه على الهاتف والجهاز اللوحي معًا؟
-نعم، بعملية شراء واحدة، بشرط استخدام المتجر نفسه والبريد الإلكتروني نفسه. أي هاتف وجهاز لوحي يعملان بنظام Android، أو iPhone وiPad. إذا كان لديك iPhone وجهاز لوحي يعمل بنظام Android، أو العكس، فستحتاج إلى عملية شراء ثانية. إذا ظل الجهاز الثاني يعرض سعرًا، فلا تدفع مرة أخرى. تأكد من أنه يستخدم البريد الإلكتروني نفسه، وأعد تشغيله، ثم حاول مجددًا بعد بضع ساعات.`
+نعم، بعملية شراء واحدة، بشرط استخدام المتجر نفسه والبريد الإلكتروني نفسه. أي هاتف وجهاز لوحي يعملان بنظام Android، أو iPhone وiPad. إذا كان لديك iPhone وجهاز لوحي يعمل بنظام Android، أو العكس، فستحتاج إلى عملية شراء ثانية. إذا ظل الجهاز الثاني يعرض سعرًا، فلا تدفع مرة أخرى. تأكد من أنه يستخدم البريد الإلكتروني نفسه، وأعد تشغيله، ثم حاول مجددًا بعد بضع ساعات.
+لماذا يظهر على جهازي اللوحي أن التطبيق لن يعمل على الجهاز؟
+لأن إصدار Android فيه قديم. يحتاج IsoFAn إلى Android 7.1 أو أحدث، على الهاتف وعلى الجهاز اللوحي. للتحقق، افتح الإعدادات وابحث عن «إصدار Android»، وتجده عادةً في «حول الهاتف» أو «حول الجهاز اللوحي». إذا كان أقدم، فجرّب تحديث النظام. وإذا لم يتوفر تحديث، فلا يمكن تثبيت التطبيق على هذا الجهاز. لكن عملية الشراء لا تضيع: على جهاز Android أحدث وبالبريد الإلكتروني نفسه، يمكنك تنزيله دون الدفع مرة أخرى.`
 };
