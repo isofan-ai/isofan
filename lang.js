@@ -1,5 +1,5 @@
 // Μία γραμμή ανά κλειδί, με τη σειρά του KEYS. Τα ελληνικά διαβάζονται από το index.html.
-const KEYS='title notes n1 n2 n3 h1 lead as gp price listen stop fh f1 f1p f2 f2p f3 f3p f4 f4p f5 f5p f6 f6p f7 f7p f8 f8p f9 f9p a1 a1p a2 a2p ih c1 c2 c3 mk mkp st stp qh q1 r1 q2 r2 q3 r3 q4 r4 q5 r5 q6 r6 q7 r7 bh bp sep q8 r8 fbp sh s1 s1p s2 s2p s3 s3p s4 s4p i1 i2 sc loc rate q9 r9 q10 r10 q11 r11 q12 r12 q13 r13'.split(' ');
+const KEYS='title notes n1 n2 n3 h1 lead as gp price listen stop fh f1 f1p f2 f2p f3 f3p f4 f4p f5 f5p f6 f6p f7 f7p f8 f8p f9 f9p a1 a1p a2 a2p ih c1 c2 c3 mk mkp st stp qh q1 r1 q2 r2 q3 r3 q4 r4 q5 r5 q6 r6 q7 r7 bh bp sep q8 r8 fbp sh s1 s1p s2 s2p s3 s3p s4 s4p i1 i2 sc loc rate q9 r9 q10 r10 q11 r11 q12 r12 q13 r13 q14 r14'.split(' ');
 const NAMES={el:'Ελληνικά',en:'English',fr:'Français',de:'Deutsch',es:'Español',it:'Italiano',pt:'Português',ro:'Română',ru:'Русский',uk:'Українська',bg:'Български',sr:'Српски',ar:'العربية'};
 const TEXT={
 en:`IsoFAn ison app
@@ -89,7 +89,9 @@ The low Di (−Δι) is in the set with 3 voices of Fanaras, not in the one with
 Does it work on a computer?
 No, neither on Windows nor on a Mac. It only works on Android phones and tablets, and on iPhone and iPad.
 Can I get my money back?
-Refunds are handled by the store where you bought the app, Google Play or the App Store, under its own terms and the law. Switching from Android to iPhone, or the other way round, is not in itself a reason for a refund.`,
+Refunds are handled by the store where you bought the app, Google Play or the App Store, under its own terms and the law. Switching from Android to iPhone, or the other way round, is not in itself a reason for a refund.
+Can I have it on both my phone and my tablet?
+Yes, with one purchase, as long as both use the same store and the same email. That means an Android phone and an Android tablet, or an iPhone and an iPad. If you have an iPhone and an Android tablet, or the other way round, you need a second purchase.`,
 fr:`IsoFAn, ison byzantin
 Ni Di Ga Pa
 L'application
@@ -177,7 +179,9 @@ Le Di grave (−Δι) se trouve dans l'ensemble de 3 voix de Fanaras, pas dans c
 Fonctionne-t-elle sur ordinateur ?
 Non, ni sur Windows ni sur Mac. Elle fonctionne uniquement sur les téléphones et tablettes Android, ainsi que sur iPhone et iPad.
 Puis-je être remboursé ?
-Les remboursements sont examinés par la boutique où vous avez acheté l'application, Google Play ou l'App Store, selon ses propres conditions et la loi. Passer d'Android à iPhone, ou l'inverse, n'est pas en soi un motif de remboursement.`,
+Les remboursements sont examinés par la boutique où vous avez acheté l'application, Google Play ou l'App Store, selon ses propres conditions et la loi. Passer d'Android à iPhone, ou l'inverse, n'est pas en soi un motif de remboursement.
+Puis-je l'avoir à la fois sur mon téléphone et ma tablette ?
+Oui, avec un seul achat, à condition d'utiliser la même boutique et la même adresse e-mail. C'est-à-dire un téléphone et une tablette Android, ou un iPhone et un iPad. Si vous avez un iPhone et une tablette Android, ou l'inverse, un second achat est nécessaire.`,
 de:`IsoFAn, byzantinisches Ison
 Ni Di Ga Pa
 Die App
@@ -265,7 +269,9 @@ Das tiefe Di (−Δι) ist im Set mit 3 Stimmen von Fanaras enthalten, nicht in 
 Läuft die App auf dem Computer?
 Nein, weder unter Windows noch auf dem Mac. Sie läuft nur auf Android-Handys und -Tablets sowie auf iPhone und iPad.
 Kann ich mein Geld zurückbekommen?
-Erstattungen prüft der Store, in dem du die App gekauft hast, also Google Play oder der App Store, nach seinen eigenen Bedingungen und dem Gesetz. Der Wechsel von Android zu iPhone oder umgekehrt ist für sich allein kein Erstattungsgrund.`,
+Erstattungen prüft der Store, in dem du die App gekauft hast, also Google Play oder der App Store, nach seinen eigenen Bedingungen und dem Gesetz. Der Wechsel von Android zu iPhone oder umgekehrt ist für sich allein kein Erstattungsgrund.
+Kann ich die App auf dem Handy und auf dem Tablet haben?
+Ja, mit einem Kauf, sofern beide denselben Store und dieselbe E-Mail-Adresse nutzen. Also Android-Handy und Android-Tablet oder iPhone und iPad. Hast du ein iPhone und ein Android-Tablet oder umgekehrt, brauchst du einen zweiten Kauf.`,
 es:`IsoFAn, ison bizantino
 Ni Di Ga Pa
 La aplicación
@@ -353,7 +359,9 @@ El Di grave (−Δι) está en el conjunto de 3 voces de Fanaras, no en el de 6 
 ¿Funciona en el ordenador?
 No, ni en Windows ni en Mac. Solo funciona en móviles y tabletas Android, y en iPhone y iPad.
 ¿Puedo recuperar mi dinero?
-Los reembolsos los gestiona la tienda donde compraste la aplicación, Google Play o App Store, según sus propias condiciones y la ley. Cambiar de Android a iPhone, o al revés, no es por sí solo motivo de reembolso.`,
+Los reembolsos los gestiona la tienda donde compraste la aplicación, Google Play o App Store, según sus propias condiciones y la ley. Cambiar de Android a iPhone, o al revés, no es por sí solo motivo de reembolso.
+¿Puedo tenerla en el móvil y en la tableta?
+Sí, con una sola compra, siempre que uses la misma tienda y el mismo correo. Es decir, móvil y tableta Android, o iPhone y iPad. Si tienes un iPhone y una tableta Android, o al revés, hace falta una segunda compra.`,
 it:`IsoFAn, ison bizantino
 Ni Di Ga Pa
 L'app
@@ -441,7 +449,9 @@ Il Di basso (−Δι) è nel set con 3 voci di Fanaras, non in quello con 6 voci
 Funziona sul computer?
 No, né su Windows né su Mac. Funziona solo su telefoni e tablet Android e su iPhone e iPad.
 Posso riavere i miei soldi?
-I rimborsi sono valutati dallo store dove hai acquistato l'app, Google Play o App Store, secondo le proprie condizioni e la legge. Passare da Android a iPhone, o viceversa, non è di per sé un motivo di rimborso.`,
+I rimborsi sono valutati dallo store dove hai acquistato l'app, Google Play o App Store, secondo le proprie condizioni e la legge. Passare da Android a iPhone, o viceversa, non è di per sé un motivo di rimborso.
+Posso averla sia sul telefono sia sul tablet?
+Sì, con un solo acquisto, purché usi lo stesso store e la stessa email. Cioè telefono e tablet Android, oppure iPhone e iPad. Se hai un iPhone e un tablet Android, o viceversa, serve un secondo acquisto.`,
 pt:`IsoFAn, ison bizantino
 Ni Di Ga Pa
 A aplicação
@@ -529,7 +539,9 @@ O Di grave (−Δι) está no conjunto de 3 vozes de Fanaras, não no de 6 vozes
 Funciona no computador?
 Não, nem em Windows nem em Mac. Só funciona em telemóveis e tablets Android, e em iPhone e iPad.
 Posso reaver o meu dinheiro?
-Os reembolsos são analisados pela loja onde comprou a aplicação, o Google Play ou a App Store, segundo as suas próprias condições e a lei. Mudar de Android para iPhone, ou o contrário, não é por si só motivo de reembolso.`,
+Os reembolsos são analisados pela loja onde comprou a aplicação, o Google Play ou a App Store, segundo as suas próprias condições e a lei. Mudar de Android para iPhone, ou o contrário, não é por si só motivo de reembolso.
+Posso tê-la no telemóvel e no tablet?
+Sim, com uma só compra, desde que use a mesma loja e o mesmo email. Ou seja, telemóvel e tablet Android, ou iPhone e iPad. Se tiver um iPhone e um tablet Android, ou o contrário, é necessária uma segunda compra.`,
 ro:`IsoFAn, ison bizantin
 Ni Di Ga Pa
 Aplicația
@@ -617,7 +629,9 @@ Di de jos (−Δι) este în setul cu 3 voci Fanaras, nu în cel cu 6 voci. Desc
 Funcționează pe calculator?
 Nu, nici pe Windows, nici pe Mac. Funcționează doar pe telefoane și tablete Android și pe iPhone și iPad.
 Îmi pot primi banii înapoi?
-Rambursările sunt analizate de magazinul din care ai cumpărat aplicația, Google Play sau App Store, conform propriilor condiții și legii. Trecerea de la Android la iPhone, sau invers, nu este în sine un motiv de rambursare.`,
+Rambursările sunt analizate de magazinul din care ai cumpărat aplicația, Google Play sau App Store, conform propriilor condiții și legii. Trecerea de la Android la iPhone, sau invers, nu este în sine un motiv de rambursare.
+O pot avea și pe telefon, și pe tabletă?
+Da, cu o singură achiziție, dacă folosești același magazin și același e-mail. Adică telefon și tabletă Android sau iPhone și iPad. Dacă ai iPhone și tabletă Android, sau invers, este nevoie de o a doua achiziție.`,
 ru:`IsoFAn, византийский исон
 Ни Ди Га Па
 Приложение
@@ -705,7 +719,9 @@ StudioFAn, где ваш голос находит своё место
 Работает ли приложение на компьютере?
 Нет, ни на Windows, ни на Mac. Оно работает только на телефонах и планшетах Android, а также на iPhone и iPad.
 Можно ли вернуть деньги?
-Возвраты рассматривает магазин, в котором вы купили приложение, Google Play или App Store, по своим правилам и в соответствии с законом. Переход с Android на iPhone или наоборот сам по себе не является основанием для возврата.`,
+Возвраты рассматривает магазин, в котором вы купили приложение, Google Play или App Store, по своим правилам и в соответствии с законом. Переход с Android на iPhone или наоборот сам по себе не является основанием для возврата.
+Можно ли установить приложение и на телефон, и на планшет?
+Да, одной покупки достаточно, если магазин и email одни и те же. То есть телефон и планшет Android либо iPhone и iPad. Если у вас iPhone и планшет Android или наоборот, нужна вторая покупка.`,
 uk:`IsoFAn, візантійський ісон
 Ні Ді Га Па
 Застосунок
@@ -793,7 +809,9 @@ StudioFAn, де ваш голос знаходить своє місце
 Чи працює застосунок на комп’ютері?
 Ні, ні на Windows, ні на Mac. Він працює лише на телефонах і планшетах Android, а також на iPhone та iPad.
 Чи можна повернути гроші?
-Повернення коштів розглядає магазин, у якому ви купили застосунок, Google Play або App Store, за власними правилами та згідно із законом. Перехід з Android на iPhone чи навпаки сам по собі не є підставою для повернення.`,
+Повернення коштів розглядає магазин, у якому ви купили застосунок, Google Play або App Store, за власними правилами та згідно із законом. Перехід з Android на iPhone чи навпаки сам по собі не є підставою для повернення.
+Чи можна встановити застосунок і на телефон, і на планшет?
+Так, однієї покупки достатньо, якщо магазин і email ті самі. Тобто телефон і планшет Android або iPhone та iPad. Якщо у вас iPhone і планшет Android чи навпаки, потрібна друга покупка.`,
 bg:`IsoFAn, византийски исон
 Ни Ди Га Па
 Приложението
@@ -881,7 +899,9 @@ StudioFAn, където гласът ви намира своето място
 Работи ли на компютър?
 Не, нито на Windows, нито на Mac. Работи само на телефони и таблети с Android и на iPhone и iPad.
 Мога ли да си върна парите?
-Възстановяването на суми се разглежда от магазина, от който сте купили приложението, Google Play или App Store, според неговите условия и закона. Преминаването от Android към iPhone или обратно само по себе си не е причина за възстановяване.`,
+Възстановяването на суми се разглежда от магазина, от който сте купили приложението, Google Play или App Store, според неговите условия и закона. Преминаването от Android към iPhone или обратно само по себе си не е причина за възстановяване.
+Мога ли да го имам и на телефона, и на таблета?
+Да, с една покупка, стига да използвате същия магазин и същия имейл. Тоест телефон и таблет с Android или iPhone и iPad. Ако имате iPhone и таблет с Android или обратно, е нужна втора покупка.`,
 sr:`IsoFAn, византијски исон
 Ни Ди Га Па
 Апликација
@@ -969,7 +989,9 @@ StudioFAn, где ваш глас налази своје место
 Да ли ради на рачунару?
 Не, ни на Windows-у ни на Mac-у. Ради само на Android телефонима и таблетима и на iPhone-у и iPad-у.
 Могу ли да добијем новац назад?
-Повраћај новца разматра продавница у којој сте купили апликацију, Google Play или App Store, према својим условима и закону. Прелазак са Android-а на iPhone, или обрнуто, сам по себи није разлог за повраћај.`,
+Повраћај новца разматра продавница у којој сте купили апликацију, Google Play или App Store, према својим условима и закону. Прелазак са Android-а на iPhone, или обрнуто, сам по себи није разлог за повраћај.
+Могу ли да је имам и на телефону и на таблету?
+Да, уз једну куповину, ако користите исту продавницу и исту имејл адресу. То јест Android телефон и Android таблет, или iPhone и iPad. Ако имате iPhone и Android таблет, или обрнуто, потребна је друга куповина.`,
 ar:`IsoFAn، الإيسون البيزنطي
 ني دي غا با
 التطبيق
@@ -1057,5 +1079,7 @@ StudioFAn، حيث يجد صوتك مكانه
 هل يعمل على الحاسوب؟
 لا، لا على Windows ولا على Mac. يعمل فقط على هواتف Android وأجهزته اللوحية، وعلى iPhone وiPad.
 هل يمكنني استرداد أموالي؟
-ينظر في طلبات الاسترداد المتجر الذي اشتريت منه التطبيق، Google Play أو App Store، وفق شروطه الخاصة والقانون. الانتقال من Android إلى iPhone أو العكس ليس في حد ذاته سببًا للاسترداد.`
+ينظر في طلبات الاسترداد المتجر الذي اشتريت منه التطبيق، Google Play أو App Store، وفق شروطه الخاصة والقانون. الانتقال من Android إلى iPhone أو العكس ليس في حد ذاته سببًا للاسترداد.
+هل يمكنني استخدامه على الهاتف والجهاز اللوحي معًا؟
+نعم، بعملية شراء واحدة، بشرط استخدام المتجر نفسه والبريد الإلكتروني نفسه. أي هاتف وجهاز لوحي يعملان بنظام Android، أو iPhone وiPad. إذا كان لديك iPhone وجهاز لوحي يعمل بنظام Android، أو العكس، فستحتاج إلى عملية شراء ثانية.`
 };
